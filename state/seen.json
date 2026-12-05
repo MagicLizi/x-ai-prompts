@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "lastCheckedAt": "2026-12-05T21:58:00+08:00",
+  "lastUpdatedAt": "2026-12-05T21:58:00+08:00",
+  "seenTweetIds": [
+    "2126754224843473374",
+    "2128595523787431957"
+  ],
+  "seenUrls": [
+    "https://x.com/poteto/status/2126754224843473374",
+    "https://x.com/poteto/status/2128595523787431957",
+    "https://github.com/multica-ai/andrej-karpathy-skills",
+    "https://github.com/backnotprop/pstack",
+    "https://github.com/michael-denyer/pstack-claude",
+    "https://github.com/pbakaus/impeccable",
+    "https://github.com/Leonxlnx/taste-skill",
+    "https://github.com/emilkowalski/skills",
+    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+  ],
+  "seenSlugs": [
+    "coding-scrap-and-rewrite",
+    "coding-prove-it-works",
+    "coding-poteto-unhinged-prompts",
+    "coding-poteto-context-ablation",
+    "coding-karpathy-surgical-edits",
+    "coding-anti-sycophancy",
+    "visual-luinlee-no-secondary-labels",
+    "visual-ban-purple-gradient-template",
+    "visual-emil-motion-rules",
+    "visual-distill-and-art-director-review",
+    "visual-hairline-surface-hierarchy",
+    "visual-anti-cinematic-ugc-realism",
+    "gamedev-core-toy-first",
+    "gamedev-arcade-juice-hitstop",
+    "gamedev-pixel-integer-lock",
+    "gamedev-zero-external-assets-webaudio",
+    "gamedev-3d-first-frame-polish",
+    "gamedev-auto-playtest-4-frames",
+    "writing-gkxspace-no-adverbials",
+    "repo-andrej-karpathy-skills",
+    "repo-pstack",
+    "repo-impeccable",
+    "repo-taste-skill",
+    "repo-emil-skills",
+    "repo-awesome-gamedev-agent-skills"
+  ],
+  "entries": [
+    {
+      "slug": "coding-scrap-and-rewrite",
+      "category": "coding",
+      "title": "推翻重写",
+      "author": "Boris Cherny",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "coding-prove-it-works",
+      "category": "coding",
+      "title": "自证跑通",
+      "author": "Boris Cherny",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "coding-poteto-unhinged-prompts",
+      "category": "coding",
+      "title": "妄想压榨",
+      "author": "@poteto",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://x.com/poteto/status/2126754224843473374"
+    },
+    {
+      "slug": "coding-poteto-context-ablation",
+      "category": "coding",
+      "title": "仓库规则审计与盲法消融",
+      "author": "@poteto",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://x.com/poteto/status/2128595523787431957"
+    },
+    {
+      "slug": "coding-karpathy-surgical-edits",
+      "category": "coding",
+      "title": "外科手术约束",
+      "author": "Andrej Karpathy",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "slug": "coding-anti-sycophancy",
+      "category": "coding",
+      "title": "禁止拍马屁",
+      "author": "X / AGENTS.md 社区",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "visual-luinlee-no-secondary-labels",
+      "category": "visual",
+      "title": "砍废话排版",
+      "author": "@luinlee",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "visual-ban-purple-gradient-template",
+      "category": "visual",
+      "title": "封杀默认紫蓝模板",
+      "author": "pbakaus / Leonxlnx",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "slug": "visual-emil-motion-rules",
+      "category": "visual",
+      "title": "顶流动效铁律",
+      "author": "Emil Kowalski",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "slug": "visual-distill-and-art-director-review",
+      "category": "visual",
+      "title": "减法聚焦 + 美术总监双端自审",
+      "author": "pbakaus / Leonxlnx",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "slug": "visual-hairline-surface-hierarchy",
+      "category": "visual",
+      "title": "去廉价厚阴影",
+      "author": "X 设计工程社区",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "visual-anti-cinematic-ugc-realism",
+      "category": "visual",
+      "title": "生图 / 拍视频去油腻大片感",
+      "author": "Seedance 2.5 / @KobinFlow",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "gamedev-core-toy-first",
+      "category": "gamedev",
+      "title": "先做 1 个上头核心玩具",
+      "author": "@levelsio",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "gamedev-arcade-juice-hitstop",
+      "category": "gamedev",
+      "title": "街机级打击感 / Juice 注入",
+      "author": "gamedev-skills",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "slug": "gamedev-pixel-integer-lock",
+      "category": "gamedev",
+      "title": "像素与 2D 防糊锁格",
+      "author": "gamedev-skills",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "slug": "gamedev-zero-external-assets-webaudio",
+      "category": "gamedev",
+      "title": "零外部素材防黑屏 + 实时合成音效",
+      "author": "X Web 游戏社区",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "gamedev-3d-first-frame-polish",
+      "category": "gamedev",
+      "title": "3D 第一帧像成品",
+      "author": "X 3D / WebGL 社区",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    },
+    {
+      "slug": "gamedev-auto-playtest-4-frames",
+      "category": "gamedev",
+      "title": "自动试玩 + 4 帧美术自查",
+      "author": "gamedev-skills",
+      "addedAt": "2026-12-05",
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "slug": "writing-gkxspace-no-adverbials",
+      "category": "writing",
+      "title": "六字真言：禁止使用状语",
+      "author": "@gkxspace",
+      "addedAt": "2026-12-05",
+      "sourceUrl": null
+    }
+  ]
+}
