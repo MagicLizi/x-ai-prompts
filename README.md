@@ -10,9 +10,9 @@
 
 | 分类 | 内容重点 | 入口 |
 | :--- | :--- | :--- |
-| **写代码** | 推翻重写、自证跑通、极限压榨、规则盲测消融、外科手术约束、反拍马屁 | [prompts/coding.md](prompts/coding.md) |
-| **做视觉** | 反 AI 味网页排版、封杀默认紫蓝模板、顶级动效铁律、美术总监自审、去廉价阴影、生图/拍视频去油腻大片感 | [prompts/visual.md](prompts/visual.md) |
-| **做游戏** | 核心玩具优先、街机打击感（Juice）、像素锁格、程序化防黑屏 + 实时合成音效、3D 第一帧成品感、自动试玩 4 帧自查 | [prompts/gamedev.md](prompts/gamedev.md) |
+| **写代码** | 推翻重写、自证跑通、极限压榨、规则盲测消融、外科手术约束、反拍马屁、设计树追问拷打 | [prompts/coding.md](prompts/coding.md) |
+| **做视觉** | 反 AI 味网页排版、封杀默认紫蓝模板、顶级动效铁律、美术总监自审、去廉价阴影、生图/拍视频去油腻、代码拍短片五步法 | [prompts/visual.md](prompts/visual.md) |
+| **做游戏** | 核心玩具优先、街机打击感（Juice）、像素锁格、程序化防黑屏 + 实时合成音效、3D 第一帧成品感、自动试玩 4 帧自查、程序化实时算光像素风 | [prompts/gamedev.md](prompts/gamedev.md) |
 | **去 AI 味写作（附）** | 极简中文写作约束（如「禁止使用状语」） | [prompts/writing.md](prompts/writing.md) |
 | **高星开源 Skill 仓** | 已核实可装的工程、设计、动效、游戏开发 Agent Skills 仓库 | [skills-and-repos.md](skills-and-repos.md) |
 
@@ -29,4 +29,5 @@
 
 ## 最近更新
 
+- **2026-12-06** — 新增 **3 条** 中文直用提示词（设计树追问拷打 / 代码拍短片五步法 / 程序化实时算光像素风）与 **3 个** 已核实开源 Skill 仓库（`mattpocock/skills`、`JamesDimachkie/make-the-film`、`xikhar/pixelcore`）。详见 [daily-log/2026-12-06.md](daily-log/2026-12-06.md)。
 - **2026-12-05** — 初始化提示词库：收录 **19 条** 中文直用实战提示词（写代码 6 条 / 做视觉 6 条 / 做游戏 6 条 / 写作附赠 1 条）与 **6 个** 已核实高星开源 Skill 仓库。详见 [daily-log/2026-12-05.md](daily-log/2026-12-05.md)。

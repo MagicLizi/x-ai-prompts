@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-05T21:58:00+08:00",
-  "lastUpdatedAt": "2026-12-05T21:58:00+08:00",
+  "lastCheckedAt": "2026-12-06T10:05:00+08:00",
+  "lastUpdatedAt": "2026-12-06T10:05:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957"
@@ -15,7 +15,10 @@
     "https://github.com/pbakaus/impeccable",
     "https://github.com/Leonxlnx/taste-skill",
     "https://github.com/emilkowalski/skills",
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "https://github.com/mattpocock/skills",
+    "https://github.com/JamesDimachkie/make-the-film",
+    "https://github.com/xikhar/pixelcore"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -42,7 +45,13 @@
     "repo-impeccable",
     "repo-taste-skill",
     "repo-emil-skills",
-    "repo-awesome-gamedev-agent-skills"
+    "repo-awesome-gamedev-agent-skills",
+    "coding-grilling-decision-tree",
+    "visual-make-the-film-workprint",
+    "gamedev-pixelcore-deferred-lighting",
+    "repo-mattpocock-skills",
+    "repo-make-the-film",
+    "repo-pixelcore"
   ],
   "entries": [
     {
@@ -196,6 +205,30 @@
       "author": "@gkxspace",
       "addedAt": "2026-12-05",
       "sourceUrl": null
+    },
+    {
+      "slug": "coding-grilling-decision-tree",
+      "category": "coding",
+      "title": "设计树追问拷打",
+      "author": "Matt Pocock / Boris Cherny",
+      "addedAt": "2026-12-06",
+      "sourceUrl": "https://github.com/mattpocock/skills"
+    },
+    {
+      "slug": "visual-make-the-film-workprint",
+      "category": "visual",
+      "title": "代码拍短片五步法",
+      "author": "James Dimachkie",
+      "addedAt": "2026-12-06",
+      "sourceUrl": "https://github.com/JamesDimachkie/make-the-film"
+    },
+    {
+      "slug": "gamedev-pixelcore-deferred-lighting",
+      "category": "gamedev",
+      "title": "程序化实时算光像素风",
+      "author": "@xikhar",
+      "addedAt": "2026-12-06",
+      "sourceUrl": "https://github.com/xikhar/pixelcore"
     }
   ]
 }
