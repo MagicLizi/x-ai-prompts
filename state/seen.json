@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-06T10:05:00+08:00",
-  "lastUpdatedAt": "2026-12-06T10:05:00+08:00",
+  "lastCheckedAt": "2026-12-07T10:10:00+08:00",
+  "lastUpdatedAt": "2026-12-07T10:10:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957"
@@ -18,7 +18,11 @@
     "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
     "https://github.com/mattpocock/skills",
     "https://github.com/JamesDimachkie/make-the-film",
-    "https://github.com/xikhar/pixelcore"
+    "https://github.com/xikhar/pixelcore",
+    "https://github.com/JuliusBrussee/caveman",
+    "https://github.com/ibelick/skills",
+    "https://github.com/zahT3/china",
+    "https://github.com/Eas00000n/persona-loop"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -51,7 +55,15 @@
     "gamedev-pixelcore-deferred-lighting",
     "repo-mattpocock-skills",
     "repo-make-the-film",
-    "repo-pixelcore"
+    "repo-pixelcore",
+    "coding-caveman-terse-output",
+    "visual-extract-taste-canvas",
+    "visual-china-film-production-rules",
+    "writing-persona-blind-review-loop",
+    "repo-caveman",
+    "repo-ibelick-skills",
+    "repo-zahT3-china",
+    "repo-persona-loop"
   ],
   "entries": [
     {
@@ -229,6 +241,38 @@
       "author": "@xikhar",
       "addedAt": "2026-12-06",
       "sourceUrl": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "slug": "coding-caveman-terse-output",
+      "category": "coding",
+      "title": "穴居人极简输出",
+      "author": "Julius Brussee",
+      "addedAt": "2026-12-07",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "slug": "visual-extract-taste-canvas",
+      "category": "visual",
+      "title": "用真代码画布提取视觉品味",
+      "author": "Julien Thibeaut (@ibelick)",
+      "addedAt": "2026-12-07",
+      "sourceUrl": "https://github.com/ibelick/skills"
+    },
+    {
+      "slug": "visual-china-film-production-rules",
+      "category": "visual",
+      "title": "AI 混剪短片制片铁律",
+      "author": "zahT3",
+      "addedAt": "2026-12-07",
+      "sourceUrl": "https://github.com/zahT3/china"
+    },
+    {
+      "slug": "writing-persona-blind-review-loop",
+      "category": "writing",
+      "title": "角色人设盲审自循环",
+      "author": "Eas00000n",
+      "addedAt": "2026-12-07",
+      "sourceUrl": "https://github.com/Eas00000n/persona-loop"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 高星开源 Agent Skills 仓库精选
 
-下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-06`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
+下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-07`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
 
 ---
 
@@ -20,34 +20,54 @@
 - **仓库地址**：https://github.com/mattpocock/skills
 - **核心价值**：Matt Pocock 持续维护的一线工程 Agent Skills 合集，代表作 `grilling`（设计树分层追问，把查事实和做决策彻底分开）、`tdd`、`domain-modeling`、`implement-spec`、`diagnosing-bugs` 等，极适合在动手写代码前把需求与边界聊透。
 
+### 4. `JuliusBrussee/caveman`（12.5 万+ Star）
+- **仓库地址**：https://github.com/JuliusBrussee/caveman
+- **核心价值**：HN #1 / GitHub Trending #1 现象级编程 Agent 减冗余 Skill 与本地代理（获 Adobe Research 与 JetBrains 实测验证），保留全部技术载荷与代码精确度，砍掉寒暄和过程废话，显著降低 Token 消耗与上下文噪音。
+
 ---
 
 ## 做视觉（反 AI 味 UI、设计工程动效与代码短片）
 
-### 4. `pbakaus/impeccable`（12.2 万+ Star）
+### 5. `pbakaus/impeccable`（12.2 万+ Star）
 - **仓库地址**：https://github.com/pbakaus/impeccable
 - **核心价值**：专治前端 AI 塑料味的设计语言 Skill 集，内置 `polish`、`bolder`、`distill`、`critique`、`audit` 等可组合命令，交付前先做设计审查。
 
-### 5. `Leonxlnx/taste-skill`（12.5 万+ Star）
+### 6. `Leonxlnx/taste-skill`（12.5 万+ Star）
 - **仓库地址**：https://github.com/Leonxlnx/taste-skill
 - **核心价值**：给编程 Agent 注入审美约束：强制先定美术方向、配合参考图与真实浏览器渲染验收，封杀千篇一律的 AI 默认落地页。
 
-### 6. `emilkowalski/skills`（6.2 万+ Star）
+### 7. `emilkowalski/skills`（6.2 万+ Star）
 - **仓库地址**：https://github.com/emilkowalski/skills
 - **核心价值**：设计工程师 Emil Kowalski 开源的 UI 与动效 Skill 合集（核心包含 `emil-design-eng`、`animate`、`animation-performance`、`apple-design` 等），把 300ms 动效时长、自定义缓动曲线和硬件合成性能规则写进 Agent 肌肉记忆。
 
-### 7. `JamesDimachkie/make-the-film`（580+ Star，持续升温）
+### 8. `ibelick/skills`（1,800+ Star）
+- **仓库地址**：https://github.com/ibelick/skills
+- **核心价值**：设计工程师 Julien Thibeaut（`@ibelick`）开源的界面工程 Skills 合集，核心亮点 `extract-taste` 可把任意网站、图片或视频直接实测提取为带精确数值规则的真代码品味画布（Taste Canvas），并附带未见新组件迁移验证与 1:1 视觉核对。
+
+### 9. `JamesDimachkie/make-the-film`（660+ Star）
 - **仓库地址**：https://github.com/JamesDimachkie/make-the-film
 - **核心价值**：仅 57 行的极简短片与动态影像制作 Skill（不依赖外部视频生成模型和模板），引导编程 Agent 写自定义渲染器与同轴合成音轨，通过「因果两句话 → 风险最小验证 → 音画粗剪 → 5 处关键帧抽查 → 成片双重验收」完整产出短片。
+
+### 10. `zahT3/china`（150+ Star，百万播放短片开源实战）
+- **仓库地址**：https://github.com/zahT3/china
+- **核心价值**：全网 97.7 万+ 播放量爆款宣传片《China》的完整 Claude Code 制片仓库（含代码、提示词、锁弧/卡顿测量脚本与《用 coding agent 做短片的十步》通用工作流），沉淀了 Agent 调度生成模型拍片的报价、测机制与防假感铁律。
 
 ---
 
 ## 做游戏（多引擎游戏开发与程序化像素）
 
-### 8. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
+### 11. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
 - **仓库地址**：https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 - **核心价值**：汇总 79 个经真实引擎验证的游戏开发 Skills 与路由器，覆盖 Godot、Unity、Unreal、Roblox、Three.js、Phaser、Bevy 等主流引擎，包含打击感（Juice）、像素规范、关卡与性能检查等实用模块。
 
-### 9. `xikhar/pixelcore`（410+ Star，48 小时新晋爆款）
+### 12. `xikhar/pixelcore`（820+ Star，持续升温）
 - **仓库地址**：https://github.com/xikhar/pixelcore
 - **核心价值**：`@xikhar` 开源的零依赖 WebGL2 像素艺术游戏与动画 Agent Skill，内置 2D 延迟光照引擎与无头截帧检查脚本；摒弃静态精灵图，用景深平面 + 剪影/法线/材质 + 实时光照算子 + 色板吸附生成“活着”的像素游戏与无缝循环动画。
+
+---
+
+## 去 AI 味写作与角色人设
+
+### 13. `Eas00000n/persona-loop`（90+ Star，24 小时新晋）
+- **仓库地址**：https://github.com/Eas00000n/persona-loop
+- **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。
