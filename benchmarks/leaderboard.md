@@ -1,5 +1,9 @@
 # Benchmark 实测总榜（Leaderboard）
 
+<p align="center">
+  <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
+</p>
+
 截至 `2026-12-08`，全库已完成 **100% 历史回测覆盖**（共实测 **31 条**，含 30 条历史提示词 + 1 条 2024 角色扮演校准反例）：
 - **PASS（通过收录，保留在 `prompts/` 主库）**：**10 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 外部视频生图模型受限）**：**10 条**（归档见 [watchlist.md](watchlist.md)）

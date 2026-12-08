@@ -66,7 +66,17 @@
 
 ---
 
-## 4. 格式与 Git 纪律
+## 4. 自动刷新总榜海报图（每次 Benchmark 更新必做）
+
+只要本轮新增了任意 Benchmark 实测记录（无论 `PASS`、`WATCHLIST` 还是 `REJECTED`），更新 `state/seen.json` 时必须给每条新记录填一句 20 字以内的 `shortSummary`（直指核心价值或翻车原因），然后按以下流程自动重绘并覆盖 `benchmarks/assets/benchmark-leaderboard.png`（`README.md` 与 `benchmarks/leaderboard.md` 直接引用此图）：
+
+1. 运行 `node benchmarks/scripts/render_poster.mjs`，基于最新 `state/seen.json` 自动生成 `benchmarks/.tmp/benchmark-poster.html`；
+2. 临时起一个本机 `127.0.0.1` 静态 HTTP 服务指向 `benchmarks/.tmp/`，用浏览器打开 `benchmark-poster.html` 做整页高清截图（`fullPage: true`），再关掉标签页与临时 HTTP 服务；
+3. 将截图转为 PNG 覆盖写入 `benchmarks/assets/benchmark-leaderboard.png`（例如 macOS 用 `sips -s format png <截图路径> --out benchmarks/assets/benchmark-leaderboard.png`），并打开图片确认无截断、无错位。
+
+---
+
+## 5. 格式与 Git 纪律
 
 - **中文优先**：每条提示词均提供自然流畅、可直接复制使用的中文版本（放在 ` ```text ` 代码块里），再附 1～2 句「为什么管用」、实测分差与已核实的出处链接。
 - 每次巡检前先 `git status --porcelain` 检查工作区干净，再 `git pull --ff-only origin main`；工作区脏或拉取冲突立即停止。

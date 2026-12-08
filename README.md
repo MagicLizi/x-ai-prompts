@@ -4,6 +4,10 @@
 
 > 核心原则：**不盲信 X 高赞标题党，全部先跑隔离 A/B 盲测 + 硬指标探针**。只有相对 2026 旗舰裸模型跑出 **净提升 Δ >= +1.5 分且无副作用** 的硬核提示词才会进入 `prompts/` 主库；测出来边际有效、天花板饱和或反作用翻车的，**全部脱敏留档**进 [观望档案](benchmarks/watchlist.md) 与 [打假/淘汰档案](benchmarks/rejected.md)。
 
+<p align="center">
+  <img src="benchmarks/assets/benchmark-leaderboard.png" alt="X AI Prompt Benchmark 自动盲测总榜" width="820" />
+</p>
+
 ---
 
 ## 目录导航（主库仅收 PASS，全库 100% 已实测）
