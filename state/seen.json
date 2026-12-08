@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-07T10:10:00+08:00",
-  "lastUpdatedAt": "2026-12-07T10:10:00+08:00",
+  "lastCheckedAt": "2026-12-08T10:10:00+08:00",
+  "lastUpdatedAt": "2026-12-08T10:10:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
-    "2128595523787431957"
+    "2128595523787431957",
+    "2130042833415393435",
+    "2130035188713545854",
+    "2130043733551059312",
+    "2130001004079055180",
+    "2129884001259454805",
+    "2129863506950307853",
+    "2129963024522018836"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -22,7 +29,18 @@
     "https://github.com/JuliusBrussee/caveman",
     "https://github.com/ibelick/skills",
     "https://github.com/zahT3/china",
-    "https://github.com/Eas00000n/persona-loop"
+    "https://github.com/Eas00000n/persona-loop",
+    "https://x.com/iamsupersocks/status/2130042833415393435",
+    "https://x.com/iamsupersocks/status/2130035188713545854",
+    "https://x.com/Klonzu/status/2130043733551059312",
+    "https://x.com/Zyvex_0x/status/2130001004079055180",
+    "https://x.com/AIwithWania/status/2129884001259454805",
+    "https://x.com/cutetoxicguy/status/2129863506950307853",
+    "https://x.com/icebakbum/status/2129963024522018836",
+    "https://github.com/iamsupersocks/cartable",
+    "https://github.com/Nutlope/hallmark",
+    "https://github.com/majidmanzarpour/threejs-game-skills",
+    "https://github.com/bakboem/ai-3d-character-pipeline"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -63,7 +81,14 @@
     "repo-caveman",
     "repo-ibelick-skills",
     "repo-zahT3-china",
-    "repo-persona-loop"
+    "repo-persona-loop",
+    "coding-builder-verifier-split",
+    "visual-hallmark-tiered-gates",
+    "visual-video-continuity-anti-interp",
+    "gamedev-deterministic-bot-qa",
+    "repo-hallmark",
+    "repo-threejs-game-skills",
+    "repo-ai-3d-character-pipeline"
   ],
   "entries": [
     {
@@ -273,6 +298,38 @@
       "author": "Eas00000n",
       "addedAt": "2026-12-07",
       "sourceUrl": "https://github.com/Eas00000n/persona-loop"
+    },
+    {
+      "slug": "coding-builder-verifier-split",
+      "category": "coding",
+      "title": "执行与只读验货分权",
+      "author": "@iamsupersocks / @Klonzu",
+      "addedAt": "2026-12-08",
+      "sourceUrl": "https://x.com/iamsupersocks/status/2130042833415393435"
+    },
+    {
+      "slug": "visual-hallmark-tiered-gates",
+      "category": "visual",
+      "title": "反 AI 味三级门禁与隐蔽穿帮黑名单",
+      "author": "Hassan El Mghari (Nutlope / Together AI)",
+      "addedAt": "2026-12-08",
+      "sourceUrl": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "slug": "visual-video-continuity-anti-interp",
+      "category": "visual",
+      "title": "AI 动作短片物理连续性锁",
+      "author": "@Zyvex_0x / @AIwithWania",
+      "addedAt": "2026-12-08",
+      "sourceUrl": "https://x.com/Zyvex_0x/status/2130001004079055180"
+    },
+    {
+      "slug": "gamedev-deterministic-bot-qa",
+      "category": "gamedev",
+      "title": "确定性随机种子 + 分档 Bot 试玩回归",
+      "author": "@majidmanzarpour",
+      "addedAt": "2026-12-08",
+      "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills"
     }
   ]
 }
