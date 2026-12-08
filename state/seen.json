@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-08T10:10:00+08:00",
-  "lastUpdatedAt": "2026-12-08T10:10:00+08:00",
+  "schemaVersion": 2,
+  "lastCheckedAt": "2026-12-08T10:35:00+08:00",
+  "lastUpdatedAt": "2026-12-08T10:35:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -88,7 +88,8 @@
     "gamedev-deterministic-bot-qa",
     "repo-hallmark",
     "repo-threejs-game-skills",
-    "repo-ai-3d-character-pipeline"
+    "repo-ai-3d-character-pipeline",
+    "writing-2024-roleplay-placebo"
   ],
   "entries": [
     {
@@ -97,7 +98,17 @@
       "title": "推翻重写",
       "author": "Boris Cherny",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-prove-it-works",
@@ -105,7 +116,17 @@
       "title": "自证跑通",
       "author": "Boris Cherny",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-poteto-unhinged-prompts",
@@ -113,7 +134,17 @@
       "title": "妄想压榨",
       "author": "@poteto",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://x.com/poteto/status/2126754224843473374"
+      "sourceUrl": "https://x.com/poteto/status/2126754224843473374",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-poteto-context-ablation",
@@ -121,7 +152,17 @@
       "title": "仓库规则审计与盲法消融",
       "author": "@poteto",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://x.com/poteto/status/2128595523787431957"
+      "sourceUrl": "https://x.com/poteto/status/2128595523787431957",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-karpathy-surgical-edits",
@@ -129,7 +170,17 @@
       "title": "外科手术约束",
       "author": "Andrej Karpathy",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills"
+      "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-anti-sycophancy",
@@ -137,7 +188,17 @@
       "title": "禁止拍马屁",
       "author": "X / AGENTS.md 社区",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-luinlee-no-secondary-labels",
@@ -145,7 +206,17 @@
       "title": "砍废话排版",
       "author": "@luinlee",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-ban-purple-gradient-template",
@@ -153,7 +224,17 @@
       "title": "封杀默认紫蓝模板",
       "author": "pbakaus / Leonxlnx",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/pbakaus/impeccable"
+      "sourceUrl": "https://github.com/pbakaus/impeccable",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-01-landing-page",
+        "baselineScore": 5.0,
+        "treatmentScore": 10.0,
+        "delta": 5.0,
+        "reportPath": "benchmarks/reports/2026-12-08-pilot-visual-anti-slop.md"
+      }
     },
     {
       "slug": "visual-emil-motion-rules",
@@ -161,7 +242,17 @@
       "title": "顶流动效铁律",
       "author": "Emil Kowalski",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/emilkowalski/skills"
+      "sourceUrl": "https://github.com/emilkowalski/skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-distill-and-art-director-review",
@@ -169,7 +260,17 @@
       "title": "减法聚焦 + 美术总监双端自审",
       "author": "pbakaus / Leonxlnx",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill"
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-hairline-surface-hierarchy",
@@ -177,7 +278,17 @@
       "title": "去廉价厚阴影",
       "author": "X 设计工程社区",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-anti-cinematic-ugc-realism",
@@ -185,7 +296,17 @@
       "title": "生图 / 拍视频去油腻大片感",
       "author": "Seedance 2.5 / @KobinFlow",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-core-toy-first",
@@ -193,7 +314,17 @@
       "title": "先做 1 个上头核心玩具",
       "author": "@levelsio",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-arcade-juice-hitstop",
@@ -201,7 +332,17 @@
       "title": "街机级打击感 / Juice 注入",
       "author": "gamedev-skills",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-pixel-integer-lock",
@@ -209,7 +350,17 @@
       "title": "像素与 2D 防糊锁格",
       "author": "gamedev-skills",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-zero-external-assets-webaudio",
@@ -217,7 +368,17 @@
       "title": "零外部素材防黑屏 + 实时合成音效",
       "author": "X Web 游戏社区",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-3d-first-frame-polish",
@@ -225,7 +386,17 @@
       "title": "3D 第一帧像成品",
       "author": "X 3D / WebGL 社区",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-auto-playtest-4-frames",
@@ -233,7 +404,17 @@
       "title": "自动试玩 + 4 帧美术自查",
       "author": "gamedev-skills",
       "addedAt": "2026-12-05",
-      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "writing-gkxspace-no-adverbials",
@@ -241,7 +422,17 @@
       "title": "六字真言：禁止使用状语",
       "author": "@gkxspace",
       "addedAt": "2026-12-05",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "writing-01-indie-devlog",
+        "baselineScore": 8.5,
+        "treatmentScore": 8.0,
+        "delta": -0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-pilot-writing-no-adverbials.md"
+      }
     },
     {
       "slug": "coding-grilling-decision-tree",
@@ -249,7 +440,17 @@
       "title": "设计树追问拷打",
       "author": "Matt Pocock / Boris Cherny",
       "addedAt": "2026-12-06",
-      "sourceUrl": "https://github.com/mattpocock/skills"
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-make-the-film-workprint",
@@ -257,7 +458,17 @@
       "title": "代码拍短片五步法",
       "author": "James Dimachkie",
       "addedAt": "2026-12-06",
-      "sourceUrl": "https://github.com/JamesDimachkie/make-the-film"
+      "sourceUrl": "https://github.com/JamesDimachkie/make-the-film",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-pixelcore-deferred-lighting",
@@ -265,7 +476,17 @@
       "title": "程序化实时算光像素风",
       "author": "@xikhar",
       "addedAt": "2026-12-06",
-      "sourceUrl": "https://github.com/xikhar/pixelcore"
+      "sourceUrl": "https://github.com/xikhar/pixelcore",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-caveman-terse-output",
@@ -273,7 +494,17 @@
       "title": "穴居人极简输出",
       "author": "Julius Brussee",
       "addedAt": "2026-12-07",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman"
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-extract-taste-canvas",
@@ -281,7 +512,17 @@
       "title": "用真代码画布提取视觉品味",
       "author": "Julien Thibeaut (@ibelick)",
       "addedAt": "2026-12-07",
-      "sourceUrl": "https://github.com/ibelick/skills"
+      "sourceUrl": "https://github.com/ibelick/skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-china-film-production-rules",
@@ -289,7 +530,17 @@
       "title": "AI 混剪短片制片铁律",
       "author": "zahT3",
       "addedAt": "2026-12-07",
-      "sourceUrl": "https://github.com/zahT3/china"
+      "sourceUrl": "https://github.com/zahT3/china",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "writing-persona-blind-review-loop",
@@ -297,7 +548,17 @@
       "title": "角色人设盲审自循环",
       "author": "Eas00000n",
       "addedAt": "2026-12-07",
-      "sourceUrl": "https://github.com/Eas00000n/persona-loop"
+      "sourceUrl": "https://github.com/Eas00000n/persona-loop",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "coding-builder-verifier-split",
@@ -305,7 +566,17 @@
       "title": "执行与只读验货分权",
       "author": "@iamsupersocks / @Klonzu",
       "addedAt": "2026-12-08",
-      "sourceUrl": "https://x.com/iamsupersocks/status/2130042833415393435"
+      "sourceUrl": "https://x.com/iamsupersocks/status/2130042833415393435",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-hallmark-tiered-gates",
@@ -313,7 +584,17 @@
       "title": "反 AI 味三级门禁与隐蔽穿帮黑名单",
       "author": "Hassan El Mghari (Nutlope / Together AI)",
       "addedAt": "2026-12-08",
-      "sourceUrl": "https://github.com/Nutlope/hallmark"
+      "sourceUrl": "https://github.com/Nutlope/hallmark",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "visual-video-continuity-anti-interp",
@@ -321,7 +602,17 @@
       "title": "AI 动作短片物理连续性锁",
       "author": "@Zyvex_0x / @AIwithWania",
       "addedAt": "2026-12-08",
-      "sourceUrl": "https://x.com/Zyvex_0x/status/2130001004079055180"
+      "sourceUrl": "https://x.com/Zyvex_0x/status/2130001004079055180",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
     },
     {
       "slug": "gamedev-deterministic-bot-qa",
@@ -329,7 +620,48 @@
       "title": "确定性随机种子 + 分档 Bot 试玩回归",
       "author": "@majidmanzarpour",
       "addedAt": "2026-12-08",
-      "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills"
+      "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "legacy-untested",
+        "testedAt": null,
+        "taskId": null,
+        "baselineScore": null,
+        "treatmentScore": null,
+        "delta": null,
+        "reportPath": null
+      }
+    }
+  ],
+  "benchmarkEnabledSince": "2026-12-08",
+  "rejectedEntries": [
+    {
+      "slug": "writing-2024-roleplay-placebo",
+      "category": "writing",
+      "title": "经典 2024「20 年顶级专家 + 深呼吸」角色扮演套话",
+      "author": "2024 角色扮演套话（门禁校准反例）",
+      "testedAt": "2026-12-08",
+      "taskId": "writing-01-indie-devlog",
+      "baselineScore": 8.0,
+      "treatmentScore": 8.5,
+      "delta": 0.5,
+      "reason": "未达到 +1.5 门槛，且在核心去 AI 味维度反而倒退 -0.5（诱发运营腔对仗与感叹号模板收尾）",
+      "reportPath": "benchmarks/reports/2026-12-08-pilot-roleplay-placebo.md"
+    }
+  ],
+  "watchlistEntries": [
+    {
+      "slug": "writing-gkxspace-no-adverbials",
+      "category": "writing",
+      "title": "六字真言：禁止使用状语（短口语帖条件边界回测）",
+      "author": "@gkxspace",
+      "testedAt": "2026-12-08",
+      "taskId": "writing-01-indie-devlog",
+      "baselineScore": 8.5,
+      "treatmentScore": 8.0,
+      "delta": -0.5,
+      "reason": "2026 旗舰裸模型在短口语帖上已为 0 状语，强行禁用反导致短句偏机械；仅建议长文/公文翻译腔重时按需使用",
+      "reportPath": "benchmarks/reports/2026-12-08-pilot-writing-no-adverbials.md"
     }
   ]
 }

@@ -3,3 +3,5 @@
 *.bak
 .env
 .env.*
+.sanitize-blocklist.local
+benchmarks/.tmp/
