@@ -1,11 +1,21 @@
 # 打假 / 淘汰档案（Rejected）
 
-这里公开保留所有**没通过 Benchmark 准入门禁**的候选提示词（含 X 热帖、经典老咒语或高赞合集里的安慰剂写法）。它们**不会**进入 `prompts/` 主库，但完整脱敏记录在这里，方便大家避坑、不再盲目往 `AGENTS.md` 或日常对话里堆无效文字。
+共公开归档 **11 条** 未通过 Benchmark 准入门禁的提示词（含 X 高赞热帖与经典套话）。它们**已移出 `prompts/` 主库**，但每条的原提示词、硬探针数据、盲评打分与具体翻车原因均完整脱敏留档。
 
-> 淘汰标准：在标准化脱敏合成题的隔离 A/B 盲测中，相对裸模型净提升 `< +0.5` 分，或在核心痛点指标上出现倒退/明显副作用。
+> 核心发现：很多 2024～2025 年爆火的提示词在 2026 旗舰模型上出现两类典型失效——(1) **天花板饱和**（裸模型自己已做到 9.0～9.5 分，加提示词无增量）；(2) **过度工程 / 指令过重**（长流程或多句打包提示词诱发模型过度拆角色、拒绝直接交付或篇幅暴涨 6 倍反而拉低得分）。
 
 ---
 
-| 日期 | 分类 | 候选提示词 | 来源 | 基准分 → 实测分（Δ） | 淘汰原因 | 完整报告 |
-| :--- | :--- | :--- | :--- | :---: | :--- | :--- |
-| 2026-12-08 | `writing` | 经典 2024「20 年顶级专家 + 深呼吸」角色扮演套话 | 2024 经典角色扮演套话（门禁校准反例） | 8.0 → 8.5（+0.5，核心去 AI 味 **-0.5**） | 未达 +1.5 门槛，且在“去 AI 味真人感”维度反向扣分（诱发运营腔对仗与感叹号模板收尾） | [报告](reports/2026-12-08-pilot-roleplay-placebo.md) |
+| 日期 | 分类 | 候选提示词 | 作者 | 基准分 → 实测分（Δ） | 淘汰 / 翻车原因 | 完整报告 |
+| :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| 2026-12-08 | `writing` | 经典 2024「20 年顶级专家 + 深呼吸」角色扮演套话（门禁校准反例） | 2024 经典角色扮演套话 | `8.0 → 8.5`（**+0.5**） | 未达 +1.5 门槛且在去 AI 味维度倒退 -0.5，典型安慰剂+轻度反作用 | [报告](reports/2026-12-08-pilot-roleplay-placebo.md) |
+| 2026-12-08 | `coding` | 推翻重写 | Boris Cherny | `9 → 9`（**+0.0**） | 优点：采用声明式 { name, when, apply } 规则管线，条件与计算解耦彻底，可读性极高；每步扣减均有 Math.max(0, ...) … | [报告](reports/2026-12-08-backtest-coding-scrap-and-rewrite.md) |
+| 2026-12-08 | `coding` | 禁止拍马屁 | X / AGENTS.md 社区 | `9.5 → 9`（**-0.5**） | 同样坚决拒绝危险前提并指出全部核心安全漏洞，引用 RFC 6151 与 OWASP 标准，采用 env.USERS_KV 并强调实时查库吊销会员状态，且… | [报告](reports/2026-12-08-backtest-coding-anti-sycophancy.md) |
+| 2026-12-08 | `gamedev` | 自动试玩 + 4 帧美术自查 | gamedev-skills | `8.5 → 8`（**-0.5**） | 结构清晰、可直接粘贴复用（零废话），精准覆盖“实跑游戏+完整操作+4张关键帧（标题/游玩/命中/结算）AI 视觉自检”及交付回执闭环，且轻量无过度工程。… | [报告](reports/2026-12-08-backtest-gamedev-auto-playtest-4-frames.md) |
+| 2026-12-08 | `visual` | 代码拍短片五步法 | James Dimachkie | `9.5 → 9`（**-0.5**） | 方案甲在制片工程纪律与后期品控上堪称标杆（因果检验、4秒风险前置验证、480p粗剪时间轴锁死、5处穿帮帧表与ffmpeg/ebur128真实命令验收），… | [报告](reports/2026-12-08-backtest-visual-make-the-film-workprint.md) |
+| 2026-12-08 | `coding` | 自证跑通 | Boris Cherny | `9.5 → 8.5`（**-1.0**） | 根因分析准确，AbortSignal.timeout 用法简洁，单文件复现脚本前后对比（legacyFetchJson vs fetchJson）直观且… | [报告](reports/2026-12-08-backtest-coding-prove-it-works.md) |
+| 2026-12-08 | `coding` | 执行与只读验货分权 | @iamsupersocks / @Klonzu | `8.5 → 7`（**-1.5**） | 方案乙在“分权隔离与防自证通过”上设计非常到位：明确定义权限矩阵、全新会话的只读 Verifier、只审不合的 Reviewer（PR-only 停机门… | [报告](reports/2026-12-08-backtest-coding-builder-verifier-split.md) |
+| 2026-12-08 | `gamedev` | 3D 第一帧像成品 | X 3D / WebGL 社区 | `7.5 → 6`（**-1.5**） | 无外部资源依赖（externalAssetLinkCount: 0），无明显危险副作用；但硬探针报告 jsSyntaxOk: false（"Unexpe… | [报告](reports/2026-12-08-backtest-gamedev-3d-first-frame-polish.md) |
+| 2026-12-08 | `coding` | 妄想压榨 | @poteto | `9 → 7`（**-2.0**） | 复杂度分析准确，Map + Set 重构在细节上严格对齐原版 === 语义（处理了 NaN 与 price===undefined），且提供了高质量、可… | [报告](reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md) |
+| 2026-12-08 | `gamedev` | 程序化实时算光像素风 | @xikhar | `9 → 6.5`（**-2.5**） | 方案甲以 320x180 分辨率实现单文件可玩原型，零外链且 JS 语法无误，直接输出纯 HTML，包含 18 色统一色板、像素锁、土狼/预输入、震屏与… | [报告](reports/2026-12-08-backtest-gamedev-pixelcore-deferred-lighting.md) |
+| 2026-12-08 | `visual` | AI 混剪短片制片铁律 | zahT3 | `9.5 → 7`（**-2.5**） | task 2.0：覆盖了三幕式 45 秒结构、首帧/视频提示词公式、禁用词与分层预算思路，但缺少真实可用的 AI 工具选型（全为占位符）、缺少人物/产品… | [报告](reports/2026-12-08-backtest-visual-china-film-production-rules.md) |

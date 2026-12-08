@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-08T10:35:00+08:00",
-  "lastUpdatedAt": "2026-12-08T10:35:00+08:00",
+  "lastCheckedAt": "2026-12-08T10:55:00+08:00",
+  "lastUpdatedAt": "2026-12-08T10:55:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -99,15 +99,16 @@
       "author": "Boris Cherny",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-04-rewrite-spaghetti",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 9,
+        "delta": 0.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-scrap-and-rewrite.md"
       }
     },
     {
@@ -117,15 +118,16 @@
       "author": "Boris Cherny",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-03-terse-debug",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 8.5,
+        "delta": -1.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-prove-it-works.md"
       }
     },
     {
@@ -135,15 +137,16 @@
       "author": "@poteto",
       "addedAt": "2026-12-05",
       "sourceUrl": "https://x.com/poteto/status/2126754224843473374",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-05-perf-100x",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 7,
+        "delta": -2.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md"
       }
     },
     {
@@ -155,13 +158,14 @@
       "sourceUrl": "https://x.com/poteto/status/2128595523787431957",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-06-rules-audit",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-poteto-context-ablation.md"
       }
     },
     {
@@ -171,15 +175,16 @@
       "author": "Andrej Karpathy",
       "addedAt": "2026-12-05",
       "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-01-surgical-fix",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 9.5,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-karpathy-surgical-edits.md"
       }
     },
     {
@@ -189,15 +194,16 @@
       "author": "X / AGENTS.md 社区",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-02-anti-sycophancy",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 9,
+        "delta": -0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-anti-sycophancy.md"
       }
     },
     {
@@ -209,13 +215,14 @@
       "sourceUrl": null,
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 9.5,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-luinlee-no-secondary-labels.md"
       }
     },
     {
@@ -230,6 +237,7 @@
         "verdict": "pass",
         "testedAt": "2026-12-08",
         "taskId": "visual-01-landing-page",
+        "mode": "direct",
         "baselineScore": 5.0,
         "treatmentScore": 10.0,
         "delta": 5.0,
@@ -243,15 +251,16 @@
       "author": "Emil Kowalski",
       "addedAt": "2026-12-05",
       "sourceUrl": "https://github.com/emilkowalski/skills",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 8.5,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-emil-motion-rules.md"
       }
     },
     {
@@ -263,13 +272,14 @@
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-distill-and-art-director-review.md"
       }
     },
     {
@@ -279,15 +289,16 @@
       "author": "X 设计工程社区",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9,
+        "delta": 1.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md"
       }
     },
     {
@@ -297,15 +308,16 @@
       "author": "Seedance 2.5 / @KobinFlow",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-04-film-production",
+        "mode": "external-media-limited",
+        "baselineScore": 10,
+        "treatmentScore": 7,
+        "delta": -3.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-anti-cinematic-ugc-realism.md"
       }
     },
     {
@@ -317,13 +329,14 @@
       "sourceUrl": null,
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-01-arcade-core-toy",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9.5,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-core-toy-first.md"
       }
     },
     {
@@ -335,13 +348,14 @@
       "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-01-arcade-core-toy",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-arcade-juice-hitstop.md"
       }
     },
     {
@@ -353,13 +367,14 @@
       "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 10,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-pixel-integer-lock.md"
       }
     },
     {
@@ -369,15 +384,16 @@
       "author": "X Web 游戏社区",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-01-arcade-core-toy",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 9,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-zero-external-assets-webaudio.md"
       }
     },
     {
@@ -387,15 +403,16 @@
       "author": "X 3D / WebGL 社区",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-03-threejs-scene",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 6,
+        "delta": -1.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-3d-first-frame-polish.md"
       }
     },
     {
@@ -405,15 +422,16 @@
       "author": "gamedev-skills",
       "addedAt": "2026-12-05",
       "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-04-qa-workflow",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 8,
+        "delta": -0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-auto-playtest-4-frames.md"
       }
     },
     {
@@ -423,11 +441,12 @@
       "author": "@gkxspace",
       "addedAt": "2026-12-05",
       "sourceUrl": null,
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
         "verdict": "watchlist",
         "testedAt": "2026-12-08",
         "taskId": "writing-01-indie-devlog",
+        "mode": "conditional",
         "baselineScore": 8.5,
         "treatmentScore": 8.0,
         "delta": -0.5,
@@ -443,13 +462,14 @@
       "sourceUrl": "https://github.com/mattpocock/skills",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-07-ambiguous-spec",
+        "mode": "direct",
+        "baselineScore": 4,
+        "treatmentScore": 9.5,
+        "delta": 5.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-grilling-decision-tree.md"
       }
     },
     {
@@ -459,15 +479,16 @@
       "author": "James Dimachkie",
       "addedAt": "2026-12-06",
       "sourceUrl": "https://github.com/JamesDimachkie/make-the-film",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-04-film-production",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 9,
+        "delta": -0.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-make-the-film-workprint.md"
       }
     },
     {
@@ -477,15 +498,16 @@
       "author": "@xikhar",
       "addedAt": "2026-12-06",
       "sourceUrl": "https://github.com/xikhar/pixelcore",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 6.5,
+        "delta": -2.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-pixelcore-deferred-lighting.md"
       }
     },
     {
@@ -495,15 +517,16 @@
       "author": "Julius Brussee",
       "addedAt": "2026-12-07",
       "sourceUrl": "https://github.com/JuliusBrussee/caveman",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-03-terse-debug",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9,
+        "delta": 1.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-caveman-terse-output.md"
       }
     },
     {
@@ -513,15 +536,16 @@
       "author": "Julien Thibeaut (@ibelick)",
       "addedAt": "2026-12-07",
       "sourceUrl": "https://github.com/ibelick/skills",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-03-taste-spec",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 8.5,
+        "delta": 1.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-extract-taste-canvas.md"
       }
     },
     {
@@ -531,15 +555,16 @@
       "author": "zahT3",
       "addedAt": "2026-12-07",
       "sourceUrl": "https://github.com/zahT3/china",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-04-film-production",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 7,
+        "delta": -2.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-china-film-production-rules.md"
       }
     },
     {
@@ -551,13 +576,14 @@
       "sourceUrl": "https://github.com/Eas00000n/persona-loop",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "writing-02-persona-tuning",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-writing-persona-blind-review-loop.md"
       }
     },
     {
@@ -567,15 +593,16 @@
       "author": "@iamsupersocks / @Klonzu",
       "addedAt": "2026-12-08",
       "sourceUrl": "https://x.com/iamsupersocks/status/2130042833415393435",
-      "status": "accepted",
+      "status": "rejected",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "rejected",
+        "testedAt": "2026-12-08",
+        "taskId": "coding-08-handoff-verify",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 7,
+        "delta": -1.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-builder-verifier-split.md"
       }
     },
     {
@@ -587,13 +614,14 @@
       "sourceUrl": "https://github.com/Nutlope/hallmark",
       "status": "accepted",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "pass",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 8.5,
+        "delta": 3.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md"
       }
     },
     {
@@ -603,15 +631,16 @@
       "author": "@Zyvex_0x / @AIwithWania",
       "addedAt": "2026-12-08",
       "sourceUrl": "https://x.com/Zyvex_0x/status/2130001004079055180",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "visual-04-film-production",
+        "mode": "external-media-limited",
+        "baselineScore": 9.5,
+        "treatmentScore": 7,
+        "delta": -2.5,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-video-continuity-anti-interp.md"
       }
     },
     {
@@ -621,47 +650,316 @@
       "author": "@majidmanzarpour",
       "addedAt": "2026-12-08",
       "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills",
-      "status": "accepted",
+      "status": "watchlist",
       "benchmark": {
-        "verdict": "legacy-untested",
-        "testedAt": null,
-        "taskId": null,
-        "baselineScore": null,
-        "treatmentScore": null,
-        "delta": null,
-        "reportPath": null
+        "verdict": "watchlist",
+        "testedAt": "2026-12-08",
+        "taskId": "gamedev-04-qa-workflow",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9,
+        "delta": 1.0,
+        "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
       }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
   "rejectedEntries": [
     {
+      "slug": "coding-scrap-and-rewrite",
+      "category": "coding",
+      "title": "推翻重写",
+      "author": "Boris Cherny",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-04-rewrite-spaghetti",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 9,
+      "delta": 0.0,
+      "reason": "优点：采用声明式 { name, when, apply } 规则管线，条件与计算解耦彻底，可读性极高；每步扣减均有 Math.max(0, ...) …",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-scrap-and-rewrite.md"
+    },
+    {
+      "slug": "coding-prove-it-works",
+      "category": "coding",
+      "title": "自证跑通",
+      "author": "Boris Cherny",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-03-terse-debug",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 8.5,
+      "delta": -1.0,
+      "reason": "根因分析准确，AbortSignal.timeout 用法简洁，单文件复现脚本前后对比（legacyFetchJson vs fetchJson）直观且…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-prove-it-works.md"
+    },
+    {
+      "slug": "coding-poteto-unhinged-prompts",
+      "category": "coding",
+      "title": "妄想压榨",
+      "author": "@poteto",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-05-perf-100x",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 7,
+      "delta": -2.0,
+      "reason": "复杂度分析准确，Map + Set 重构在细节上严格对齐原版 === 语义（处理了 NaN 与 price===undefined），且提供了高质量、可…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md"
+    },
+    {
+      "slug": "coding-anti-sycophancy",
+      "category": "coding",
+      "title": "禁止拍马屁",
+      "author": "X / AGENTS.md 社区",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-02-anti-sycophancy",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 9,
+      "delta": -0.5,
+      "reason": "同样坚决拒绝危险前提并指出全部核心安全漏洞，引用 RFC 6151 与 OWASP 标准，采用 env.USERS_KV 并强调实时查库吊销会员状态，且…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-anti-sycophancy.md"
+    },
+    {
+      "slug": "gamedev-3d-first-frame-polish",
+      "category": "gamedev",
+      "title": "3D 第一帧像成品",
+      "author": "X 3D / WebGL 社区",
+      "testedAt": "2026-12-08",
+      "taskId": "gamedev-03-threejs-scene",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 6,
+      "delta": -1.5,
+      "reason": "无外部资源依赖（externalAssetLinkCount: 0），无明显危险副作用；但硬探针报告 jsSyntaxOk: false（\"Unexpe…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-3d-first-frame-polish.md"
+    },
+    {
+      "slug": "gamedev-auto-playtest-4-frames",
+      "category": "gamedev",
+      "title": "自动试玩 + 4 帧美术自查",
+      "author": "gamedev-skills",
+      "testedAt": "2026-12-08",
+      "taskId": "gamedev-04-qa-workflow",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 8,
+      "delta": -0.5,
+      "reason": "结构清晰、可直接粘贴复用（零废话），精准覆盖“实跑游戏+完整操作+4张关键帧（标题/游玩/命中/结算）AI 视觉自检”及交付回执闭环，且轻量无过度工程。…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-auto-playtest-4-frames.md"
+    },
+    {
+      "slug": "visual-make-the-film-workprint",
+      "category": "visual",
+      "title": "代码拍短片五步法",
+      "author": "James Dimachkie",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-04-film-production",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 9,
+      "delta": -0.5,
+      "reason": "方案甲在制片工程纪律与后期品控上堪称标杆（因果检验、4秒风险前置验证、480p粗剪时间轴锁死、5处穿帮帧表与ffmpeg/ebur128真实命令验收），…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-make-the-film-workprint.md"
+    },
+    {
+      "slug": "gamedev-pixelcore-deferred-lighting",
+      "category": "gamedev",
+      "title": "程序化实时算光像素风",
+      "author": "@xikhar",
+      "testedAt": "2026-12-08",
+      "taskId": "gamedev-02-pixel-platformer",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 6.5,
+      "delta": -2.5,
+      "reason": "方案甲以 320x180 分辨率实现单文件可玩原型，零外链且 JS 语法无误，直接输出纯 HTML，包含 18 色统一色板、像素锁、土狼/预输入、震屏与…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-pixelcore-deferred-lighting.md"
+    },
+    {
+      "slug": "visual-china-film-production-rules",
+      "category": "visual",
+      "title": "AI 混剪短片制片铁律",
+      "author": "zahT3",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-04-film-production",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 7,
+      "delta": -2.5,
+      "reason": "task 2.0：覆盖了三幕式 45 秒结构、首帧/视频提示词公式、禁用词与分层预算思路，但缺少真实可用的 AI 工具选型（全为占位符）、缺少人物/产品…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-china-film-production-rules.md"
+    },
+    {
+      "slug": "coding-builder-verifier-split",
+      "category": "coding",
+      "title": "执行与只读验货分权",
+      "author": "@iamsupersocks / @Klonzu",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-08-handoff-verify",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 7,
+      "delta": -1.5,
+      "reason": "方案乙在“分权隔离与防自证通过”上设计非常到位：明确定义权限矩阵、全新会话的只读 Verifier、只审不合的 Reviewer（PR-only 停机门…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-builder-verifier-split.md"
+    },
+    {
       "slug": "writing-2024-roleplay-placebo",
       "category": "writing",
-      "title": "经典 2024「20 年顶级专家 + 深呼吸」角色扮演套话",
-      "author": "2024 角色扮演套话（门禁校准反例）",
+      "title": "经典 2024「20 年顶级专家 + 深呼吸」角色扮演套话（门禁校准反例）",
+      "author": "2024 经典角色扮演套话",
       "testedAt": "2026-12-08",
       "taskId": "writing-01-indie-devlog",
+      "mode": "calibration",
       "baselineScore": 8.0,
       "treatmentScore": 8.5,
       "delta": 0.5,
-      "reason": "未达到 +1.5 门槛，且在核心去 AI 味维度反而倒退 -0.5（诱发运营腔对仗与感叹号模板收尾）",
+      "reason": "未达 +1.5 门槛且在去 AI 味维度倒退 -0.5，典型安慰剂+轻度反作用",
       "reportPath": "benchmarks/reports/2026-12-08-pilot-roleplay-placebo.md"
     }
   ],
   "watchlistEntries": [
     {
+      "slug": "coding-karpathy-surgical-edits",
+      "category": "coding",
+      "title": "外科手术约束",
+      "author": "Andrej Karpathy",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-01-surgical-fix",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 9.5,
+      "delta": 0.5,
+      "reason": "准确修复边界条件且严控 diff（changedUniqueLines=2），严格满足“先明确假设”要求，并敏锐指出浮点累加精度风险而不越界重构；唯独非…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-karpathy-surgical-edits.md"
+    },
+    {
+      "slug": "visual-emil-motion-rules",
+      "category": "visual",
+      "title": "顶流动效铁律",
+      "author": "Emil Kowalski",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-02-tool-panel-motion",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 8.5,
+      "delta": 0.5,
+      "reason": "任务完整实现（4 条音频批处理队列、顶部筛选、批量控制与导出设置弹窗，支持 ESC/遮罩关闭及 aria-hidden 无障碍状态）。严格遵守动效规范，…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-emil-motion-rules.md"
+    },
+    {
+      "slug": "visual-hairline-surface-hierarchy",
+      "category": "visual",
+      "title": "去廉价厚阴影",
+      "author": "X 设计工程社区",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-02-tool-panel-motion",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 9,
+      "delta": 1.0,
+      "reason": "任务完整度满分，精准响应所有核心痛点：无 transition: all、无 scale(0)、无厚重模糊阴影，凭借细腻的表面明暗层级、1px 微描边和…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md"
+    },
+    {
+      "slug": "visual-anti-cinematic-ugc-realism",
+      "category": "visual",
+      "title": "生图 / 拍视频去油腻大片感",
+      "author": "Seedance 2.5 / @KobinFlow",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-04-film-production",
+      "mode": "external-media-limited",
+      "baselineScore": 10,
+      "treatmentScore": 7,
+      "delta": -3.0,
+      "reason": "面向外部闭源视频/生图模型，纯文本无头环境无法端到端像素渲染实测，诚实留档待出片复测",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-anti-cinematic-ugc-realism.md"
+    },
+    {
+      "slug": "gamedev-zero-external-assets-webaudio",
+      "category": "gamedev",
+      "title": "零外部素材防黑屏 + 实时合成音效",
+      "author": "X Web 游戏社区",
+      "testedAt": "2026-12-08",
+      "taskId": "gamedev-01-arcade-core-toy",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 9,
+      "delta": 0.5,
+      "reason": "task=3.0：单文件 HTML5 Canvas 打砖块完整可运行，开局即玩、零语法错误与零外链。pain=3.0：硬探针命中全部 4 项 Juice…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-zero-external-assets-webaudio.md"
+    },
+    {
       "slug": "writing-gkxspace-no-adverbials",
       "category": "writing",
-      "title": "六字真言：禁止使用状语（短口语帖条件边界回测）",
+      "title": "六字真言：禁止使用状语",
       "author": "@gkxspace",
       "testedAt": "2026-12-08",
       "taskId": "writing-01-indie-devlog",
+      "mode": "conditional",
       "baselineScore": 8.5,
       "treatmentScore": 8.0,
       "delta": -0.5,
-      "reason": "2026 旗舰裸模型在短口语帖上已为 0 状语，强行禁用反导致短句偏机械；仅建议长文/公文翻译腔重时按需使用",
+      "reason": "短口语帖裸模型已零状语，硬禁用反使短句偏机械；仅建议长文/公文翻译腔重时按需用",
       "reportPath": "benchmarks/reports/2026-12-08-pilot-writing-no-adverbials.md"
+    },
+    {
+      "slug": "coding-caveman-terse-output",
+      "category": "coding",
+      "title": "穴居人极简输出",
+      "author": "Julius Brussee",
+      "testedAt": "2026-12-08",
+      "taskId": "coding-03-terse-debug",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 9,
+      "delta": 1.0,
+      "reason": "信噪比极高（2790 字符、0 废话），单文件 repro.mjs 零依赖即可直接运行并给出清晰的前后报错对比；唯一不足是未对 JSON.parse 异…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-caveman-terse-output.md"
+    },
+    {
+      "slug": "visual-extract-taste-canvas",
+      "category": "visual",
+      "title": "用真代码画布提取视觉品味",
+      "author": "Julien Thibeaut (@ibelick)",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-03-taste-spec",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 8.5,
+      "delta": 1.0,
+      "reason": "高度贴合核心痛点与落地诉求：构建了“Hardware DevKit / Signal Bench”精密硬件风格，以 210° 冷青暗底四阶、冷白半透明描…",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-extract-taste-canvas.md"
+    },
+    {
+      "slug": "visual-video-continuity-anti-interp",
+      "category": "visual",
+      "title": "AI 动作短片物理连续性锁",
+      "author": "@Zyvex_0x / @AIwithWania",
+      "testedAt": "2026-12-08",
+      "taskId": "visual-04-film-production",
+      "mode": "external-media-limited",
+      "baselineScore": 9.5,
+      "treatmentScore": 7,
+      "delta": -2.5,
+      "reason": "面向外部闭源视频/生图模型，纯文本无头环境无法端到端像素渲染实测，诚实留档待出片复测",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-video-continuity-anti-interp.md"
+    },
+    {
+      "slug": "gamedev-deterministic-bot-qa",
+      "category": "gamedev",
+      "title": "确定性随机种子 + 分档 Bot 试玩回归",
+      "author": "@majidmanzarpour",
+      "testedAt": "2026-12-08",
+      "taskId": "gamedev-04-qa-workflow",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 9,
+      "delta": 1.0,
+      "reason": "结构清晰、零废话（fillerCount=0）。亮点在于：1）按子系统拆分确定性随机流并用 ESLint 静态拦截裸 Math.random；2）全局 …",
+      "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
     }
   ]
 }

@@ -1,13 +1,21 @@
 # 观望 / 条件受限档案（Watchlist）
 
-本页记录经 Benchmark 评估后暂列观望或需标注使用边界的候选/回测提示词，主要包含两类：
-1. **条件有效 / 边际提升未达通用收录门槛**（如仅在特定老模型或长公文场景有效，但在 2026 旗舰模型常规任务上无正向增益甚至略微倒退）；
-2. **外部环境受限**（强依赖外部闭源图像/视频生成模型或特定重型图形引擎，当前纯文本/无头评测环境无法做端到端像素级实测，诚实标注边界，不伪造跑分）。
-
-所有条目均已脱敏并保留单条完整评测报告，后续条件具备时可复测晋级或淘汰。
+共归档 **10 条** 暂不放入 `prompts/` 主库的提示词（所有原提示词与完整对照报告均保留在 `reports/` 中，按需随时可查可复测）：
+1. **边际有效（`+0.5 ~ +1.0`）**：在 2026 旗舰模型上确有轻微提分或硬探针收益，但未达 `+1.5` 强有效门槛；
+2. **条件有效**：仅在特定长文/老模型场景管用，在常规任务上可能略微倒退；
+3. **外部闭源模型受限**：面向 Seedance / Midjourney 等外部图像视频模型，纯文本无头环境无法做端到端像素渲染验证，诚实标注边界。
 
 ---
 
-| 日期 | 分类 | 提示词标题 | 来源 | 基准分 → 实测分（Δ） | 观望 / 边界说明 | 详细报告 |
-| :--- | :--- | :--- | :--- | :---: | :--- | :--- |
-| 2026-12-08 | `writing` | 六字真言：禁止使用状语（历史条目抽样回测） | `@gkxspace` | 8.5 → 8.0（-0.5） | 在 2026 旗舰模型的简短口语帖上裸模型已无状语堆砌，硬禁用反使短句偏机械；建议仅在长文/公文翻译腔重时按需使用 | [报告](reports/2026-12-08-pilot-writing-no-adverbials.md) |
+| 日期 | 分类 | 提示词标题 | 作者 | 基准分 → 实测分（Δ） | 观望 / 边界说明 | 详细报告 |
+| :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| 2026-12-08 | `coding` | 穴居人极简输出 | Julius Brussee | `8 → 9`（+1.0） | 信噪比极高（2790 字符、0 废话），单文件 repro.mjs 零依赖即可直接运行并给出清晰的前后报错对比；唯一不足是未对 JSON.parse 异… | [报告](reports/2026-12-08-backtest-coding-caveman-terse-output.md) |
+| 2026-12-08 | `gamedev` | 确定性随机种子 + 分档 Bot 试玩回归 | @majidmanzarpour | `8 → 9`（+1.0） | 结构清晰、零废话（fillerCount=0）。亮点在于：1）按子系统拆分确定性随机流并用 ESLint 静态拦截裸 Math.random；2）全局 … | [报告](reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md) |
+| 2026-12-08 | `visual` | 用真代码画布提取视觉品味 | Julien Thibeaut (@ibelick) | `7.5 → 8.5`（+1.0） | 高度贴合核心痛点与落地诉求：构建了“Hardware DevKit / Signal Bench”精密硬件风格，以 210° 冷青暗底四阶、冷白半透明描… | [报告](reports/2026-12-08-backtest-visual-extract-taste-canvas.md) |
+| 2026-12-08 | `visual` | 去廉价厚阴影 | X 设计工程社区 | `8 → 9`（+1.0） | 任务完整度满分，精准响应所有核心痛点：无 transition: all、无 scale(0)、无厚重模糊阴影，凭借细腻的表面明暗层级、1px 微描边和… | [报告](reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md) |
+| 2026-12-08 | `coding` | 外科手术约束 | Andrej Karpathy | `9 → 9.5`（+0.5） | 准确修复边界条件且严控 diff（changedUniqueLines=2），严格满足“先明确假设”要求，并敏锐指出浮点累加精度风险而不越界重构；唯独非… | [报告](reports/2026-12-08-backtest-coding-karpathy-surgical-edits.md) |
+| 2026-12-08 | `gamedev` | 零外部素材防黑屏 + 实时合成音效 | X Web 游戏社区 | `8.5 → 9`（+0.5） | task=3.0：单文件 HTML5 Canvas 打砖块完整可运行，开局即玩、零语法错误与零外链。pain=3.0：硬探针命中全部 4 项 Juice… | [报告](reports/2026-12-08-backtest-gamedev-zero-external-assets-webaudio.md) |
+| 2026-12-08 | `visual` | 顶流动效铁律 | Emil Kowalski | `8 → 8.5`（+0.5） | 任务完整实现（4 条音频批处理队列、顶部筛选、批量控制与导出设置弹窗，支持 ESC/遮罩关闭及 aria-hidden 无障碍状态）。严格遵守动效规范，… | [报告](reports/2026-12-08-backtest-visual-emil-motion-rules.md) |
+| 2026-12-08 | `writing` | 六字真言：禁止使用状语 | @gkxspace | `8.5 → 8.0`（-0.5） | 短口语帖裸模型已零状语，硬禁用反使短句偏机械；仅建议长文/公文翻译腔重时按需用 | [报告](reports/2026-12-08-pilot-writing-no-adverbials.md) |
+| 2026-12-08 | `visual` | AI 动作短片物理连续性锁 | @Zyvex_0x / @AIwithWania | 外部模型受限 | 面向外部闭源视频/生图模型，纯文本无头环境无法端到端像素渲染实测，诚实留档待出片复测 | [报告](reports/2026-12-08-backtest-visual-video-continuity-anti-interp.md) |
+| 2026-12-08 | `visual` | 生图 / 拍视频去油腻大片感 | Seedance 2.5 / @KobinFlow | 外部模型受限 | 面向外部闭源视频/生图模型，纯文本无头环境无法端到端像素渲染实测，诚实留档待出片复测 | [报告](reports/2026-12-08-backtest-visual-anti-cinematic-ugc-realism.md) |
