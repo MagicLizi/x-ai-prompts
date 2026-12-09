@@ -1,6 +1,6 @@
 # 高星开源 Agent Skills 仓库精选
 
-下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-08`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
+下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-09`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
 
 ---
 
@@ -72,7 +72,11 @@
 - **仓库地址**：https://github.com/xikhar/pixelcore
 - **核心价值**：`@xikhar` 开源的零依赖 WebGL2 像素艺术游戏与动画 Agent Skill，内置 2D 延迟光照引擎与无头截帧检查脚本；摒弃静态精灵图，用景深平面 + 剪影/法线/材质 + 实时光照算子 + 色板吸附生成“活着”的像素游戏与无缝循环动画。
 
-### 15. `bakboem/ai-3d-character-pipeline`（24 小时新晋热议，X 179 赞 / 245 收藏）
+### 15. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
+- **仓库地址**：https://github.com/MengTo/Skills
+- **核心价值**：设计师兼开发者 `@MengTo` 持续维护的跨 Agent 技能库（适配 Claude Code / Codex / Cursor），其中 `agent-skills/game-development` 目录包含 40 余个细分游戏开发 Skill，覆盖动作战斗状态机（`design-action-combat`）、游戏音频反馈（`build-game-audio-feedback`）、镜头控制、钓鱼/耕种/烹饪循环与 Web 游戏发布验收（`ship-web-games`）。
+
+### 16. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
 - **仓库地址**：https://github.com/bakboem/ai-3d-character-pipeline
 - **核心价值**：中文独立开发者 `@icebakbum` 从实机 WebGPU ARPG《千甲者》抽离开源的 Agent 通用 3D 角色管线（四视图出图 → Tripo Studio MCP → Blender 精修与 Meshopt 压制 → Mixamo 动作烘焙与 19 项修复工具），以「整身穿装建模 + 骨骼朝向 <0.5° 对齐」直出 ~1.1 MB 60fps 绑骨 GLB，彻底省掉传统分件换装刷权重穿模噩梦。
 
@@ -80,6 +84,6 @@
 
 ## 去 AI 味写作与角色人设
 
-### 16. `Eas00000n/persona-loop`（90+ Star，24 小时新晋）
+### 17. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。

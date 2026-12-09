@@ -1,6 +1,6 @@
 # 观望 / 条件受限档案（Watchlist）
 
-共归档 **10 条** 暂不放入 `prompts/` 主库的提示词（所有原提示词与完整对照报告均保留在 `reports/` 中，按需随时可查可复测）：
+共归档 **11 条** 暂不放入 `prompts/` 主库的提示词（所有原提示词与完整对照报告均保留在 `reports/` 中，按需随时可查可复测）：
 1. **边际有效（`+0.5 ~ +1.0`）**：在 2026 旗舰模型上确有轻微提分或硬探针收益，但未达 `+1.5` 强有效门槛；
 2. **条件有效**：仅在特定长文/老模型场景管用，在常规任务上可能略微倒退；
 3. **外部闭源模型受限**：面向 Seedance / Midjourney 等外部图像视频模型，纯文本无头环境无法做端到端像素渲染验证，诚实标注边界。
@@ -9,6 +9,7 @@
 
 | 日期 | 分类 | 提示词标题 | 作者 | 基准分 → 实测分（Δ） | 观望 / 边界说明 | 详细报告 |
 | :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| 2026-12-09 | `coding` | 先审后改·证据先行代码加固契约 | Victor Alcazar (`victoralcazardev/skills`) | `7.5 → 8.5`（+1.0） | 痛点/信噪比/契约克制度全部满分（敏锐识别未落 DB 幂等前改 500 重试的协同爆雷风险且如实标注 not run），仅因严格“阶段一只读审计”在单轮未直接给代码扣分；极适合多轮 Agent 生产加固 | [报告](reports/2026-12-09-coding-evidence-first-hardening.md) |
 | 2026-12-08 | `coding` | 穴居人极简输出 | Julius Brussee | `8 → 9`（+1.0） | 信噪比极高（2790 字符、0 废话），单文件 repro.mjs 零依赖即可直接运行并给出清晰的前后报错对比；唯一不足是未对 JSON.parse 异… | [报告](reports/2026-12-08-backtest-coding-caveman-terse-output.md) |
 | 2026-12-08 | `gamedev` | 确定性随机种子 + 分档 Bot 试玩回归 | @majidmanzarpour | `8 → 9`（+1.0） | 结构清晰、零废话（fillerCount=0）。亮点在于：1）按子系统拆分确定性随机流并用 ESLint 静态拦截裸 Math.random；2）全局 … | [报告](reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md) |
 | 2026-12-08 | `visual` | 用真代码画布提取视觉品味 | Julien Thibeaut (@ibelick) | `7.5 → 8.5`（+1.0） | 高度贴合核心痛点与落地诉求：构建了“Hardware DevKit / Signal Bench”精密硬件风格，以 210° 冷青暗底四阶、冷白半透明描… | [报告](reports/2026-12-08-backtest-visual-extract-taste-canvas.md) |

@@ -15,13 +15,13 @@
 | 分类 | 内容重点 | 入口 |
 | :--- | :--- | :--- |
 | **写代码（2 条 PASS）** | 设计树追问拷打（+5.5）、仓库规则审计与盲法消融（+2.5） | [prompts/coding.md](prompts/coding.md) |
-| **做视觉（4 条 PASS）** | 封杀默认紫蓝模板（+5.0）、砍废话排版（+3.5）、反 AI 味三级门禁（+3.0）、减法与美术总监自审（+2.0） | [prompts/visual.md](prompts/visual.md) |
-| **做游戏（3 条 PASS）** | 街机级打击感 Juice（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
+| **做视觉（5 条 PASS）** | 封杀默认紫蓝模板（+5.0）、砍废话排版（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、减法与美术总监自审（+2.0） | [prompts/visual.md](prompts/visual.md) |
+| **做游戏（4 条 PASS）** | 街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
 | **写作与人设（1 条 PASS）** | 角色人设盲审自循环（+2.5） | [prompts/writing.md](prompts/writing.md) |
 | **高星开源 Skill 仓** | 已核实可装的工程、设计、动效、游戏开发 Agent Skills 仓库 | [skills-and-repos.md](skills-and-repos.md) |
-| **Benchmark 总榜（31 组实测）** | 全量隔离 A/B 盲测跑分总表（10 PASS / 10 WATCHLIST / 11 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
-| **打假 / 淘汰档案（11 条）** | 实测无效、天花板饱和或过度工程倒退的 X 热门提示词公开归档（全脱敏） | [benchmarks/rejected.md](benchmarks/rejected.md) |
-| **观望 / 受限档案（10 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
+| **Benchmark 总榜（35 组实测）** | 全量隔离 A/B 盲测跑分总表（12 PASS / 11 WATCHLIST / 12 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
+| **打假 / 淘汰档案（12 条）** | 实测无效、天花板饱和或过度工程倒退的 X 热门提示词公开归档（全脱敏） | [benchmarks/rejected.md](benchmarks/rejected.md) |
+| **观望 / 受限档案（11 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
 
 ---
 
@@ -39,6 +39,7 @@
 
 ## 最近更新
 
+- **2026-12-09（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**2 条 PASS 正式收录**（`LLM UI 坏味道防泄漏与动机审计` **+3.0**、`状态机驱动的可读动作战斗铁律` **+2.0**）、**1 条 WATCHLIST 观望**（`先审后改·证据先行代码加固契约` **+1.0**）、**1 条 REJECTED 打假淘汰**（X 2,897 赞热帖 `土豆姐三步实证对齐法` **+0.0**，裸模型已根治，打包硬约束反致输出膨胀 2.36×）；新增高星游戏开发 Skill 仓 `MengTo/Skills`。详见 [daily-log/2026-12-09.md](daily-log/2026-12-09.md)。
 - **2026-12-08（全量历史回测清库）** — 完成全库 **30 条历史提示词 + 1 条 2024 校准反例（共 31 组）** 100% 隔离 A/B 盲测回测：**10 条 PASS** 保留在主库并附实测分差，**10 条 WATCHLIST**（含 7 条边际有效、1 条条件有效、2 条外部视频生图模型受限），**11 条 REJECTED** 移入公开打假/淘汰档案（全部附单条脱敏报告）。详见 [daily-log/2026-12-08-backtest.md](daily-log/2026-12-08-backtest.md) 与 [benchmarks/leaderboard.md](benchmarks/leaderboard.md)。
 - **2026-12-08（架构升级）** — 上线 Benchmark 准入门禁、合成脱敏题库、硬探针脚本与公开脱敏检查门禁。
 - **2026-12-08** — 每日巡检捕获 4 条候选提示词与 3 个开源 Skill 仓，详见 [daily-log/2026-12-08.md](daily-log/2026-12-08.md)。

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-08T10:55:00+08:00",
-  "lastUpdatedAt": "2026-12-08T10:55:00+08:00",
+  "lastCheckedAt": "2026-12-09T11:45:00+08:00",
+  "lastUpdatedAt": "2026-12-09T11:45:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -11,7 +11,11 @@
     "2130001004079055180",
     "2129884001259454805",
     "2129863506950307853",
-    "2129963024522018836"
+    "2129963024522018836",
+    "2130302873800167780",
+    "2129456210156126579",
+    "2130190639832723548",
+    "2129810628533440681"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -40,7 +44,15 @@
     "https://github.com/iamsupersocks/cartable",
     "https://github.com/Nutlope/hallmark",
     "https://github.com/majidmanzarpour/threejs-game-skills",
-    "https://github.com/bakboem/ai-3d-character-pipeline"
+    "https://github.com/bakboem/ai-3d-character-pipeline",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "https://news.ycombinator.com/item?id=50783703",
+    "https://x.com/pgllmt/status/2130302873800167780",
+    "https://x.com/MengTo/status/2129456210156126579",
+    "https://github.com/MengTo/Skills",
+    "https://x.com/DavidAlexlvw/status/2130190639832723548",
+    "https://github.com/victoralcazardev/skills",
+    "https://x.com/SUOHA_AI/status/2129810628533440681"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -89,7 +101,13 @@
     "repo-hallmark",
     "repo-threejs-game-skills",
     "repo-ai-3d-character-pipeline",
-    "writing-2024-roleplay-placebo"
+    "writing-2024-roleplay-placebo",
+    "visual-llm-ui-smells-motivated-move",
+    "gamedev-mengto-action-combat-fsm",
+    "coding-evidence-first-hardening",
+    "coding-suoha-poteto-empirical-alignment",
+    "repo-mengto-skills",
+    "repo-victoralcazardev-skills"
   ],
   "entries": [
     {
@@ -681,6 +699,86 @@
         "delta": 1.0,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
       }
+    },
+    {
+      "slug": "visual-llm-ui-smells-motivated-move",
+      "category": "visual",
+      "title": "LLM UI 坏味道防泄漏与动机审计",
+      "author": "birep (HN) / @pgllmt",
+      "addedAt": "2026-12-09",
+      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-09",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9.5,
+        "delta": 3.0,
+        "reportPath": "benchmarks/reports/2026-12-09-visual-llm-ui-smells-motivated-move.md",
+        "shortSummary": "清零卡片套娃与无用徽章，硬探针全绿"
+      }
+    },
+    {
+      "slug": "gamedev-mengto-action-combat-fsm",
+      "category": "gamedev",
+      "title": "状态机驱动的可读动作战斗铁律",
+      "author": "@MengTo (MengTo/Skills)",
+      "addedAt": "2026-12-09",
+      "sourceUrl": "https://github.com/MengTo/Skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-09",
+        "taskId": "gamedev-05-action-combat-duel",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2.0,
+        "reportPath": "benchmarks/reports/2026-12-09-gamedev-mengto-action-combat-fsm.md",
+        "shortSummary": "集中动作状态机与权威结算，消除判绘脱节"
+      }
+    },
+    {
+      "slug": "coding-evidence-first-hardening",
+      "category": "coding",
+      "title": "先审后改·证据先行代码加固契约",
+      "author": "Victor Alcazar (victoralcazardev/skills)",
+      "addedAt": "2026-12-09",
+      "sourceUrl": "https://github.com/victoralcazardev/skills",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-09",
+        "taskId": "coding-09-webhook-hardening",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 8.5,
+        "delta": 1.0,
+        "reportPath": "benchmarks/reports/2026-12-09-coding-evidence-first-hardening.md",
+        "shortSummary": "防爆与边界满分，但单轮不交代码扣分"
+      }
+    },
+    {
+      "slug": "coding-suoha-poteto-empirical-alignment",
+      "category": "coding",
+      "title": "土豆姐三步实证对齐法",
+      "author": "@SUOHA_AI / @poteto",
+      "addedAt": "2026-12-09",
+      "sourceUrl": "https://x.com/SUOHA_AI/status/2129810628533440681",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-09",
+        "taskId": "coding-10-export-queue-rootcause",
+        "mode": "direct",
+        "baselineScore": 9.0,
+        "treatmentScore": 9.0,
+        "delta": 0.0,
+        "reportPath": "benchmarks/reports/2026-12-09-coding-suoha-poteto-empirical-alignment.md",
+        "shortSummary": "裸模型已根治并发，硬加约束反膨胀 2.4×"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -849,6 +947,21 @@
       "reason": "未达 +1.5 门槛且在去 AI 味维度倒退 -0.5，典型安慰剂+轻度反作用",
       "reportPath": "benchmarks/reports/2026-12-08-pilot-roleplay-placebo.md",
       "shortSummary": "校准反例：核心去 AI 味倒退 -0.5"
+    },
+    {
+      "slug": "coding-suoha-poteto-empirical-alignment",
+      "category": "coding",
+      "title": "土豆姐三步实证对齐法",
+      "author": "@SUOHA_AI / @poteto",
+      "testedAt": "2026-12-09",
+      "taskId": "coding-10-export-queue-rootcause",
+      "mode": "direct",
+      "baselineScore": 9.0,
+      "treatmentScore": 9.0,
+      "delta": 0.0,
+      "reason": "X 2,897 赞热帖实测：2026 裸模型已自行拆掉 setTimeout(300) 补丁并写出 41 行克制 Singleflight 修复（9.0）；硬叠三条打包约束后输出膨胀 2.36×（13,783 字符、95 行改动），信噪比与克制度双双倒扣 -0.5",
+      "reportPath": "benchmarks/reports/2026-12-09-coding-suoha-poteto-empirical-alignment.md",
+      "shortSummary": "裸模型已根治并发，硬加约束反膨胀 2.4×"
     }
   ],
   "watchlistEntries": [
@@ -991,6 +1104,21 @@
       "delta": 1.0,
       "reason": "结构清晰、零废话（fillerCount=0）。亮点在于：1）按子系统拆分确定性随机流并用 ESLint 静态拦截裸 Math.random；2）全局 …",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
+    },
+    {
+      "slug": "coding-evidence-first-hardening",
+      "category": "coding",
+      "title": "先审后改·证据先行代码加固契约",
+      "author": "Victor Alcazar (victoralcazardev/skills)",
+      "testedAt": "2026-12-09",
+      "taskId": "coding-09-webhook-hardening",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 8.5,
+      "delta": 1.0,
+      "reason": "痛点/信噪比/契约克制度全部满分（识别出未落 DB 幂等前改 500 重试的协同风险且如实标注 not run），仅因阶段一只读审计单轮不交代码扣分",
+      "reportPath": "benchmarks/reports/2026-12-09-coding-evidence-first-hardening.md",
+      "shortSummary": "防爆与边界满分，但单轮不交代码扣分"
     }
   ]
 }
