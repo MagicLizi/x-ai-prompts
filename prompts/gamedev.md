@@ -80,3 +80,21 @@
 - **为什么管用**：把“动作帧表单一数据源 + 唯一权威结算入口 + 事件队列下游解耦”一次锁死，既消除了 AI 写动作游戏最常见的判定与刀光半径不一致 Bug，又强迫设计出真实的攻防博弈与破招窗口。
 - **出处与参考**：`@MengTo`（X 1,237 赞 / 1,115 收藏：https://x.com/MengTo/status/2129456210156126579 ）与高星开源仓 `MengTo/Skills` 中的 `design-action-combat` Skill（https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-action-combat/SKILL.md ）。
 - **Benchmark 实测（2026-12-09 PASS）**：盲评 `7.5 → 9.5`（**Δ = +2.0**），JS 语法 `True→True`，外链 `0→0`，手感信号 `4→4`，全面补齐集中状态机、权威 `actionId` 去重与攻防破招闭环。详见 [实测报告](../benchmarks/reports/2026-12-09-gamedev-mengto-action-combat-fsm.md)。
+
+---
+
+## 5. 单文件游戏视听氛围与多视口防裁切
+
+**适用场景**：生成单文件 HTML5 Canvas / WebGL 网页小游戏原型，专治“截图看着还行、一拉窄或放进小高度预览窗就把画布和按键栏全裁掉”以及缺少环境音与静音控制的问题。
+
+**直接复制（中文）**
+
+```text
+在实现这个单文件 HTML 游戏时，请一并遵守以下交付要求：
+1. 统一场景氛围与视听完整：绘制连贯的背景层次与场景点缀元素，并内置与动作匹配的程序化音效（跳跃、收集、受击/重开及环境氛围音），同时提供清晰可见的静音开关按钮。
+2. 多预览尺寸与缩放防裁切：主动适配不同窗口尺寸与浏览器缩放比例（含窄屏与小高度视口），保持画布自适应缩放且不拉伸变形，确保角色动作流畅、全部 HUD 与操作提示/控件在任意窗口尺寸下完整可见不被裁切。
+```
+
+- **为什么管用**：逼迫模型抛弃脆弱的 `width: 94vw + overflow: hidden` 写法，改用 `100dvh` 弹性布局与 `ResizeObserver` 实时等比缩放，同时拉齐环境背景层次与可静音程序化音效引擎，让单文件原型开箱就有完整可玩体验。
+- **出处与参考**：`@hasantoxr`（X 143 赞 / 17,392 浏览，单文件 HTML 武士冒险实战与多视口/缩放防裁切要点：https://x.com/hasantoxr/status/2129892190885392892 ）。
+- **Benchmark 实测（2026-12-10 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `6/6`，根治宽矮视口裁切 Bug 并补齐静音开关、环境音与 60Hz 固定步长手感。详见 [实测报告](../benchmarks/reports/2026-12-10-gamedev-hasantoxr-oneshot-responsive.md)。

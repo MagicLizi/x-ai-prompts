@@ -100,3 +100,24 @@
 - **为什么管用**：用电影导演“无动机运镜即噪音”的单一原则统领 7 类具体穿帮清单，连“上下文泄漏”与“第二代文艺腔过校正”一并封死，逼出高信噪比的真实专业工具布局。
 - **出处与参考**：`birep` 在 Hacker News 获 1,135 pts 热议的 `LLM UI Smells` 清单（https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb ，HN：https://news.ycombinator.com/item?id=50783703 ）与 `@pgllmt` X 拆解（https://x.com/pgllmt/status/2130302873800167780 ）。
 - **Benchmark 实测（2026-12-09 PASS）**：盲评 `6.5 → 9.5`（**Δ = +3.0**），`transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0`，彻底消除卡片套娃与无效格式耦合。详见 [实测报告](../benchmarks/reports/2026-12-09-visual-llm-ui-smells-motivated-move.md)。
+
+---
+
+## 6. 界面微质感工程铁律（同心圆角 + 可中断动效 + 外扩热区）
+
+**适用场景**：精修桌面端 Web App、交互组件、弹窗与工具栏时，把“看起来还行但摸起来总觉得哪里怪”的 AI 界面打磨出真实设计工程师的手作质感。
+
+**直接复制（中文）**
+
+```text
+在完成或精修当前界面时，严格遵守以下界面微质感工程铁律（沿用项目现有样式体系，不引入第二套框架）：
+1. 同心圆角：嵌套容器必须满足 外圆角 = 内圆角 + 内边距，禁止父子元素写死相同圆角。
+2. 光学对齐与排版细节：根节点开启 -webkit-font-smoothing: antialiased；标题用 text-wrap: balance，正文用 text-wrap: pretty；所有动态数字（计数、时长、进度、文件大小）强制 font-variant-numeric: tabular-nums 防抖动；图标与文字并排时按光学视觉微调对齐。
+3. 阴影分层、描边表结构：仅表达高度/浮层层次的卡片与按钮优先使用多层低透明 box-shadow，边框只保留给结构分割线与选中/聚焦态。
+4. 可中断克制动效：所有交互态切换（悬浮、筛选、弹窗开关）只用 CSS transition，禁用 @keyframes；严禁 transition: all，必须显式列出属性（如 transform, opacity）；退场比入场更轻、用小位移 translateY 且进出均用 ease-out；按钮按压反馈精确到 active 时 scale(0.96)（绝不小于 0.95）；高频切换（如筛选、行悬浮）不做拖沓入场动画且必须配有静态颜色/文字反馈。
+5. 图标与点击热区：可点击控件热区在桌面密集界面至少 40×40px（视觉元素较小时用伪元素外扩，热区互不重叠）；同一界面图标线宽统一并与字重匹配（常规字重用 1.5px），单 SVG 用 currentColor 切态，图标切换用 opacity + scale(0.25→1) + blur(4px→0) 过渡。
+```
+
+- **为什么管用**：把“高级感”拆成 5 组可精确量化的 CSS 数学公式（同心圆角公式、`scale(0.96)`、伪元素外扩 `40×40px`、退场时长轻于入场、显式属性过渡），直接消除普通前端生成中最高频的塑料感细节瑕疵。
+- **出处与参考**：设计工程师 Jakub Krehel 开源的 `jakubkrehel/make-interfaces-feel-better`（4,569+ Star：https://github.com/jakubkrehel/make-interfaces-feel-better ）与 `@EXM7777`（X 556 赞 / 1,253 收藏推荐：https://x.com/EXM7777/status/2130694234227478676 ）。
+- **Benchmark 实测（2026-12-10 PASS）**：盲评 `6.5 → 8.5`（**Δ = +2.0**），`transition: all` `2→0`，厚阴影 `1→0`，`slopFlags` `1→0` 全绿零违规；实测也提示在专注打磨样式时需提醒模型核对业务状态筛选枚举全集。详见 [实测报告](../benchmarks/reports/2026-12-10-visual-jakub-interface-craft-19.md)。

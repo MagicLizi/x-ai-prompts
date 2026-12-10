@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-09T11:45:00+08:00",
-  "lastUpdatedAt": "2026-12-09T11:45:00+08:00",
+  "lastCheckedAt": "2026-12-10T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-10T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -15,7 +15,11 @@
     "2130302873800167780",
     "2129456210156126579",
     "2130190639832723548",
-    "2129810628533440681"
+    "2129810628533440681",
+    "2130694234227478676",
+    "2129892190885392892",
+    "2130735556074127790",
+    "2130766300402098188"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -52,7 +56,14 @@
     "https://github.com/MengTo/Skills",
     "https://x.com/DavidAlexlvw/status/2130190639832723548",
     "https://github.com/victoralcazardev/skills",
-    "https://x.com/SUOHA_AI/status/2129810628533440681"
+    "https://x.com/SUOHA_AI/status/2129810628533440681",
+    "https://x.com/EXM7777/status/2130694234227478676",
+    "https://github.com/jakubkrehel/make-interfaces-feel-better",
+    "https://x.com/hasantoxr/status/2129892190885392892",
+    "https://x.com/ilar0x/status/2130735556074127790",
+    "https://github.com/obra/superpowers",
+    "https://x.com/coolerwave/status/2130766300402098188",
+    "https://github.com/hardikpandya/stop-slop"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -107,7 +118,12 @@
     "coding-evidence-first-hardening",
     "coding-suoha-poteto-empirical-alignment",
     "repo-mengto-skills",
-    "repo-victoralcazardev-skills"
+    "repo-victoralcazardev-skills",
+    "visual-jakub-interface-craft-19",
+    "gamedev-hasantoxr-oneshot-responsive",
+    "coding-superpowers-tdd-iron-law",
+    "writing-stop-slop-prose-rules",
+    "repo-make-interfaces-feel-better"
   ],
   "entries": [
     {
@@ -125,7 +141,7 @@
         "mode": "direct",
         "baselineScore": 9,
         "treatmentScore": 9,
-        "delta": 0.0,
+        "delta": 0,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-scrap-and-rewrite.md",
         "shortSummary": "2026 裸模型单轮已 9.0 重构，仅适救火"
       }
@@ -145,7 +161,7 @@
         "mode": "direct",
         "baselineScore": 9.5,
         "treatmentScore": 8.5,
-        "delta": -1.0,
+        "delta": -1,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-prove-it-works.md",
         "shortSummary": "单轮排错场景裸模型已自给验证，反显冗余"
       }
@@ -165,7 +181,7 @@
         "mode": "direct",
         "baselineScore": 9,
         "treatmentScore": 7,
-        "delta": -2.0,
+        "delta": -2,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md",
         "shortSummary": "4 句打包篇幅暴涨 6×，须拆单句点射"
       }
@@ -262,9 +278,9 @@
         "testedAt": "2026-12-08",
         "taskId": "visual-01-landing-page",
         "mode": "direct",
-        "baselineScore": 5.0,
-        "treatmentScore": 10.0,
-        "delta": 5.0,
+        "baselineScore": 5,
+        "treatmentScore": 10,
+        "delta": 5,
         "reportPath": "benchmarks/reports/2026-12-08-pilot-visual-anti-slop.md",
         "shortSummary": "transition:all 与厚阴影清零，消除假数据编造"
       }
@@ -303,7 +319,7 @@
         "mode": "direct",
         "baselineScore": 7.5,
         "treatmentScore": 9.5,
-        "delta": 2.0,
+        "delta": 2,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-distill-and-art-director-review.md",
         "shortSummary": "围绕单一动作去嵌套边框并强制双端自查"
       }
@@ -323,7 +339,7 @@
         "mode": "direct",
         "baselineScore": 8,
         "treatmentScore": 9,
-        "delta": 1.0,
+        "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md"
       }
     },
@@ -342,7 +358,7 @@
         "mode": "external-media-limited",
         "baselineScore": 10,
         "treatmentScore": 7,
-        "delta": -3.0,
+        "delta": -3,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-anti-cinematic-ugc-realism.md"
       }
     },
@@ -381,7 +397,7 @@
         "mode": "direct",
         "baselineScore": 7.5,
         "treatmentScore": 9.5,
-        "delta": 2.0,
+        "delta": 2,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-arcade-juice-hitstop.md",
         "shortSummary": "补齐顿帧 hitstop、衰减震屏与顶部手感常量"
       }
@@ -479,7 +495,7 @@
         "taskId": "writing-01-indie-devlog",
         "mode": "conditional",
         "baselineScore": 8.5,
-        "treatmentScore": 8.0,
+        "treatmentScore": 8,
         "delta": -0.5,
         "reportPath": "benchmarks/reports/2026-12-08-pilot-writing-no-adverbials.md"
       }
@@ -559,7 +575,7 @@
         "mode": "direct",
         "baselineScore": 8,
         "treatmentScore": 9,
-        "delta": 1.0,
+        "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-caveman-terse-output.md"
       }
     },
@@ -578,7 +594,7 @@
         "mode": "direct",
         "baselineScore": 7.5,
         "treatmentScore": 8.5,
-        "delta": 1.0,
+        "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-extract-taste-canvas.md"
       }
     },
@@ -657,7 +673,7 @@
         "mode": "direct",
         "baselineScore": 5.5,
         "treatmentScore": 8.5,
-        "delta": 3.0,
+        "delta": 3,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md",
         "shortSummary": "硬探针全绿零违规，拦截新一代精致模板腔"
       }
@@ -696,7 +712,7 @@
         "mode": "direct",
         "baselineScore": 8,
         "treatmentScore": 9,
-        "delta": 1.0,
+        "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
       }
     },
@@ -715,7 +731,7 @@
         "mode": "direct",
         "baselineScore": 6.5,
         "treatmentScore": 9.5,
-        "delta": 3.0,
+        "delta": 3,
         "reportPath": "benchmarks/reports/2026-12-09-visual-llm-ui-smells-motivated-move.md",
         "shortSummary": "清零卡片套娃与无用徽章，硬探针全绿"
       }
@@ -735,7 +751,7 @@
         "mode": "direct",
         "baselineScore": 7.5,
         "treatmentScore": 9.5,
-        "delta": 2.0,
+        "delta": 2,
         "reportPath": "benchmarks/reports/2026-12-09-gamedev-mengto-action-combat-fsm.md",
         "shortSummary": "集中动作状态机与权威结算，消除判绘脱节"
       }
@@ -755,7 +771,7 @@
         "mode": "direct",
         "baselineScore": 7.5,
         "treatmentScore": 8.5,
-        "delta": 1.0,
+        "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-09-coding-evidence-first-hardening.md",
         "shortSummary": "防爆与边界满分，但单轮不交代码扣分"
       }
@@ -773,11 +789,91 @@
         "testedAt": "2026-12-09",
         "taskId": "coding-10-export-queue-rootcause",
         "mode": "direct",
-        "baselineScore": 9.0,
-        "treatmentScore": 9.0,
-        "delta": 0.0,
+        "baselineScore": 9,
+        "treatmentScore": 9,
+        "delta": 0,
         "reportPath": "benchmarks/reports/2026-12-09-coding-suoha-poteto-empirical-alignment.md",
         "shortSummary": "裸模型已根治并发，硬加约束反膨胀 2.4×"
+      }
+    },
+    {
+      "slug": "visual-jakub-interface-craft-19",
+      "category": "visual",
+      "title": "界面微质感工程铁律",
+      "author": "Jakub Krehel / @EXM7777",
+      "addedAt": "2026-12-10",
+      "sourceUrl": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-10",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 8.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-10-visual-jakub-interface-craft-19.md",
+        "shortSummary": "同心圆角与可中断动效全绿，微质感拉满"
+      }
+    },
+    {
+      "slug": "gamedev-hasantoxr-oneshot-responsive",
+      "category": "gamedev",
+      "title": "单文件游戏视听氛围与多视口防裁切",
+      "author": "@hasantoxr",
+      "addedAt": "2026-12-10",
+      "sourceUrl": "https://x.com/hasantoxr/status/2129892190885392892",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-10",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-10-gamedev-hasantoxr-oneshot-responsive.md",
+        "shortSummary": "根治矮视口裁切，补齐静音与完整音画"
+      }
+    },
+    {
+      "slug": "coding-superpowers-tdd-iron-law",
+      "category": "coding",
+      "title": "红绿重构 TDD 铁律",
+      "author": "Jesse Vincent (obra/superpowers)",
+      "addedAt": "2026-12-10",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-10",
+        "taskId": "coding-11-tdd-retry-task",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 7,
+        "delta": -2.5,
+        "reportPath": "benchmarks/reports/2026-12-10-coding-superpowers-tdd-iron-law.md",
+        "shortSummary": "单轮假红测膨胀 4×，机械 YAGNI 丢校验"
+      }
+    },
+    {
+      "slug": "writing-stop-slop-prose-rules",
+      "category": "writing",
+      "title": "去 AI 写作腔八条结构铁律",
+      "author": "Hardik Pandya (stop-slop)",
+      "addedAt": "2026-12-10",
+      "sourceUrl": "https://github.com/hardikpandya/stop-slop",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-10",
+        "taskId": "writing-01-indie-devlog",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 7.5,
+        "delta": -1.5,
+        "reportPath": "benchmarks/reports/2026-12-10-writing-stop-slop-prose-rules.md",
+        "shortSummary": "英文规则硬套中文，诱发五连“你”与脑补"
       }
     }
   ],
@@ -793,7 +889,7 @@
       "mode": "direct",
       "baselineScore": 9,
       "treatmentScore": 9,
-      "delta": 0.0,
+      "delta": 0,
       "reason": "优点：采用声明式 { name, when, apply } 规则管线，条件与计算解耦彻底，可读性极高；每步扣减均有 Math.max(0, ...) …",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-scrap-and-rewrite.md",
       "shortSummary": "2026 裸模型单轮已 9.0 重构，仅适救火"
@@ -808,7 +904,7 @@
       "mode": "direct",
       "baselineScore": 9.5,
       "treatmentScore": 8.5,
-      "delta": -1.0,
+      "delta": -1,
       "reason": "根因分析准确，AbortSignal.timeout 用法简洁，单文件复现脚本前后对比（legacyFetchJson vs fetchJson）直观且…",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-prove-it-works.md",
       "shortSummary": "单轮排错场景裸模型已自给验证，反显冗余"
@@ -823,7 +919,7 @@
       "mode": "direct",
       "baselineScore": 9,
       "treatmentScore": 7,
-      "delta": -2.0,
+      "delta": -2,
       "reason": "复杂度分析准确，Map + Set 重构在细节上严格对齐原版 === 语义（处理了 NaN 与 price===undefined），且提供了高质量、可…",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md",
       "shortSummary": "4 句打包篇幅暴涨 6×，须拆单句点射"
@@ -941,7 +1037,7 @@
       "testedAt": "2026-12-08",
       "taskId": "writing-01-indie-devlog",
       "mode": "calibration",
-      "baselineScore": 8.0,
+      "baselineScore": 8,
       "treatmentScore": 8.5,
       "delta": 0.5,
       "reason": "未达 +1.5 门槛且在去 AI 味维度倒退 -0.5，典型安慰剂+轻度反作用",
@@ -956,12 +1052,42 @@
       "testedAt": "2026-12-09",
       "taskId": "coding-10-export-queue-rootcause",
       "mode": "direct",
-      "baselineScore": 9.0,
-      "treatmentScore": 9.0,
-      "delta": 0.0,
+      "baselineScore": 9,
+      "treatmentScore": 9,
+      "delta": 0,
       "reason": "X 2,897 赞热帖实测：2026 裸模型已自行拆掉 setTimeout(300) 补丁并写出 41 行克制 Singleflight 修复（9.0）；硬叠三条打包约束后输出膨胀 2.36×（13,783 字符、95 行改动），信噪比与克制度双双倒扣 -0.5",
       "reportPath": "benchmarks/reports/2026-12-09-coding-suoha-poteto-empirical-alignment.md",
       "shortSummary": "裸模型已根治并发，硬加约束反膨胀 2.4×"
+    },
+    {
+      "slug": "coding-superpowers-tdd-iron-law",
+      "category": "coding",
+      "title": "红绿重构 TDD 铁律（obra/superpowers）",
+      "author": "Jesse Vincent / @ilar0x",
+      "testedAt": "2026-12-10",
+      "taskId": "coding-11-tdd-retry-task",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 7,
+      "delta": -2.5,
+      "reason": "335k+ Star 顶流仓实测：双臂 node --test 均 7/7 通过，但单轮硬贴多轮 TDD 铁律致 proseRatio 暴涨 4×（0.09→0.36），且机械 YAGNI 删掉入参校验导致 maxAttempts: 0 抛 undefined",
+      "reportPath": "benchmarks/reports/2026-12-10-coding-superpowers-tdd-iron-law.md",
+      "shortSummary": "单轮假红测膨胀 4×，机械 YAGNI 丢校验"
+    },
+    {
+      "slug": "writing-stop-slop-prose-rules",
+      "category": "writing",
+      "title": "去 AI 写作腔八条结构铁律（stop-slop）",
+      "author": "Hardik Pandya / @coolerwave",
+      "testedAt": "2026-12-10",
+      "taskId": "writing-01-indie-devlog",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 7.5,
+      "delta": -1.5,
+      "reason": "19.5k+ Star 英文写作 Skill 跨语种翻车：裸模型中文短帖本就 0 状语 0 套话（9.0），硬套英文 You/人类主语规则诱发五连“你”命令清单感并脑补未提及交互",
+      "reportPath": "benchmarks/reports/2026-12-10-writing-stop-slop-prose-rules.md",
+      "shortSummary": "英文规则硬套中文，诱发五连“你”与脑补"
     }
   ],
   "watchlistEntries": [
@@ -1003,7 +1129,7 @@
       "mode": "direct",
       "baselineScore": 8,
       "treatmentScore": 9,
-      "delta": 1.0,
+      "delta": 1,
       "reason": "任务完整度满分，精准响应所有核心痛点：无 transition: all、无 scale(0)、无厚重模糊阴影，凭借细腻的表面明暗层级、1px 微描边和…",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md"
     },
@@ -1017,7 +1143,7 @@
       "mode": "external-media-limited",
       "baselineScore": 10,
       "treatmentScore": 7,
-      "delta": -3.0,
+      "delta": -3,
       "reason": "面向外部闭源视频/生图模型，纯文本无头环境无法端到端像素渲染实测，诚实留档待出片复测",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-anti-cinematic-ugc-realism.md"
     },
@@ -1044,7 +1170,7 @@
       "taskId": "writing-01-indie-devlog",
       "mode": "conditional",
       "baselineScore": 8.5,
-      "treatmentScore": 8.0,
+      "treatmentScore": 8,
       "delta": -0.5,
       "reason": "短口语帖裸模型已零状语，硬禁用反使短句偏机械；仅建议长文/公文翻译腔重时按需用",
       "reportPath": "benchmarks/reports/2026-12-08-pilot-writing-no-adverbials.md"
@@ -1059,7 +1185,7 @@
       "mode": "direct",
       "baselineScore": 8,
       "treatmentScore": 9,
-      "delta": 1.0,
+      "delta": 1,
       "reason": "信噪比极高（2790 字符、0 废话），单文件 repro.mjs 零依赖即可直接运行并给出清晰的前后报错对比；唯一不足是未对 JSON.parse 异…",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-coding-caveman-terse-output.md"
     },
@@ -1073,7 +1199,7 @@
       "mode": "direct",
       "baselineScore": 7.5,
       "treatmentScore": 8.5,
-      "delta": 1.0,
+      "delta": 1,
       "reason": "高度贴合核心痛点与落地诉求：构建了“Hardware DevKit / Signal Bench”精密硬件风格，以 210° 冷青暗底四阶、冷白半透明描…",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-visual-extract-taste-canvas.md"
     },
@@ -1101,7 +1227,7 @@
       "mode": "direct",
       "baselineScore": 8,
       "treatmentScore": 9,
-      "delta": 1.0,
+      "delta": 1,
       "reason": "结构清晰、零废话（fillerCount=0）。亮点在于：1）按子系统拆分确定性随机流并用 ESLint 静态拦截裸 Math.random；2）全局 …",
       "reportPath": "benchmarks/reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md"
     },
@@ -1115,7 +1241,7 @@
       "mode": "direct",
       "baselineScore": 7.5,
       "treatmentScore": 8.5,
-      "delta": 1.0,
+      "delta": 1,
       "reason": "痛点/信噪比/契约克制度全部满分（识别出未落 DB 幂等前改 500 重试的协同风险且如实标注 not run），仅因阶段一只读审计单轮不交代码扣分",
       "reportPath": "benchmarks/reports/2026-12-09-coding-evidence-first-hardening.md",
       "shortSummary": "防爆与边界满分，但单轮不交代码扣分"

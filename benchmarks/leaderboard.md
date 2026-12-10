@@ -4,10 +4,10 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-09`，全库累计完成 **35 组** 隔离 A/B 盲测实跑（含 34 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**12 条**（`Δ >= +1.5` 且硬探针无倒退）
+截至 `2026-12-10`，全库累计完成 **39 组** 隔离 A/B 盲测实跑（含 38 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**14 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**11 条**（归档见 [watchlist.md](watchlist.md)）
-- **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**12 条**（归档见 [rejected.md](rejected.md)）
+- **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**14 条**（归档见 [rejected.md](rejected.md)）
 
 ---
 
@@ -18,8 +18,10 @@
 | 2026-12-08 | **PASS** | `visual` | 砍废话排版 | `visual-01-landing-page` | `6 → 9.5`（**+3.5**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-luinlee-no-secondary-labels.md) |
 | 2026-12-09 | **PASS** | `visual` | LLM UI 坏味道防泄漏与动机审计 | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | `transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0` | [报告](reports/2026-12-09-visual-llm-ui-smells-motivated-move.md) |
 | 2026-12-08 | **PASS** | `visual` | 反 AI 味三级门禁与隐蔽穿帮黑名单 | `visual-01-landing-page` | `5.5 → 8.5`（**+3.0**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md) |
+| 2026-12-10 | **PASS** | `gamedev` | 单文件游戏视听氛围与多视口防裁切 | `gamedev-02-pixel-platformer` | `7.0 → 9.5`（**+2.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→6`，根治宽矮视口裁切与静音缺失 | [报告](reports/2026-12-10-gamedev-hasantoxr-oneshot-responsive.md) |
 | 2026-12-08 | **PASS** | `coding` | 仓库规则审计与盲法消融 | `coding-06-rules-audit` | `6.5 → 9`（**+2.5**） | 总字符 `4079→5627`，正文占比 `0.67→0.97`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-poteto-context-ablation.md) |
 | 2026-12-08 | **PASS** | `writing` | 角色人设盲审自循环 | `writing-02-persona-tuning` | `7 → 9.5`（**+2.5**） | 总字数 `4397→3459`，均句长 `29.1→46.7`，套话 `0→1` | [报告](reports/2026-12-08-backtest-writing-persona-blind-review-loop.md) |
+| 2026-12-10 | **PASS** | `visual` | 界面微质感 19 条工程铁律（make-interfaces-feel-better） | `visual-02-tool-panel-motion` | `6.5 → 8.5`（**+2.0**） | `transition: all` `2→0`，厚阴影 `1→0`，`slopFlags` `1→0` 全绿 | [报告](reports/2026-12-10-visual-jakub-interface-craft-19.md) |
 | 2026-12-09 | **PASS** | `gamedev` | 状态机驱动的可读动作战斗铁律 | `gamedev-05-action-combat-duel` | `7.5 → 9.5`（**+2.0**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `4→4`，集中配置表 + 权威去重 | [报告](reports/2026-12-09-gamedev-mengto-action-combat-fsm.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 街机级打击感 / Juice 注入 | `gamedev-01-arcade-core-toy` | `7.5 → 9.5`（**+2.0**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→5` | [报告](reports/2026-12-08-backtest-gamedev-arcade-juice-hitstop.md) |
 | 2026-12-08 | **PASS** | `visual` | 减法聚焦 + 美术总监双端自审 | `visual-02-tool-panel-motion` | `7.5 → 9.5`（**+2.0**） | `transition: all` `1→0`，厚阴影 `1→1`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-distill-and-art-director-review.md) |
@@ -43,8 +45,10 @@
 | 2026-12-08 | REJECTED | `gamedev` | 自动试玩 + 4 帧美术自查 | `gamedev-04-qa-workflow` | `8.5 → 8`（**-0.5**） | 总字符 `5990→4826`，正文占比 `0.68→0.91`，客套 `0→0` | [报告](reports/2026-12-08-backtest-gamedev-auto-playtest-4-frames.md) |
 | 2026-12-08 | REJECTED | `visual` | 代码拍短片五步法 | `visual-04-film-production` | `9.5 → 9`（**-0.5**） | 总字数 `9605→8816`，均句长 `86.5→66.3`，套话 `0→0` | [报告](reports/2026-12-08-backtest-visual-make-the-film-workprint.md) |
 | 2026-12-08 | REJECTED | `coding` | 自证跑通 | `coding-03-terse-debug` | `9.5 → 8.5`（**-1.0**） | 总字符 `7935→6358`，正文占比 `0.25→0.3`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-prove-it-works.md) |
+| 2026-12-10 | REJECTED | `writing` | 去 AI 写作腔八条结构铁律（stop-slop） | `writing-01-indie-devlog` | `9.0 → 7.5`（**-1.5**） | 均句长 `44.8→36.7`，双臂 0 状语 0 套话，但硬套中文诱发五连“你”与脑补细节 | [报告](reports/2026-12-10-writing-stop-slop-prose-rules.md) |
 | 2026-12-08 | REJECTED | `coding` | 执行与只读验货分权 | `coding-08-handoff-verify` | `8.5 → 7`（**-1.5**） | 总字符 `5238→7260`，正文占比 `0.39→0.34`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-builder-verifier-split.md) |
 | 2026-12-08 | REJECTED | `gamedev` | 3D 第一帧像成品 | `gamedev-03-threejs-scene` | `7.5 → 6`（**-1.5**） | JS 语法 `False→False`，外链 `0→0`，手感信号 `3→1` | [报告](reports/2026-12-08-backtest-gamedev-3d-first-frame-polish.md) |
 | 2026-12-08 | REJECTED | `coding` | 妄想压榨 | `coding-05-perf-100x` | `9 → 7`（**-2.0**） | 总字符 `2649→15235`，正文占比 `0.66→0.34`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-poteto-unhinged-prompts.md) |
+| 2026-12-10 | REJECTED | `coding` | 红绿重构 TDD 铁律（obra/superpowers） | `coding-11-tdd-retry-task` | `9.5 → 7.0`（**-2.5**） | 双臂 `node --test` 均 7/7 通过，但单轮假红测致 `proseRatio` 暴涨 4×（`0.09→0.36`）且机械 YAGNI 丢入参校验 | [报告](reports/2026-12-10-coding-superpowers-tdd-iron-law.md) |
 | 2026-12-08 | REJECTED | `gamedev` | 程序化实时算光像素风 | `gamedev-02-pixel-platformer` | `9 → 6.5`（**-2.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→4` | [报告](reports/2026-12-08-backtest-gamedev-pixelcore-deferred-lighting.md) |
 | 2026-12-08 | REJECTED | `visual` | AI 混剪短片制片铁律 | `visual-04-film-production` | `9.5 → 7`（**-2.5**） | 总字数 `9605→7899`，均句长 `86.5→58.1`，套话 `0→0` | [报告](reports/2026-12-08-backtest-visual-china-film-production-rules.md) |
