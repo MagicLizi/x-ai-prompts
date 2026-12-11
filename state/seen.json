@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-10T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-10T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-11T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-11T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -19,7 +19,11 @@
     "2130694234227478676",
     "2129892190885392892",
     "2130735556074127790",
-    "2130766300402098188"
+    "2130766300402098188",
+    "2131158266075906392",
+    "2130722441203012027",
+    "2130344597134201086",
+    "2130533972757082603"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -63,7 +67,14 @@
     "https://x.com/ilar0x/status/2130735556074127790",
     "https://github.com/obra/superpowers",
     "https://x.com/coolerwave/status/2130766300402098188",
-    "https://github.com/hardikpandya/stop-slop"
+    "https://github.com/hardikpandya/stop-slop",
+    "https://x.com/RoundtableSpace/status/2131158266075906392",
+    "https://github.com/felipebasurto/unslop-ui",
+    "https://x.com/superlinear_fm/status/2130722441203012027",
+    "https://x.com/0xReso/status/2130344597134201086",
+    "https://github.com/StarKnightt/world-taste",
+    "https://x.com/sl1ma4/status/2130533972757082603",
+    "https://github.com/op7418/Humanizer-zh"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -123,7 +134,13 @@
     "gamedev-hasantoxr-oneshot-responsive",
     "coding-superpowers-tdd-iron-law",
     "writing-stop-slop-prose-rules",
-    "repo-make-interfaces-feel-better"
+    "repo-make-interfaces-feel-better",
+    "visual-unslop-ui-copy-chrome",
+    "coding-superlinear-type-invariants",
+    "gamedev-world-taste-3d-slop",
+    "writing-humanizer-zh-fidelity",
+    "repo-unslop-ui",
+    "repo-world-taste"
   ],
   "entries": [
     {
@@ -875,6 +892,86 @@
         "reportPath": "benchmarks/reports/2026-12-10-writing-stop-slop-prose-rules.md",
         "shortSummary": "英文规则硬套中文，诱发五连“你”与脑补"
       }
+    },
+    {
+      "slug": "visual-unslop-ui-copy-chrome",
+      "category": "visual",
+      "title": "UI 文案与装饰件去 AI 腔硬删铁律",
+      "author": "Felipe Basurto (unslop-ui)",
+      "addedAt": "2026-12-11",
+      "sourceUrl": "https://github.com/felipebasurto/unslop-ui",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-11",
+        "taskId": "visual-05-ops-dashboard-unslop",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 10,
+        "delta": 4.5,
+        "reportPath": "benchmarks/reports/2026-12-11-visual-unslop-ui-copy-chrome.md",
+        "shortSummary": "清零脉冲点边条与假指标，代码减半满分"
+      }
+    },
+    {
+      "slug": "coding-superlinear-type-invariants",
+      "category": "coding",
+      "title": "高杠杆工程术语硬约束",
+      "author": "@superlinear_fm",
+      "addedAt": "2026-12-11",
+      "sourceUrl": "https://x.com/superlinear_fm/status/2130722441203012027",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-11",
+        "taskId": "coding-12-subscription-state-parse",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 10,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-11-coding-superlinear-type-invariants.md",
+        "shortSummary": "入口一次解析+不可伪造状态，11单测满分"
+      }
+    },
+    {
+      "slug": "gamedev-world-taste-3d-slop",
+      "category": "gamedev",
+      "title": "Three.js 3D 世界美术导演清单",
+      "author": "Prasenjit Nayak (world-taste)",
+      "addedAt": "2026-12-11",
+      "sourceUrl": "https://github.com/StarKnightt/world-taste",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-11",
+        "taskId": "gamedev-06-threejs-coastal-island",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-11-gamedev-world-taste-3d-slop.md",
+        "shortSummary": "清零首帧HUD与多余补光，片元水深+前景锚点"
+      }
+    },
+    {
+      "slug": "writing-humanizer-zh-fidelity",
+      "category": "writing",
+      "title": "中文去 AI 味保真编辑契约",
+      "author": "@op7418 (Humanizer-zh)",
+      "addedAt": "2026-12-11",
+      "sourceUrl": "https://github.com/op7418/Humanizer-zh",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-11",
+        "taskId": "writing-03-chinese-slop-edit",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 7.5,
+        "delta": 0,
+        "reportPath": "benchmarks/reports/2026-12-11-writing-humanizer-zh-fidelity.md",
+        "shortSummary": "保真满分但过于保守，残留通稿过渡腔平局"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1088,6 +1185,21 @@
       "reason": "19.5k+ Star 英文写作 Skill 跨语种翻车：裸模型中文短帖本就 0 状语 0 套话（9.0），硬套英文 You/人类主语规则诱发五连“你”命令清单感并脑补未提及交互",
       "reportPath": "benchmarks/reports/2026-12-10-writing-stop-slop-prose-rules.md",
       "shortSummary": "英文规则硬套中文，诱发五连“你”与脑补"
+    },
+    {
+      "slug": "writing-humanizer-zh-fidelity",
+      "category": "writing",
+      "title": "中文去 AI 味保真编辑契约（Humanizer-zh）",
+      "author": "@op7418 / @sl1ma4",
+      "testedAt": "2026-12-11",
+      "taskId": "writing-03-chinese-slop-edit",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 7.5,
+      "delta": 0,
+      "reason": "24.7k+ Star 中文去 AI 味顶流仓实测：事实与不确定性口径保真满分且未硬拆加粗清单，但保护连接词条款过保守导致残留“全面重构/三项核心能力/与此同时/此外”四处通稿腔，自然度倒扣 -0.5 持平出局",
+      "reportPath": "benchmarks/reports/2026-12-11-writing-humanizer-zh-fidelity.md",
+      "shortSummary": "保真满分但过于保守，残留通稿过渡腔平局"
     }
   ],
   "watchlistEntries": [
