@@ -162,3 +162,23 @@
 - **为什么管用**：把一线前端团队最常在 Code Review 里打回的 20 条硬工程细节（焦点环、弹窗 Tab 陷阱、合成器 `transform: scaleX()`、减弱动效双降级、深色滚动条与防滚动穿透）浓缩成 5 条可自动核验约束，一贴就能把“演示稿”拉到“可上线组件”水准（搭配去厚阴影规则食用更佳）。
 - **出处与参考**：Vercel Labs 官方开源 `vercel-labs/agent-skills`（36,016+ Star，`skills/web-design-guidelines`：https://github.com/vercel-labs/agent-skills ）与 `@Dionisselamii` 推荐（190 赞 / 231 收藏：https://x.com/Dionisselamii/status/2131795878436384888 ）。
 - **Benchmark 实测（2026-12-17 PASS）**：盲评 `6.5 → 9.0`（**Δ = +2.5**），清零 `transition: all`（`1→0`）、`slopFlags`（`1→0`）与表单裸 `outline: none`，进度条改为纯合成器 `transform: scaleX()`，并一次性补齐 `:focus-visible`、弹窗 `hidden` + Tab 焦点陷阱、`prefers-reduced-motion`（CSS + JS 双降级）、`color-scheme: dark`、`touch-action: manipulation`、`overscroll-behavior: contain`、`text-wrap: balance` 与规范省略号 `…`。详见 [实测报告](../benchmarks/reports/2026-12-17-visual-vercel-web-interface-guidelines.md)。
+
+---
+
+## 9. 产品域逆向意图与反默认陷阱 UI 工艺法（领域 Token + 唯一焦点 + 专属标志件）
+
+**适用场景**：用 AI 设计并实现工具型产品界面（工作台、批处理队列、专业仪表盘、设置面板）时，彻底打破“浅灰底白卡片 + 蓝色按钮 + 四色胶囊 + `--gray-700/--surface-2`”万能 SaaS 模板感，逼出像 Linear / Vercel / 专业硬件机台一样有产品世界观的专属界面。
+
+**直接复制（中文）**
+
+```text
+设计并实现工具型产品界面（仪表盘/工作台/数据面板）时，先打破 AI 默认模板再写代码：
+1. 意图与领域先行（把思考内化到配色、布局与代码命名中，不要在页面或回复里写说明废话）：明确使用者此刻的真实动作与界面体感（禁止“干净现代”这类空词）；所有 CSS Token 必须用产品自身领域词汇命名（如 `--ink`、`--tape-track`、`--cue-amber`），严禁使用 `--gray-700`、`--surface-2` 这类通用模板变量名。
+2. 唯一视觉焦点与三杠杆层级：每个视图只允许 1 个压倒性的视觉焦点，其余信息主动降级；用「字号比例（约 1.25 阶梯）+ 字重（600/500/400）+ 色彩透明度」三杠杆建立层级，禁止所有卡片同大小、同字重、同间距的“停车场式扁平布局”。
+3. 60/30/10 克制配比与单强调色：约 60% 主中性底面、30% 次级结构层次、最多 10% 单一高意图强调色；优先用留白、字重对比和细微底色分层（Subtle Layering）构建结构，克制边框与厚阴影。
+4. 非对称空间节奏与专属标志件：关联控件紧密成组、功能区之间拉开呼吸感；为该产品设计 1 个只属于该领域、换到别的产品就不成立的标志性核心组件（Signature Element），数字一律启用 `tabular-nums`，动效只做 `transform/opacity` 且拒绝 `transition: all`。
+```
+
+- **为什么管用**：强迫模型在落笔前用产品自身物理世界词汇命名 CSS Token 并设计 1 个不可替换的领域标志件（Signature Element），直接把代码生成从“通用模板记忆”拉进“特定工具工艺”轨道，同时用 60/30/10 与 1.25 字号阶梯封死平铺扁平感。
+- **出处与参考**：开源设计工程仓 `Dammyjay93/interface-design`（6,144+ Star，MIT：https://github.com/Dammyjay93/interface-design ）与 `@aitoolboxnews` X 推荐（https://x.com/aitoolboxnews/status/2133259099232223491 ）。
+- **Benchmark 实测（2026-12-17 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），`transition: all`（`1→0`）、厚阴影（`1→0`）与 `slopFlags`（`1→0`）全绿，17 个 CSS Token 全部领域命名（`--rack-chassis` / `--deck-bay` / `--cue-amber`），打造出内置 64 柱音频波形包络与实时磁头指针的唯一视觉焦点监视总台，与对照组通用浅灰蓝白列表拉开明显代差。详见 [实测报告](../benchmarks/reports/2026-12-17-visual-interface-design-domain-craft.md)。

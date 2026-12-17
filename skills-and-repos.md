@@ -68,35 +68,43 @@
 - **仓库地址**：https://github.com/vercel-labs/agent-skills
 - **核心价值**：Vercel 官方维护的 Agent Skills 集合，覆盖前端工程规范（`web-design-guidelines`，强约束语义可访问性、`:focus-visible`、合成器动效、`prefers-reduced-motion` 与防滚动穿透）、技术写作去 AI 腔铁律（`writing-guidelines`，精准封杀六类 AI 写作穿帮结构）以及 React 最佳实践与 View Transitions。
 
+### 15. `Dammyjay93/interface-design`（6,100+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/Dammyjay93/interface-design
+- **核心价值**：面向工具类仪表盘、工作台与数据界面的设计工程 Skill，核心通过「意图先行 → 产品领域词汇/色彩探索 → 领域命名 CSS Token → 唯一视觉焦点 + 60/30/10 克制配比 + 专属标志件」强力打破 AI 默认 SaaS 模板感。
+
 ---
 
 ## 做游戏（多引擎游戏开发、3D 角色管线与程序化像素）
 
-### 15. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
+### 16. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
 - **仓库地址**：https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 - **核心价值**：汇总 79 个经真实引擎验证的游戏开发 Skills 与路由器，覆盖 Godot、Unity、Unreal、Roblox、Three.js、Phaser、Bevy 等主流引擎，包含打击感（Juice）、像素规范、关卡与性能检查等实用模块。
 
-### 16. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
+### 17. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
 - **仓库地址**：https://github.com/majidmanzarpour/threejs-game-skills
 - **核心价值**：面向 Codex、Claude Code、Antigravity 的 10 技能 Three.js 浏览器游戏开发套件（含 `threejs-game-director` 导演路由、AAA 视觉/VFX、音频与 QA 发布），自带确定性随机种子、测试钩子与 Playwright 自动化 Bot 试玩/视觉回归基线模板。
 
-### 17. `xikhar/pixelcore`（820+ Star，持续升温）
+### 18. `xikhar/pixelcore`（820+ Star，持续升温）
 - **仓库地址**：https://github.com/xikhar/pixelcore
 - **核心价值**：`@xikhar` 开源的零依赖 WebGL2 像素艺术游戏与动画 Agent Skill，内置 2D 延迟光照引擎与无头截帧检查脚本；摒弃静态精灵图，用景深平面 + 剪影/法线/材质 + 实时光照算子 + 色板吸附生成“活着”的像素游戏与无缝循环动画。
 
-### 18. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
+### 19. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
 - **仓库地址**：https://github.com/MengTo/Skills
 - **核心价值**：设计师兼开发者 `@MengTo` 持续维护的跨 Agent 技能库（适配 Claude Code / Codex / Cursor），其中 `agent-skills/game-development` 目录包含 40 余个细分游戏开发 Skill，覆盖动作战斗状态机（`design-action-combat`）、游戏音频反馈（`build-game-audio-feedback`）、镜头控制、钓鱼/耕种/烹饪循环与 Web 游戏发布验收（`ship-web-games`）。
 
-### 19. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
+### 20. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
 - **仓库地址**：https://github.com/StarKnightt/world-taste
 - **核心价值**：Prasenjit Nayak（`@prasenx`）面向 Three.js / React Three Fiber / WebGPU 开源的 3D 世界美术导演与浏览器视觉检查 Skill，覆盖单一光向定调、反塑料清单（禁用高环境光洗平、水面岸深、干湿粗糙度、前景锚点与纯净首帧）以及 Playwright 截图比对循环。
 
-### 20. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
+### 21. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
 - **仓库地址**：https://github.com/HKUDS/Game-Anything
 - **核心价值**：HKUDS 开源的浏览器可玩游戏构建与 Playwright 评测 Agent Harness（含 30+ 细分开发 Skill），其中 `ga-game-design`（玩法防退化六票否决门）与 `ga-camera-feel`（稳态 HUD 抗震隔离、四阶段核心动词反馈、表现层顿帧不吞输入缓冲与减弱动效降级）经本库实测显著拉开可玩成品感。
 
-### 21. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
+### 22. `Donchitos/Claude-Code-Game-Studios`（4.3 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/Donchitos/Claude-Code-Game-Studios
+- **核心价值**：将编程 Agent 组织为完整独立游戏工作室的 49 角色 + 75 技能仓库，涵盖单次浏览器可玩原型（`/prototype` 禁 Emoji/色块剪影、`{value,min,max,step}` 集中配置表与固定步长仿真）、平衡审计（`/balance-check` 缺数据时强制 `NOT ASSESSED` 防假通过）与美术/音效/QA 验收。
+
+### 23. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
 - **仓库地址**：https://github.com/bakboem/ai-3d-character-pipeline
 - **核心价值**：中文独立开发者 `@icebakbum` 从实机 WebGPU ARPG《千甲者》抽离开源的 Agent 通用 3D 角色管线（四视图出图 → Tripo Studio MCP → Blender 精修与 Meshopt 压制 → Mixamo 动作烘焙与 19 项修复工具），以「整身穿装建模 + 骨骼朝向 <0.5° 对齐」直出 ~1.1 MB 60fps 绑骨 GLB，彻底省掉传统分件换装刷权重穿模噩梦。
 
@@ -104,6 +112,6 @@
 
 ## 去 AI 味写作与角色人设
 
-### 22. `Eas00000n/persona-loop`（90+ Star）
+### 24. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。

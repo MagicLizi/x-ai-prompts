@@ -4,8 +4,8 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-17`，全库累计完成 **47 组** 隔离 A/B 盲测实跑（含 46 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**20 条**（`Δ >= +1.5` 且硬探针无倒退）
+截至 `2026-12-17`，全库累计完成 **50 组** 隔离 A/B 盲测实跑（含 49 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**23 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**12 条**（归档见 [watchlist.md](watchlist.md)）
 - **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**15 条**（归档见 [rejected.md](rejected.md)）
 
@@ -17,6 +17,9 @@
 | 2026-12-08 | **PASS** | `visual` | 封杀默认紫蓝模板（反 AI 味硬约束组合） | `visual-01-landing-page` | `5.0 → 10.0`（**+5.0**） | `transition: all` `3→0`，厚阴影 `2→0`，零编造定价/数据 | [报告](reports/2026-12-08-pilot-visual-anti-slop.md) |
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
+| 2026-12-17 | **PASS** | `coding` | Anthropic `REVIEW.md` 风险分级与零 Lint 噪音审查契约 | `coding-14-refund-pr-review` | `6.0 → 9.5`（**+3.5**） | 零 Lint 噪音，输出 4 类缺陷跨方法扩散表，拆分网关/落库 `try/catch` 保留 `refundId` 补偿信号 | [报告](reports/2026-12-17-coding-anthropic-review-md-contract.md) |
+| 2026-12-17 | **PASS** | `visual` | 产品域逆向意图与反默认陷阱 UI 工艺法（interface-design） | `visual-02-tool-panel-motion` | `6.0 → 9.5`（**+3.5**） | `transition: all` `1→0`，厚阴影 `1→0`，`slopFlags` `1→0`，17 个领域 Token + 64 柱波形磁头唯一焦点 | [报告](reports/2026-12-17-visual-interface-design-domain-craft.md) |
+| 2026-12-17 | **PASS** | `gamedev` | 禁 Emoji 剪影矩阵 + 元信息调参表 + 定步长原型铁律（Claude-Code-Game-Studios） | `gamedev-02-pixel-platformer` | `5.5 → 9.0`（**+3.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `5→6`，纯代码剪影矩阵 + 38 项 `CONFIG` + 固定步长循环 | [报告](reports/2026-12-17-gamedev-game-studios-silhouette-config.md) |
 | 2026-12-11 | **PASS** | `coding` | 高杠杆工程术语硬约束（不可表示状态 + 解析而非校验） | `coding-12-subscription-state-parse` | `6.5 → 10.0`（**+3.5**） | 双臂 `node --test` 全通过（`4/4` vs `11/11`），下游重复校验 `3→0`，私有 Symbol 品牌防伪造 | [报告](reports/2026-12-11-coding-superlinear-type-invariants.md) |
 | 2026-12-08 | **PASS** | `visual` | 砍废话排版 | `visual-01-landing-page` | `6 → 9.5`（**+3.5**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-luinlee-no-secondary-labels.md) |
 | 2026-12-09 | **PASS** | `visual` | LLM UI 坏味道防泄漏与动机审计 | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | `transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0` | [报告](reports/2026-12-09-visual-llm-ui-smells-motivated-move.md) |

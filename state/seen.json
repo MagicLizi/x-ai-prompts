@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-17T14:42:00+08:00",
-  "lastUpdatedAt": "2026-12-17T14:42:00+08:00",
+  "lastCheckedAt": "2026-12-17T14:55:00+08:00",
+  "lastUpdatedAt": "2026-12-17T14:55:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -26,7 +26,10 @@
     "2130533972757082603",
     "2133233238004957316",
     "2131795878436384888",
-    "2132063420929155377"
+    "2132063420929155377",
+    "2133402867147169836",
+    "2133259099232223491",
+    "2133209520747024399"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -84,7 +87,12 @@
     "https://github.com/vercel-labs/agent-skills",
     "https://github.com/vercel-labs/writing-guidelines",
     "https://x.com/ThePatientAnt/status/2132063420929155377",
-    "https://github.com/HKUDS/Game-Anything"
+    "https://github.com/HKUDS/Game-Anything",
+    "https://x.com/oikon48/status/2133402867147169836",
+    "https://x.com/aitoolboxnews/status/2133259099232223491",
+    "https://github.com/Dammyjay93/interface-design",
+    "https://x.com/0xAlhimik/status/2133209520747024399",
+    "https://github.com/Donchitos/Claude-Code-Game-Studios"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -156,7 +164,12 @@
     "gamedev-game-anything-playable-feel",
     "writing-vercel-anti-ai-tells",
     "repo-vercel-agent-skills",
-    "repo-game-anything"
+    "repo-game-anything",
+    "coding-anthropic-review-md-contract",
+    "visual-interface-design-domain-craft",
+    "gamedev-game-studios-silhouette-config",
+    "repo-interface-design",
+    "repo-claude-code-game-studios"
   ],
   "entries": [
     {
@@ -1067,6 +1080,66 @@
         "delta": 4.5,
         "reportPath": "benchmarks/reports/2026-12-17-writing-vercel-anti-ai-tells.md",
         "shortSummary": "清零说明书腔虚词与拟人化，保真提分4.5"
+      }
+    },
+    {
+      "slug": "coding-anthropic-review-md-contract",
+      "category": "coding",
+      "title": "Anthropic REVIEW.md 风险分级与零 Lint 噪音审查契约",
+      "author": "@oikon48 (Anthropic Claude Code Best Practices)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://x.com/oikon48/status/2133402867147169836",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "coding-14-refund-pr-review",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 9.5,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-17-coding-anthropic-review-md-contract.md",
+        "shortSummary": "零Lint噪音+全扫扩散表，拆分落库补偿"
+      }
+    },
+    {
+      "slug": "visual-interface-design-domain-craft",
+      "category": "visual",
+      "title": "产品域逆向意图与反默认陷阱 UI 工艺法",
+      "author": "Dammyjay93 (interface-design)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/Dammyjay93/interface-design",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 9.5,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-17-visual-interface-design-domain-craft.md",
+        "shortSummary": "领域Token+波形磁头唯一焦点，探针全绿"
+      }
+    },
+    {
+      "slug": "gamedev-game-studios-silhouette-config",
+      "category": "gamedev",
+      "title": "禁 Emoji 剪影矩阵 + 元信息调参表 + 定步长原型铁律",
+      "author": "Donchitos (Claude-Code-Game-Studios)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-17-gamedev-game-studios-silhouette-config.md",
+        "shortSummary": "纯代码剪影矩阵+38项CONFIG+定步长"
       }
     }
   ],

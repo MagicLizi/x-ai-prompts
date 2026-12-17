@@ -147,3 +147,23 @@
 - **为什么管用**：把“手感好”拆成了 4 个有明确时间点与工程边界的事件钩子（输入即刻确认 → 常规接触印记 → 表现层顿帧但不阻塞输入缓冲 → 失误声画惩罚），同时用安全框 + `clip()` 强迫把 HUD 移出镜头震动矩阵，成品感瞬间拉开代差。
 - **出处与参考**：HKUDS 开源的 `HKUDS/Game-Anything`（8,099+ Star，提炼自 `ga-game-design` 与 `ga-camera-feel`：https://github.com/HKUDS/Game-Anything ）与 `@ThePatientAnt` 推荐（https://x.com/ThePatientAnt/status/2132063420929155377 ）。
 - **Benchmark 实测（2026-12-17 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `2→4`（新增 `hitstop` 与 `particles`），用独立 `58px` HUD + `ctx.clip()` 彻底隔离震屏，实装 `0.2s` 不吞键输入缓冲、着陆接触印记、`[M]` 静音键、`prefers-reduced-motion` 实时监听与双维防裁切视口。详见 [实测报告](../benchmarks/reports/2026-12-17-gamedev-game-anything-playable-feel.md)。
+
+---
+
+## 8. 禁 Emoji 剪影矩阵 + 元信息调参表 + 定步长游戏原型铁律（`Claude-Code-Game-Studios`）
+
+**适用场景**：让 AI 一次性写出单文件 HTML5 2D 浏览器游戏原型时，彻底治好“拿 Emoji 或 `fillRect` 单色方块充数、魔法数字满天飞难调手感、可变帧率循环在 120Hz/144Hz 屏幕物理漂移”的三大典型原型硬伤。
+
+**直接复制（中文）**
+
+```text
+编写单文件浏览器可玩游戏原型时，严格执行以下四条工业级原型硬约束：
+1. 严禁 Emoji 与几何色块充数：所有角色、敌人、道具、地块和 HUD 图标必须全部用代码绘制出独特剪影（Silhouette），严禁使用任何 Emoji 或字体符号代替美术，严禁用同一种矩形/圆形仅靠换色或缩放区分不同实体，确保闭眼看黑白剪影也能一眼认出种类。
+2. 全量调参集中进 `CONFIG` 表：从第一行代码起，把移动速度、重力、跳跃初速、土狼时间、判定半径等所有数值集中放进顶部 `CONFIG` 对象，每项标明 `{ value, min, max, step }` 元信息，游戏逻辑全部通过配置读取，严禁在逻辑里散落魔法数字。
+3. 固定步长仿真循环（Fixed Timestep）：核心物理、移动与判定必须跑在固定逻辑步长（如 `FIXED_DT = 1/60`）累积器上，绝不依赖可变帧率 `setTimeout` 或裸真实时钟驱动玩法逻辑，避免切屏或高刷屏物理失常。
+4. 开箱即玩且具备真实挑战：必须完整跑通「开局 → 核心操作与风险博弈 → 明确胜/负结算 → 一键零延迟重开」，严禁做成无输赢或站着不动就能赢的空壳演示，且零外部资源外链。
+```
+
+- **为什么管用**：从美术可读性（剪影矩阵禁色块/Emoji）、迭代可调性（带 `{value, min, max, step}` 的集中 `CONFIG`）和底层确定性（`FIXED_DT` 累积器防高刷屏跳高漂移）三个工程根部一次性封死廉价 Demo 感。
+- **出处与参考**：4.3 万+ Star 开源游戏工作室 Skill 仓 `Donchitos/Claude-Code-Game-Studios`（提炼自 `.claude/skills/prototype/references/one-shot-2-build.md`：https://github.com/Donchitos/Claude-Code-Game-Studios ）与 `@0xAlhimik` X 高赞推荐（81 赞 / 117 收藏：https://x.com/0xAlhimik/status/2133209520747024399 ）。
+- **Benchmark 实测（2026-12-17 PASS）**：盲评 `5.5 → 9.0`（**Δ = +3.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `5→6`（补齐震屏与静音），三项原型硬探针全部从 `false` 跃升至 `true`（5 态角色/4 帧铸币/三叉铁刺/全像素 HUD 剪影矩阵 + 38 项元信息 `CONFIG` + `FIXED_DT = 1/60` 固定步长累积器），根治对照组高刷屏逐帧乘法跳高漂移。详见 [实测报告](../benchmarks/reports/2026-12-17-gamedev-game-studios-silhouette-config.md)。
