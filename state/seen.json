@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-11T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-11T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-17T14:42:00+08:00",
+  "lastUpdatedAt": "2026-12-17T14:42:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -23,7 +23,10 @@
     "2131158266075906392",
     "2130722441203012027",
     "2130344597134201086",
-    "2130533972757082603"
+    "2130533972757082603",
+    "2133233238004957316",
+    "2131795878436384888",
+    "2132063420929155377"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -74,7 +77,14 @@
     "https://x.com/0xReso/status/2130344597134201086",
     "https://github.com/StarKnightt/world-taste",
     "https://x.com/sl1ma4/status/2130533972757082603",
-    "https://github.com/op7418/Humanizer-zh"
+    "https://github.com/op7418/Humanizer-zh",
+    "https://x.com/0xBurdete/status/2133233238004957316",
+    "https://github.com/garrytan/gstack",
+    "https://x.com/Dionisselamii/status/2131795878436384888",
+    "https://github.com/vercel-labs/agent-skills",
+    "https://github.com/vercel-labs/writing-guidelines",
+    "https://x.com/ThePatientAnt/status/2132063420929155377",
+    "https://github.com/HKUDS/Game-Anything"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -140,7 +150,13 @@
     "gamedev-world-taste-3d-slop",
     "writing-humanizer-zh-fidelity",
     "repo-unslop-ui",
-    "repo-world-taste"
+    "repo-world-taste",
+    "coding-gstack-gate-integrity",
+    "visual-vercel-web-interface-guidelines",
+    "gamedev-game-anything-playable-feel",
+    "writing-vercel-anti-ai-tells",
+    "repo-vercel-agent-skills",
+    "repo-game-anything"
   ],
   "entries": [
     {
@@ -972,6 +988,86 @@
         "reportPath": "benchmarks/reports/2026-12-11-writing-humanizer-zh-fidelity.md",
         "shortSummary": "保真满分但过于保守，残留通稿过渡腔平局"
       }
+    },
+    {
+      "slug": "coding-gstack-gate-integrity",
+      "category": "coding",
+      "title": "门禁完整性与防作弊交付审计（gstack）",
+      "author": "Garry Tan (garrytan/gstack)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/garrytan/gstack",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-17",
+        "taskId": "coding-13-gate-integrity-pr-review",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-17-coding-gstack-gate-integrity.md",
+        "shortSummary": "防自证与证据分级满分，略带模板教条"
+      }
+    },
+    {
+      "slug": "visual-vercel-web-interface-guidelines",
+      "category": "visual",
+      "title": "Vercel 官方 Web 界面工程铁律",
+      "author": "Vercel Labs (agent-skills)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-17-visual-vercel-web-interface-guidelines.md",
+        "shortSummary": "清零裸outline与伪动效，焦点降级全绿"
+      }
+    },
+    {
+      "slug": "gamedev-game-anything-playable-feel",
+      "category": "gamedev",
+      "title": "玩法防退化否决门 + 四阶段反馈铁律",
+      "author": "HKUDS (Game-Anything)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/HKUDS/Game-Anything",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "gamedev-07-crane-physics-toy",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-17-gamedev-game-anything-playable-feel.md",
+        "shortSummary": "HUD抗震隔离+四阶段反馈与不吞键顿帧"
+      }
+    },
+    {
+      "slug": "writing-vercel-anti-ai-tells",
+      "category": "writing",
+      "title": "Vercel 技术文档去 AI 腔六大结构铁律",
+      "author": "Vercel Labs (writing-guidelines)",
+      "addedAt": "2026-12-17",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-17",
+        "taskId": "writing-04-tech-doc-de-ai",
+        "mode": "direct",
+        "baselineScore": 5,
+        "treatmentScore": 9.5,
+        "delta": 4.5,
+        "reportPath": "benchmarks/reports/2026-12-17-writing-vercel-anti-ai-tells.md",
+        "shortSummary": "清零说明书腔虚词与拟人化，保真提分4.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1357,6 +1453,21 @@
       "reason": "痛点/信噪比/契约克制度全部满分（识别出未落 DB 幂等前改 500 重试的协同风险且如实标注 not run），仅因阶段一只读审计单轮不交代码扣分",
       "reportPath": "benchmarks/reports/2026-12-09-coding-evidence-first-hardening.md",
       "shortSummary": "防爆与边界满分，但单轮不交代码扣分"
+    },
+    {
+      "slug": "coding-gstack-gate-integrity",
+      "category": "coding",
+      "title": "门禁完整性与防作弊交付审计（gstack）",
+      "author": "Garry Tan (garrytan/gstack)",
+      "testedAt": "2026-12-17",
+      "taskId": "coding-13-gate-integrity-pr-review",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 9,
+      "delta": 1,
+      "reason": "144k+ Star 顶流仓实测：痛点维度满分（显式声明测试未运行、精准拆解同义反复测试与证据降级并划定人类拍板边界），但 2026 裸模型单轮评审已达 8.0 且清单带出无关 snapshot 旁注扣 -0.5，更适合多轮 Agent 合并前门禁",
+      "reportPath": "benchmarks/reports/2026-12-17-coding-gstack-gate-integrity.md",
+      "shortSummary": "防自证与证据分级满分，略带模板教条"
     }
   ]
 }

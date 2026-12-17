@@ -15,13 +15,13 @@
 | 分类 | 内容重点 | 入口 |
 | :--- | :--- | :--- |
 | **写代码（3 条 PASS）** | 设计树追问拷打（+5.5）、高杠杆工程术语硬约束（+3.5）、仓库规则审计与盲法消融（+2.5） | [prompts/coding.md](prompts/coding.md) |
-| **做视觉（7 条 PASS）** | 封杀默认紫蓝模板（+5.0）、UI 文案与装饰硬删铁律（+4.5）、砍废话排版（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
-| **做游戏（6 条 PASS）** | 单文件游戏多视口防裁切（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
-| **写作与人设（1 条 PASS）** | 角色人设盲审自循环（+2.5） | [prompts/writing.md](prompts/writing.md) |
+| **做视觉（8 条 PASS）** | 封杀默认紫蓝模板（+5.0）、UI 文案与装饰硬删铁律（+4.5）、砍废话排版（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、Vercel Web 界面工程铁律（+2.5）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
+| **做游戏（7 条 PASS）** | 单文件游戏多视口防裁切（+2.5）、玩法防退化与四阶段反馈铁律（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
+| **写作与人设（2 条 PASS）** | Vercel 技术文档去 AI 腔六大结构铁律（+4.5）、角色人设盲审自循环（+2.5） | [prompts/writing.md](prompts/writing.md) |
 | **高星开源 Skill 仓** | 已核实可装的工程、设计、动效、游戏开发 Agent Skills 仓库 | [skills-and-repos.md](skills-and-repos.md) |
-| **Benchmark 总榜（43 组实测）** | 全量隔离 A/B 盲测跑分总表（17 PASS / 11 WATCHLIST / 15 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
+| **Benchmark 总榜（47 组实测）** | 全量隔离 A/B 盲测跑分总表（20 PASS / 12 WATCHLIST / 15 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
 | **打假 / 淘汰档案（15 条）** | 实测无效、天花板饱和或过度工程倒退的 X 热门提示词公开归档（全脱敏） | [benchmarks/rejected.md](benchmarks/rejected.md) |
-| **观望 / 受限档案（11 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
+| **观望 / 受限档案（12 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
 
 ---
 
@@ -39,6 +39,7 @@
 
 ## 最近更新
 
+- **2026-12-17（每日巡检 + Benchmark 实测）** — 实测 4 条近几日高信号候选：**3 条 PASS 正式收录**（`Vercel 技术文档去 AI 腔六大结构铁律` **+4.5**、`Vercel 官方 Web 界面工程铁律` **+2.5**、`玩法防退化否决门 + 四阶段核心动词反馈铁律 / Game-Anything` **+2.5**）、**1 条 WATCHLIST 观望**（144k+ Star `garrytan/gstack` 门禁完整性与防作弊交付审计实测 **+1.0**，防自证与证据分级满分但单轮带出无关模板旁注）；新增 2 个经 PASS 验证的开源 Skill 仓 `vercel-labs/agent-skills` 与 `HKUDS/Game-Anything`。详见 [daily-log/2026-12-17.md](daily-log/2026-12-17.md)。
 - **2026-12-11（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**3 条 PASS 正式收录**（`UI 文案与装饰件去 AI 腔硬删铁律 / unslop-ui` **+4.5**、`高杠杆工程术语硬约束` **+3.5**、`Three.js 3D 世界美术导演清单 / world-taste` **+2.0**）、**1 条 REJECTED 打假淘汰**（24.7k+ Star 中文去 AI 味仓 `Humanizer-zh` 实测 **+0.0**，保真满分但过度保守残留机器通稿过渡腔）；新增 2 个经 PASS 验证的开源 Skill 仓 `felipebasurto/unslop-ui` 与 `StarKnightt/world-taste`。详见 [daily-log/2026-12-11.md](daily-log/2026-12-11.md)。
 - **2026-12-10（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**2 条 PASS 正式收录**（`单文件游戏视听氛围与多视口防裁切` **+2.5**、`界面微质感 19 条工程铁律` **+2.0**）、**2 条 REJECTED 打假淘汰**（335k+ Star `obra/superpowers` TDD 铁律单轮实测 **-2.5**、19.5k+ Star `hardikpandya/stop-slop` 硬套中文短帖实测 **-1.5**）；新增高星界面工程仓 `jakubkrehel/make-interfaces-feel-better`。详见 [daily-log/2026-12-10.md](daily-log/2026-12-10.md)。
 - **2026-12-09（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**2 条 PASS 正式收录**（`LLM UI 坏味道防泄漏与动机审计` **+3.0**、`状态机驱动的可读动作战斗铁律` **+2.0**）、**1 条 WATCHLIST 观望**（`先审后改·证据先行代码加固契约` **+1.0**）、**1 条 REJECTED 打假淘汰**（X 2,897 赞热帖 `土豆姐三步实证对齐法` **+0.0**，裸模型已根治，打包硬约束反致输出膨胀 2.36×）；新增高星游戏开发 Skill 仓 `MengTo/Skills`。详见 [daily-log/2026-12-09.md](daily-log/2026-12-09.md)。

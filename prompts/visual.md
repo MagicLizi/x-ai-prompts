@@ -141,3 +141,24 @@
 - **为什么管用**：把“能删就删”和“每个数值只编码一次”两条视觉编辑纪律钉死在具体 DOM/SVG 穿帮点上，不仅清零脉冲点、彩色边条和编造的 SLO/P95 假数据，还把冗余 HTML/CSS 体量直接压掉一半以上。
 - **出处与参考**：Felipe Basurto 开源的 `felipebasurto/unslop-ui`（1,148+ Star，GitHub 周涨 +6,517%：https://github.com/felipebasurto/unslop-ui ）与 `@RoundtableSpace` 推荐（https://x.com/RoundtableSpace/status/2131158266075906392 ）。
 - **Benchmark 实测（2026-12-11 PASS）**：盲评 `5.5 → 10.0`（**Δ = +4.5**），`transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0` 全绿，脉冲点/彩色边条/装饰图标框/编造指标全部清零，代码体量压缩 57% 并拿下满分。详见 [实测报告](../benchmarks/reports/2026-12-11-visual-unslop-ui-copy-chrome.md)。
+
+---
+
+## 8. Vercel 官方 Web 界面工程铁律（可访问性、焦点环、合成器动效与系统级交互细节）
+
+**适用场景**：用 AI 写任何需要直接上线的工具面板、弹窗表单、列表卡片或深色 Web 应用时，专治“视觉乍看还行，但一用键盘、触控或深色系统滚动条就露馅（裸 `outline: none`、隐藏弹窗还能 Tab 进去、`transition: all`、用 `width` 动画进度条、缺 `prefers-reduced-motion`）”的工程通病。
+
+**直接复制（中文）**
+
+```text
+构建或改造 Web 界面时，必须逐条遵守以下前端工程与交互细节硬规范：
+1. 可访问性与语义：动作按钮必须用 `<button>`、跳转用 `<a>`（禁止 `<div onClick>`）；纯图标按钮必须带 `aria-label`；装饰图标标 `aria-hidden="true"`；异步状态提示（Toast/进度变化）加 `aria-live="polite"`；表单控件必须配可点击的 `<label>`。
+2. 焦点与键盘：所有可交互元素必须有清晰可见的 `:focus-visible` 焦点环，严禁裸写 `outline: none` 却不提供替代焦点样式；弹窗/抽屉打开时支持键盘操作与 ESC 关闭。
+3. 动效硬约束：仅动画合成器属性 `transform` 与 `opacity`，严禁使用 `transition: all`（必须显式列出属性）；动画可被用户中途打断；必须声明 `@media (prefers-reduced-motion: reduce)` 降级或关闭动效。
+4. 排版与数据防溢出：加载/进行态使用规范省略号 `…` 而非三个点 `...`；数字列、进度百分比与文件大小强制使用 `font-variant-numeric: tabular-nums`；标题用 `text-wrap: balance`；Flex 子项允许截断时必须加 `min-w-0` 并妥善处理长文件名与空状态。
+5. 触控、滚动与深色主题：按钮/控件加 `touch-action: manipulation`；弹窗/抽屉内加 `overscroll-behavior: contain` 防止穿透滚动；深色界面在 `<html>` 上显式声明 `color-scheme: dark`；表单输入禁止拦截粘贴，保留合理 `name`/`autocomplete`。
+```
+
+- **为什么管用**：把一线前端团队最常在 Code Review 里打回的 20 条硬工程细节（焦点环、弹窗 Tab 陷阱、合成器 `transform: scaleX()`、减弱动效双降级、深色滚动条与防滚动穿透）浓缩成 5 条可自动核验约束，一贴就能把“演示稿”拉到“可上线组件”水准（搭配去厚阴影规则食用更佳）。
+- **出处与参考**：Vercel Labs 官方开源 `vercel-labs/agent-skills`（36,016+ Star，`skills/web-design-guidelines`：https://github.com/vercel-labs/agent-skills ）与 `@Dionisselamii` 推荐（190 赞 / 231 收藏：https://x.com/Dionisselamii/status/2131795878436384888 ）。
+- **Benchmark 实测（2026-12-17 PASS）**：盲评 `6.5 → 9.0`（**Δ = +2.5**），清零 `transition: all`（`1→0`）、`slopFlags`（`1→0`）与表单裸 `outline: none`，进度条改为纯合成器 `transform: scaleX()`，并一次性补齐 `:focus-visible`、弹窗 `hidden` + Tab 焦点陷阱、`prefers-reduced-motion`（CSS + JS 双降级）、`color-scheme: dark`、`touch-action: manipulation`、`overscroll-behavior: contain`、`text-wrap: balance` 与规范省略号 `…`。详见 [实测报告](../benchmarks/reports/2026-12-17-visual-vercel-web-interface-guidelines.md)。
