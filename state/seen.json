@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-17T14:55:00+08:00",
-  "lastUpdatedAt": "2026-12-17T14:55:00+08:00",
+  "lastCheckedAt": "2026-12-18T10:20:00+08:00",
+  "lastUpdatedAt": "2026-12-18T10:20:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -29,7 +29,10 @@
     "2132063420929155377",
     "2133402867147169836",
     "2133259099232223491",
-    "2133209520747024399"
+    "2133209520747024399",
+    "2133650350259536348",
+    "2133387615672082911",
+    "2133602370940772360"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -92,7 +95,14 @@
     "https://x.com/aitoolboxnews/status/2133259099232223491",
     "https://github.com/Dammyjay93/interface-design",
     "https://x.com/0xAlhimik/status/2133209520747024399",
-    "https://github.com/Donchitos/Claude-Code-Game-Studios"
+    "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "https://x.com/renproton/status/2133650350259536348",
+    "https://github.com/LottieFiles/motion-design-skill",
+    "https://github.com/openai/plugins/tree/main/plugins/game-studio",
+    "https://x.com/Jiaqi_HXING/status/2133387615672082911",
+    "https://github.com/deepseek-ai/deepseek-harness",
+    "https://x.com/hgg1668/status/2133602370940772360",
+    "https://github.com/larashero3-dotcom/lieflat-less-ai-tone"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -169,7 +179,13 @@
     "visual-interface-design-domain-craft",
     "gamedev-game-studios-silhouette-config",
     "repo-interface-design",
-    "repo-claude-code-game-studios"
+    "repo-claude-code-game-studios",
+    "visual-lottie-motion-choreography",
+    "gamedev-openai-game-studio-foundations",
+    "coding-deepseek-prose-contract",
+    "writing-lieflat-corpus-de-ai",
+    "repo-motion-design-skill",
+    "repo-openai-game-studio"
   ],
   "entries": [
     {
@@ -1141,6 +1157,86 @@
         "reportPath": "benchmarks/reports/2026-12-17-gamedev-game-studios-silhouette-config.md",
         "shortSummary": "纯代码剪影矩阵+38项CONFIG+定步长"
       }
+    },
+    {
+      "slug": "gamedev-openai-game-studio-foundations",
+      "category": "gamedev",
+      "title": "OpenAI Game Studio 模拟渲染分层与视场保护铁律",
+      "author": "OpenAI (openai/plugins game-studio)",
+      "addedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/openai/plugins/tree/main/plugins/game-studio",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-18",
+        "taskId": "gamedev-08-arena-sim-hud",
+        "mode": "direct",
+        "baselineScore": 5,
+        "treatmentScore": 9.5,
+        "delta": 4.5,
+        "reportPath": "benchmarks/reports/2026-12-18-gamedev-openai-game-studio-foundations.md",
+        "shortSummary": "模拟渲染解耦+门控输入+双簇HUD，暴涨4.5"
+      }
+    },
+    {
+      "slug": "visual-lottie-motion-choreography",
+      "category": "visual",
+      "title": "LottieFiles 动效编排与材质物理铁律",
+      "author": "LottieFiles (motion-design-skill)",
+      "addedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/LottieFiles/motion-design-skill",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-18",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9.5,
+        "delta": 3,
+        "reportPath": "benchmarks/reports/2026-12-18-visual-lottie-motion-choreography.md",
+        "shortSummary": "清零全属性过渡与重阴影，非对称动效9.5分"
+      }
+    },
+    {
+      "slug": "writing-lieflat-corpus-de-ai",
+      "category": "writing",
+      "title": "520 万字实证去 AI 味最小改动与 X 级防误伤契约",
+      "author": "larashero3-dotcom (lieflat-less-ai-tone)",
+      "addedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-18",
+        "taskId": "writing-05-chinese-essay-polish",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 8,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-18-writing-lieflat-corpus-de-ai.md",
+        "shortSummary": "精准清长定语与同义轮用，误删带宽对照+1.0"
+      }
+    },
+    {
+      "slug": "coding-deepseek-prose-contract",
+      "category": "coding",
+      "title": "DeepSeek Harness 契约保真注释与诊断规范",
+      "author": "DeepSeek (deepseek-ai/deepseek-harness)",
+      "addedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/skills/dsh-prose-standard/SKILL.md",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-18",
+        "taskId": "coding-15-contract-comments-cleanup",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 9,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-18-coding-deepseek-prose-contract.md",
+        "shortSummary": "隐藏契约与排错全补齐，但@param膨胀+0.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1541,6 +1637,36 @@
       "reason": "144k+ Star 顶流仓实测：痛点维度满分（显式声明测试未运行、精准拆解同义反复测试与证据降级并划定人类拍板边界），但 2026 裸模型单轮评审已达 8.0 且清单带出无关 snapshot 旁注扣 -0.5，更适合多轮 Agent 合并前门禁",
       "reportPath": "benchmarks/reports/2026-12-17-coding-gstack-gate-integrity.md",
       "shortSummary": "防自证与证据分级满分，略带模板教条"
+    },
+    {
+      "slug": "writing-lieflat-corpus-de-ai",
+      "category": "writing",
+      "title": "520 万字实证去 AI 味最小改动与 X 级防误伤契约（lieflat-less-ai-tone）",
+      "author": "larashero3-dotcom (lieflat-less-ai-tone)",
+      "testedAt": "2026-12-18",
+      "taskId": "writing-05-chinese-essay-polish",
+      "mode": "direct",
+      "baselineScore": 7,
+      "treatmentScore": 8,
+      "delta": 1,
+      "reason": "10.9k+ Star 实证仓实测：精准拆解 23 字长前置定语、收敛四词同义轮用、清零结论冒号与悬置破折号且未新造口语壳（痛点 1.5→2.5、质感 1.0→1.5），但抽离成单轮自动改写后机械删掉第一段「不是带宽」实质对照扣 -0.5，建议搭配原仓双步人工复核使用",
+      "reportPath": "benchmarks/reports/2026-12-18-writing-lieflat-corpus-de-ai.md",
+      "shortSummary": "精准清长定语与同义轮用，误删带宽对照+1.0"
+    },
+    {
+      "slug": "coding-deepseek-prose-contract",
+      "category": "coding",
+      "title": "DeepSeek Harness 契约保真注释与诊断规范（dsh-prose-standard）",
+      "author": "DeepSeek (deepseek-ai/deepseek-harness)",
+      "testedAt": "2026-12-18",
+      "taskId": "coding-15-contract-comments-cleanup",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 9,
+      "delta": 0.5,
+      "reason": "296k+ Star 官方仓实测：双臂 8/8 单测全过，痛点维度满分（2.0→3.0，补齐同 ownerId 不可重入与 renew 失败保留过期条目两项隐藏契约，报错全附修复指引），但 2026 裸模型单文件清理已达 8.5，且逐项补写复述 TS 类型的 @param 样板致代码量膨胀 53% 扣 -0.5",
+      "reportPath": "benchmarks/reports/2026-12-18-coding-deepseek-prose-contract.md",
+      "shortSummary": "隐藏契约与排错全补齐，但@param膨胀+0.5"
     }
   ]
 }

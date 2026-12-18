@@ -167,3 +167,24 @@
 - **为什么管用**：从美术可读性（剪影矩阵禁色块/Emoji）、迭代可调性（带 `{value, min, max, step}` 的集中 `CONFIG`）和底层确定性（`FIXED_DT` 累积器防高刷屏跳高漂移）三个工程根部一次性封死廉价 Demo 感。
 - **出处与参考**：4.3 万+ Star 开源游戏工作室 Skill 仓 `Donchitos/Claude-Code-Game-Studios`（提炼自 `.claude/skills/prototype/references/one-shot-2-build.md`：https://github.com/Donchitos/Claude-Code-Game-Studios ）与 `@0xAlhimik` X 高赞推荐（81 赞 / 117 收藏：https://x.com/0xAlhimik/status/2133209520747024399 ）。
 - **Benchmark 实测（2026-12-17 PASS）**：盲评 `5.5 → 9.0`（**Δ = +3.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `5→6`（补齐震屏与静音），三项原型硬探针全部从 `false` 跃升至 `true`（5 态角色/4 帧铸币/三叉铁刺/全像素 HUD 剪影矩阵 + 38 项元信息 `CONFIG` + `FIXED_DT = 1/60` 固定步长累积器），根治对照组高刷屏逐帧乘法跳高漂移。详见 [实测报告](../benchmarks/reports/2026-12-17-gamedev-game-studios-silhouette-config.md)。
+
+---
+
+## 9. OpenAI Game Studio 模拟渲染分层与视场保护铁律（`game-studio`）
+
+**适用场景**：用 AI 从零构建带暂停抽屉、升级面板、桌面键盘与移动端触控的 2D/3D 浏览器游戏原型时，专治“玩法逻辑与渲染/DOM 搅成一团、按键到处硬编码且暂停时不拦截输入透传、每帧重建 HUD、常驻大卡片挡住战场视野、缺状态快照与调试入口”的工程架构短板。
+
+**直接复制（中文）**
+
+```text
+开发浏览器游戏原型时，严格执行 OpenAI Game Studio 架构与视场保护铁律：
+1. 模拟与渲染彻底解耦：纯数据模拟层（Simulation）独立持有实体、计时器、碰撞、胜负与可序列化存档状态，严禁把玩法规则写进渲染回调或把渲染对象当数据源；渲染层只负责画布绘制、相机、粒子与动画播放。
+2. 显式动作输入映射 + 弹窗输入门控：把物理按键/触控统一映射到语义动作表（如 `move` / `dash` / `pause` / `confirm` / `restart`），禁止在业务代码里散落硬编码按键；打开暂停菜单或抽屉覆盖层时，必须显式冻结模拟并拦截玩法/相机输入，防止透传误操作。
+3. 画布负责战场、DOM 负责 HUD 与菜单：文字密集的 HUD、菜单与设置抽屉放在 DOM 覆盖层并用 CSS 变量统一视觉语言，不硬画在 Canvas 里；桌面与移动端从一开始同步适配，兼顾 `prefers-reduced-motion`。
+4. 视场优先（Playfield First）的低干扰预算：首屏几秒内即可开玩，不铺满全宽顶栏+多卡片正文+底栏；常驻 HUD 最多 1 个主状态簇 + 1 个轻量辅助簇，占桌面视口不超过 20%，保持战场中央与中下部视野完全通透；详细说明、升级/日志等次要面板默认收起在抽屉或暂停界面，用瞬态提示替代常驻大框。
+5. 预留可序列化状态与可切换调试边界：把可存档状态导出为纯 JSON 快照（不夹杂 DOM/Canvas 对象），并留出可开关的轻量调试/性能探针入口。
+```
+
+- **为什么管用**：在动笔写第一行游戏代码前就把“纯数据 Simulation / 动作映射与弹窗输入门控 / DOM 轻双簇 HUD 保护视场 / 纯 JSON 存档与可开关探针”五条架构红线立稳，彻底告别单体 IIFE 意大利面代码与弹窗透传 Bug。
+- **出处与参考**：OpenAI 官方 `openai/plugins` 仓库 `plugins/game-studio`（11,307+ Star，提炼自 `web-game-foundations` 与 `game-ui-frontend`：https://github.com/openai/plugins/tree/main/plugins/game-studio ）与 `@renproton` X 高赞推荐（244 赞 / 285 收藏：https://x.com/renproton/status/2133650350259536348 ）。
+- **Benchmark 实测（2026-12-18 PASS）**：盲评 `5.0 → 9.5`（**Δ = +4.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（补齐 Web Audio 实时合成音效），实现彻底解耦的 `ArenaSimulation`（含 Mulberry32 确定性 PRNG 与 `fixedDt=1/60`）、`ACTION_BINDINGS` + `setModalGate` 输入清理门控、顶部双轻胶囊 HUD + 瞬态 Toast、攻击/追踪弹幕预警圈、双端 `prefers-reduced-motion`、纯 JSON 状态导入导出与 F3 性能探针。详见 [实测报告](../benchmarks/reports/2026-12-18-gamedev-openai-game-studio-foundations.md)。

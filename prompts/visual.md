@@ -182,3 +182,23 @@
 - **为什么管用**：强迫模型在落笔前用产品自身物理世界词汇命名 CSS Token 并设计 1 个不可替换的领域标志件（Signature Element），直接把代码生成从“通用模板记忆”拉进“特定工具工艺”轨道，同时用 60/30/10 与 1.25 字号阶梯封死平铺扁平感。
 - **出处与参考**：开源设计工程仓 `Dammyjay93/interface-design`（6,144+ Star，MIT：https://github.com/Dammyjay93/interface-design ）与 `@aitoolboxnews` X 推荐（https://x.com/aitoolboxnews/status/2133259099232223491 ）。
 - **Benchmark 实测（2026-12-17 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），`transition: all`（`1→0`）、厚阴影（`1→0`）与 `slopFlags`（`1→0`）全绿，17 个 CSS Token 全部领域命名（`--rack-chassis` / `--deck-bay` / `--cue-amber`），打造出内置 64 柱音频波形包络与实时磁头指针的唯一视觉焦点监视总台，与对照组通用浅灰蓝白列表拉开明显代差。详见 [实测报告](../benchmarks/reports/2026-12-17-visual-interface-design-domain-craft.md)。
+
+---
+
+## 10. LottieFiles 动效编排与材质物理铁律（单一动效人格 + 非对称出入场 + 双 1/3 法则）
+
+**适用场景**：用 AI 实现含筛选切换、进度反馈、开关控件与弹窗抽屉的交互界面时，专治“动效曲线东拼西凑、弹窗只进不退、滥用 `transition: all` / `width` 重排与持续 `pulse` 呼吸闪烁、缺少 `prefers-reduced-motion` 降级”的廉价动效感。
+
+**直接复制（中文）**
+
+```text
+设计并实现界面动效与微交互时，严格遵守 LottieFiles 动效编排铁律：
+1. 选定单一动效人格并统一全站：项目只锁定一种人格（工具/仪表盘默认「克制商务」：主时长 200-400ms、缓动 `cubic-bezier(0.2, 0, 0, 1)`、0-3% 极低过冲），抽离为 3 个固定常量：招牌缓动曲线（覆盖 80% 动效）、三档时长色板（快/标准/慢）、统一入场方式。
+2. 按方向与体量选曲线和时长：入场必须减速（`ease-out` 系，快进轻落），退场必须加速（`ease-in` 系，且比入场短 30-50%），屏内状态切换用 `ease-in-out`；按体量分级：微提示/悬浮 <100ms、按钮按压 <150ms、卡片/面板 200-350ms、弹窗/遮罩 300-400ms 且严禁过冲（0% overshoot）。
+3. 克制属性与三层质感：单元素优先只动画 1-2 个合成属性（`transform` / `opacity`），严禁 `transition: all`；用「主动作 + 次级微反馈（如按压缩放/图标轻移/细阴影收敛）」代替笨重整体位移，不滥用持续闪烁环境动效。
+4. 编排双「三分之一」法则与交错预算：同屏 3 个以上元素时，同一时刻活跃运动的不超过 1/3，单次位移不超过视口 1/3；列表微级联交错延迟 20-40ms、总交错预算严格 <200ms（卡片面板 <400ms，全局上限 <500ms），并支持 `prefers-reduced-motion` 降级。
+```
+
+- **为什么管用**：把动效质感从主观形容词变成可落 CSS 变量的工程常数表（单一招牌缓动、退场比入场短 30-50%、体量分级与 0% 弹窗过冲、`<200ms` 微级联上限），逼出纯 GPU 合成属性、非对称出入场与完整 `prefers-reduced-motion` 降级。
+- **出处与参考**：LottieFiles 官方开源 `LottieFiles/motion-design-skill`（4,684+ Star，MIT：https://github.com/LottieFiles/motion-design-skill ）与 `@renproton` X 高赞推荐（244 赞 / 285 收藏：https://x.com/renproton/status/2133650350259536348 ）。
+- **Benchmark 实测（2026-12-18 PASS）**：盲评 `6.5 → 9.5`（**Δ = +3.0**），真实 CSS `transition: all` 清零（`1→0`）、重阴影清零（`2→0`），补齐弹窗非对称进退（`320ms/180ms`，0% 过冲）、列表微级联（`90ms < 200ms`）、`transform: scaleX()` 进度条、`:focus-visible` 与 CSS+JS 双端 `prefers-reduced-motion` 降级。详见 [实测报告](../benchmarks/reports/2026-12-18-visual-lottie-motion-choreography.md)。
