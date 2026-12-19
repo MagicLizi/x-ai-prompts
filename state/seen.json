@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-18T10:20:00+08:00",
-  "lastUpdatedAt": "2026-12-18T10:20:00+08:00",
+  "lastCheckedAt": "2026-12-19T10:25:00+08:00",
+  "lastUpdatedAt": "2026-12-19T10:25:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -32,7 +32,12 @@
     "2133209520747024399",
     "2133650350259536348",
     "2133387615672082911",
-    "2133602370940772360"
+    "2133602370940772360",
+    "2133864895154393451",
+    "2134061145694560709",
+    "2133821323004760171",
+    "2133910169067434315",
+    "2134076778138476587"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -102,7 +107,15 @@
     "https://x.com/Jiaqi_HXING/status/2133387615672082911",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://x.com/hgg1668/status/2133602370940772360",
-    "https://github.com/larashero3-dotcom/lieflat-less-ai-tone"
+    "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+    "https://github.com/google-gemini/demolab",
+    "https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md",
+    "https://x.com/chetanankola/status/2133864895154393451",
+    "https://x.com/BeyondTheBoxCN/status/2134061145694560709",
+    "https://x.com/addyosmani/status/2133821323004760171",
+    "https://github.com/conorbronsdon/avoid-ai-writing",
+    "https://x.com/EeAkkzdtv/status/2133910169067434315",
+    "https://x.com/story41096/status/2134076778138476587"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -185,7 +198,12 @@
     "coding-deepseek-prose-contract",
     "writing-lieflat-corpus-de-ai",
     "repo-motion-design-skill",
-    "repo-openai-game-studio"
+    "repo-openai-game-studio",
+    "visual-gemini-frontend-design",
+    "gamedev-live-tuning-studio",
+    "coding-addyosmani-e2e-verification-harness",
+    "writing-avoid-ai-writing-contract",
+    "repo-google-gemini-demolab"
   ],
   "entries": [
     {
@@ -1237,6 +1255,86 @@
         "reportPath": "benchmarks/reports/2026-12-18-coding-deepseek-prose-contract.md",
         "shortSummary": "隐藏契约与排错全补齐，但@param膨胀+0.5"
       }
+    },
+    {
+      "slug": "visual-gemini-frontend-design",
+      "category": "visual",
+      "title": "Google Gemini 前端设计硬约束",
+      "author": "Google Gemini (google-gemini/demolab)",
+      "addedAt": "2026-12-19",
+      "sourceUrl": "https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-19",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 4.5,
+        "treatmentScore": 9.5,
+        "delta": 5,
+        "reportPath": "benchmarks/reports/2026-12-19-visual-gemini-frontend-design.md",
+        "shortSummary": "清零眉标假定价，Canvas工作台+5.0"
+      }
+    },
+    {
+      "slug": "gamedev-live-tuning-studio",
+      "category": "gamedev",
+      "title": "游戏原型内置实时参数调试台铁律",
+      "author": "@chetanankola / @BeyondTheBoxCN",
+      "addedAt": "2026-12-19",
+      "sourceUrl": "https://x.com/chetanankola/status/2133864895154393451",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-19",
+        "taskId": "gamedev-09-live-tuning-sandbox",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-19-gamedev-live-tuning-studio.md",
+        "shortSummary": "20主控+预设+B键瞬切对比+防劫持"
+      }
+    },
+    {
+      "slug": "coding-addyosmani-e2e-verification-harness",
+      "category": "coding",
+      "title": "编程 Agent 验证闭环与防作弊 E2E 契约",
+      "author": "Addy Osmani (@addyosmani)",
+      "addedAt": "2026-12-19",
+      "sourceUrl": "https://x.com/addyosmani/status/2133821323004760171",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-19",
+        "taskId": "coding-16-agent-verification-harness",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-19-coding-addyosmani-e2e-verification-harness.md",
+        "shortSummary": "反向破测+双Hook护栏+CI防绕过"
+      }
+    },
+    {
+      "slug": "writing-avoid-ai-writing-contract",
+      "category": "writing",
+      "title": "去 AI 写作腔分级编辑契约",
+      "author": "Conor Bronsdon (avoid-ai-writing)",
+      "addedAt": "2026-12-19",
+      "sourceUrl": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-19",
+        "taskId": "writing-06-tech-post-fidelity-cleanup",
+        "mode": "direct",
+        "baselineScore": 9,
+        "treatmentScore": 9.5,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-19-writing-avoid-ai-writing-contract.md",
+        "shortSummary": "保住否定事实但中文裸模型已9.0"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1667,6 +1765,21 @@
       "reason": "296k+ Star 官方仓实测：双臂 8/8 单测全过，痛点维度满分（2.0→3.0，补齐同 ownerId 不可重入与 renew 失败保留过期条目两项隐藏契约，报错全附修复指引），但 2026 裸模型单文件清理已达 8.5，且逐项补写复述 TS 类型的 @param 样板致代码量膨胀 53% 扣 -0.5",
       "reportPath": "benchmarks/reports/2026-12-18-coding-deepseek-prose-contract.md",
       "shortSummary": "隐藏契约与排错全补齐，但@param膨胀+0.5"
+    },
+    {
+      "slug": "writing-avoid-ai-writing-contract",
+      "category": "writing",
+      "title": "去 AI 写作腔分级编辑契约（avoid-ai-writing）",
+      "author": "Conor Bronsdon (conorbronsdon/avoid-ai-writing)",
+      "testedAt": "2026-12-19",
+      "taskId": "writing-06-tech-post-fidelity-cleanup",
+      "mode": "direct",
+      "baselineScore": 9,
+      "treatmentScore": 9.5,
+      "delta": 0.5,
+      "reason": "6.8k+ Star 热推仓实测：精准保住“不只是简单参数调优”否定信息且零误改受保护代码/URL/引号/祈使句（任务与无副作用双满分）；但 2026 裸模型中文改稿已达 9.0 且段落节奏更顺滑，加之原仓规则针对英文语料校准，中文边际收益仅 +0.5 未达 +1.5 强门槛",
+      "reportPath": "benchmarks/reports/2026-12-19-writing-avoid-ai-writing-contract.md",
+      "shortSummary": "保住否定事实但中文裸模型已9.0"
     }
   ]
 }

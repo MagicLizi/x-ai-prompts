@@ -202,3 +202,24 @@
 - **为什么管用**：把动效质感从主观形容词变成可落 CSS 变量的工程常数表（单一招牌缓动、退场比入场短 30-50%、体量分级与 0% 弹窗过冲、`<200ms` 微级联上限），逼出纯 GPU 合成属性、非对称出入场与完整 `prefers-reduced-motion` 降级。
 - **出处与参考**：LottieFiles 官方开源 `LottieFiles/motion-design-skill`（4,684+ Star，MIT：https://github.com/LottieFiles/motion-design-skill ）与 `@renproton` X 高赞推荐（244 赞 / 285 收藏：https://x.com/renproton/status/2133650350259536348 ）。
 - **Benchmark 实测（2026-12-18 PASS）**：盲评 `6.5 → 9.5`（**Δ = +3.0**），真实 CSS `transition: all` 清零（`1→0`）、重阴影清零（`2→0`），补齐弹窗非对称进退（`320ms/180ms`，0% 过冲）、列表微级联（`90ms < 200ms`）、`transform: scaleX()` 进度条、`:focus-visible` 与 CSS+JS 双端 `prefers-reduced-motion` 降级。详见 [实测报告](../benchmarks/reports/2026-12-18-visual-lottie-motion-choreography.md)。
+
+---
+
+## 11. Google Gemini 前端设计硬约束（反 50/50 模板 + 严格三级正文 + 零装饰噪音）
+
+**适用场景**：从零做产品落地页、独立工具首页或重设计网页时，专治模型惯性套用「米白+陶土棕 / 深石板+霓虹紫」「左文右图 50/50 + 底部 KPI 指标条」「发光圆点眉标 + 双胶囊按钮 + 假定价数字卡片 + `10px–12px` 微字」等新一代 AI 模板腔。
+
+**直接复制（中文）**
+
+```text
+请严格按以下 Google Gemini 前端设计硬约束构建页面：
+1. 定制视觉方向与配色：从产品真实材质与使用场景推导配色，严禁默认使用「米白+陶土棕」或「深石板+霓虹紫渐变」模板；定义清晰的 `:root` 语义变量（背景、次级表面、主文字、次文字 WCAG AA ≥4.5:1、仅 1 个克制强调色）。
+2. 首屏构图纪律：单行紧凑顶栏且品牌字标明显强于导航链接，首屏背景无缝贴合顶边 `y=0`；摒弃「左半边 H1+长段落+双按钮+底部 3~4 栏指标条，右半边媒体框」的 50/50 模板，改用通栏/居中纪念碑式大标题（`clamp(3.2rem, 7vw, 7rem)`）或宽幅交互演示台主导首屏；首屏辅助说明最多 1~2 行（≤35 中文字）+ 仅 1 个主 CTA，绝不在首屏底部拼接 3~4 项 KPI 指标条或分割线栏。
+3. 严格排版层级：全站最多 2 套字体，数字一律用 `font-variant-numeric: tabular-nums`（不额外引入第 3 套等宽字体）；正文区严格锁定最多 3 级字号（首屏主 `<h1>` 与顶栏品牌字标除外），所有正文段落与列表使用同一正文字号（不做超大 `.lead` 段落也不把列表缩成小注脚），首屏内绝不出现 `< 13px` 微小文字。
+4. 零装饰性 UI 噪音：每个区块直接以 `<h1>`/`<h2>` 开篇，严禁眉标/kicker（如全大写小字或 `分类 · 状态` 标签）、严禁任何形状（圆角或方框）的非交互装饰徽章/胶囊、严禁 `01/02` 装饰编号或假 `LIVE`/`SCROLL` 提示；每个内容区最多 1 个主按钮（模式/筛选切换改用分段控件而非按钮墙），禁止卡片套卡片。
+5. 文案与动效卫生：标题直接说用户收益而非堆砌冰冷参数，禁用 `<br><em>` 强拆斜体标题，禁用长破折号（——）；所有交互过渡显式声明属性（如 `transform`/`opacity`，`140ms–240ms` ease-out，严禁 `transition: all`），并遵守 `@media (prefers-reduced-motion: reduce)`。
+```
+
+- **为什么管用**：同时封死第一代深色紫蓝模板与第二代米白陶土文艺模板，把字体数、正文字号级数、最小字号、眉标/徽章禁令与单 CTA 纪律全部量化为硬死线，不仅清零 `transition: all` / 重阴影 / 假商业定价，还逼出高信噪比的真实交互演示台。
+- **出处与参考**：Google Gemini 官方开源 `google-gemini/demolab`（8,060+ Star，Apache-2.0，`skills/gemini-frontend-design/SKILL.md`：https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md ）。
+- **Benchmark 实测（2026-12-19 PASS）**：盲评 `4.5 → 9.5`（**Δ = +5.0**），`transition: all`（`2→0`）、重阴影（`2→0`）、`slopFlags`（`1→0`）与 `< 13px` 微字（`13→0`）全部清零，代码体量反降 29%，交付广播氧化铝浅底单强调色排版与支持本地音频解码的 Canvas 波形工作台。详见 [实测报告](../benchmarks/reports/2026-12-19-visual-gemini-frontend-design.md)。

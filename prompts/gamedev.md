@@ -188,3 +188,24 @@
 - **为什么管用**：在动笔写第一行游戏代码前就把“纯数据 Simulation / 动作映射与弹窗输入门控 / DOM 轻双簇 HUD 保护视场 / 纯 JSON 存档与可开关探针”五条架构红线立稳，彻底告别单体 IIFE 意大利面代码与弹窗透传 Bug。
 - **出处与参考**：OpenAI 官方 `openai/plugins` 仓库 `plugins/game-studio`（11,307+ Star，提炼自 `web-game-foundations` 与 `game-ui-frontend`：https://github.com/openai/plugins/tree/main/plugins/game-studio ）与 `@renproton` X 高赞推荐（244 赞 / 285 收藏：https://x.com/renproton/status/2133650350259536348 ）。
 - **Benchmark 实测（2026-12-18 PASS）**：盲评 `5.0 → 9.5`（**Δ = +4.5**），JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（补齐 Web Audio 实时合成音效），实现彻底解耦的 `ArenaSimulation`（含 Mulberry32 确定性 PRNG 与 `fixedDt=1/60`）、`ACTION_BINDINGS` + `setModalGate` 输入清理门控、顶部双轻胶囊 HUD + 瞬态 Toast、攻击/追踪弹幕预警圈、双端 `prefers-reduced-motion`、纯 JSON 状态导入导出与 F3 性能探针。详见 [实测报告](../benchmarks/reports/2026-12-18-gamedev-openai-game-studio-foundations.md)。
+
+---
+
+## 10. 游戏原型内置实时参数调试台铁律（Live Tuning Studio：分组主控 + 预设 + 无损前后对比 + 源码导出）
+
+**适用场景**：做 2D/3D 游戏原型、物理推进、动作手感或光影 Shader 调优时，彻底终结“跟 AI 来回嘴炮改 50 轮参数越改越糊、一刷新全丢、或者塞满几百个滑块还抢走方向键”的迭代噩梦。
+
+**直接复制（中文）**
+
+```text
+请在构建可玩游戏原型的同时，顺手内置一套可随时开关的「实时参数调试台（Live Tuning Studio）」，把本来要来回改 50 轮的手感与视觉调优变成拉滑块几秒定型：
+1. 实时控件分组：把所有影响手感与画面的关键参数做成实时生效的控件（滑块/开关/取色），按功能清晰分组（如推进物理、粒子与尾焰、镜头与光影、关卡节奏），拖动立即反馈到运行中的游戏；
+2. 首层密度与安全范围：调试面板默认可折叠/侧栏停靠（快捷键如 `T` 或角落按钮切换），绝不遮挡主画布核心视野或抢走键盘方向键；首层只暴露 12～24 个带明确安全上下限与步进的主控参数，细项折叠到二级分组，避免塞爆几百个无序滑块；
+3. 预设系统：至少内置 2 套体感差异明显的预设（如「经典惯性」vs「街机灵动」），并支持将当前调参保存为自定义预设（持久化到 `localStorage`）；
+4. 一键改前/改后对比（Before / After）：提供一个醒目的瞬间切换开关，在初始默认参数与当前调优参数之间零延迟来回对照体验；
+5. 落盘导出：提供一键「复制配置 JSON / 导出源码 CONFIG 片段」按钮，方便调顺手后直接写回代码固化，不因刷新丢失。
+```
+
+- **为什么管用**：让 AI 在造游戏的同时顺手造一套工程级调参工作台，并用“首层 12～24 项限额 + 二级折叠 + 无损 Before/After 瞬切 + 源码 CONFIG 导出 + 滑块失焦防劫持方向键”堵死普通浮窗滑块的全部坑点，几秒拉出最佳手感直接固化进代码。
+- **出处与参考**：`@chetanankola` X 爆款实机工作流原帖（1,215 赞 / 891 收藏 / 4.7 万浏览：https://x.com/chetanankola/status/2133864895154393451 ）与 `@BeyondTheBoxCN` 工程防翻车补强（https://x.com/BeyondTheBoxCN/status/2134061145694560709 ）。
+- **Benchmark 实测（2026-12-19 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法 `True→True`，外链 `0→0`，交付默认折叠 Flex 自适应侧栏、首层 20 项分组主控 + 二级 6 项折叠、3 套内置与 `localStorage` 自定义预设、`B` 键无损改前/后瞬切、JSON/源码 `DEFAULT_CONFIG` 导出，并根治对照组滑块劫持方向键的焦点 Bug。详见 [实测报告](../benchmarks/reports/2026-12-19-gamedev-live-tuning-studio.md)。
