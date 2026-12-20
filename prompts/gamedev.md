@@ -209,3 +209,31 @@
 - **为什么管用**：让 AI 在造游戏的同时顺手造一套工程级调参工作台，并用“首层 12～24 项限额 + 二级折叠 + 无损 Before/After 瞬切 + 源码 CONFIG 导出 + 滑块失焦防劫持方向键”堵死普通浮窗滑块的全部坑点，几秒拉出最佳手感直接固化进代码。
 - **出处与参考**：`@chetanankola` X 爆款实机工作流原帖（1,215 赞 / 891 收藏 / 4.7 万浏览：https://x.com/chetanankola/status/2133864895154393451 ）与 `@BeyondTheBoxCN` 工程防翻车补强（https://x.com/BeyondTheBoxCN/status/2134061145694560709 ）。
 - **Benchmark 实测（2026-12-19 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法 `True→True`，外链 `0→0`，交付默认折叠 Flex 自适应侧栏、首层 20 项分组主控 + 二级 6 项折叠、3 套内置与 `localStorage` 自定义预设、`B` 键无损改前/后瞬切、JSON/源码 `DEFAULT_CONFIG` 导出，并根治对照组滑块劫持方向键的焦点 Bug。详见 [实测报告](../benchmarks/reports/2026-12-19-gamedev-live-tuning-studio.md)。
+
+
+---
+
+## 11. Web / DOM 游戏引擎静默失效排雷铁律（`godogen`：零 `innerHTML` 重绘 + 墙钟防切屏 + 字体/音频锁）
+
+**适用场景**：让 AI 开发基于 DOM + CSS + JS（或叠加 Canvas / Three.js）的浏览器游戏，尤其是字符网格 Roguelike、文字冒险、卡牌、策略管理与带实时倒计时的轻量原型。专治「能编译能跑、但实玩时偷偷炸掉」的静默 Bug：每帧 `innerHTML` 清空销毁过渡动画/输入框焦点/滚动条、Emoji 撑歪字符网格、切后台标签页计时器卡死、首次交互前 `AudioContext` 静默无声。
+
+**直接复制（中文）**
+
+```text
+开发 DOM / Canvas / Three.js 浏览器游戏（含字符网格 Roguelike、卡牌、管理或 3D 场景）时，严格遵守以下防静默失效（Silent-Failure）工程铁律：
+1. 单一状态真源 + 局部 DOM 防销毁：
+   - 用单一游戏状态对象作为唯一真源，游戏规则写成清晰的状态推进函数，每次动作后由统一 render() 同步视图；
+   - 严禁在高频刷新中用 innerHTML 整块重绘覆盖带状态的交互区域（这会静默销毁输入框焦点与光标、重置日志滚动位置、打断正在运行的过渡动画并丢掉子元素监听器）：命令输入框和滚动日志容器必须置于全量重绘区之外，战斗日志只做增量追加（append），按钮交互统一在稳定父容器上用事件委托处理。
+2. 字符网格零 Emoji 字体锁死：
+   - 严禁在字符网格中混用 Emoji（缺少字形的系统会画成空方框，且系统回退字体宽度不同会导致整张网格列错位）；网格与地图符号必须全部使用统一等宽字体完整覆盖的 ASCII / 几何字符集，并显式锁定等宽与固定格宽。
+3. 真实墙钟时间防后台降频（Hidden Tabs Stall Time）：
+   - 浏览器在后台标签页会停掉 requestAnimationFrame 并把定时器降频至约每秒一次；所有实时倒计时与冷却必须基于流逝的真实墙钟时间差（Date.now() / performance.now() + 单帧 dt 上限保护 + visibilitychange 同步），严禁靠 tick 计数递减。
+4. 音频手势解锁（Sound Needs a Gesture）：
+   - 在首次点击或按键手势前创建的 AudioContext 会停在 suspended 状态导致静默无声；必须在首次用户交互处理函数内延迟初始化并显式调用 audioCtx.resume()。
+5. 零外链与可复现验证钩子：
+   - 全程内联零外部易失效资源、支持无延迟 R 键重开（输入框聚焦时屏蔽地图热键）；在 window 上暴露轻量的只读状态检查与固定步长推进钩子，方便无抖动自动化回归与截图验证。
+```
+
+- **为什么管用**：大模型写 DOM 网页游戏最爱偷懒每次 `gridEl.innerHTML = ""` 重画整块区域，导致自己写的 CSS 过渡动画和滚动状态当场失效；这套排雷铁律直接封死 5 大高频静默坑，把原型一次性拉到工程可用水准。
+- **出处与参考**：`htdt/godogen`（7,765+ Star，`skills/engine-guide/{SKILL,html,threejs}.md`：https://github.com/htdt/godogen ），经 X 热推 `@xmyttle`（https://x.com/xmyttle/status/2134391232369680386 ）。
+- **Benchmark 实测（2026-12-20 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），JS 语法全过且零外链零 Emoji；实验组预建 165 格 DOM 节点做脏检查更新、日志按 `epoch` 增量追加、事件委托 + `Date.now()` 墙钟与 `visibilitychange` 实时联动地图光圈、首次手势解锁音频并暴露 `__EMBER_DELVE__` 验证钩子，完胜对照组每回合 `innerHTML` 清空重建与静止光照脱节缺陷。详见 [实测报告](../benchmarks/reports/2026-12-20-gamedev-godogen-silent-failure-guards.md)。

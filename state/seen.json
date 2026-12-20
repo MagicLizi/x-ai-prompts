@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-19T10:25:00+08:00",
-  "lastUpdatedAt": "2026-12-19T10:25:00+08:00",
+  "lastCheckedAt": "2026-12-20T10:18:00+08:00",
+  "lastUpdatedAt": "2026-12-20T10:18:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -37,7 +37,10 @@
     "2134061145694560709",
     "2133821323004760171",
     "2133910169067434315",
-    "2134076778138476587"
+    "2134076778138476587",
+    "2134393810767732790",
+    "2134391232369680386",
+    "2133888320555851941"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -115,7 +118,13 @@
     "https://x.com/addyosmani/status/2133821323004760171",
     "https://github.com/conorbronsdon/avoid-ai-writing",
     "https://x.com/EeAkkzdtv/status/2133910169067434315",
-    "https://x.com/story41096/status/2134076778138476587"
+    "https://x.com/story41096/status/2134076778138476587",
+    "https://x.com/0xCodez/status/2134393810767732790",
+    "https://github.com/jxnl/dots/tree/master/agents/skills/audit-ai-code",
+    "https://github.com/zarazhangrui/frontend-slides",
+    "https://x.com/xmyttle/status/2134391232369680386",
+    "https://github.com/htdt/godogen",
+    "https://x.com/Ali_Homsi/status/2133888320555851941"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -203,7 +212,13 @@
     "gamedev-live-tuning-studio",
     "coding-addyosmani-e2e-verification-harness",
     "writing-avoid-ai-writing-contract",
-    "repo-google-gemini-demolab"
+    "repo-google-gemini-demolab",
+    "visual-frontend-slides-stage-contract",
+    "writing-alihomsi-readonly-taste-editor",
+    "gamedev-godogen-silent-failure-guards",
+    "coding-jxnl-audit-ai-code",
+    "repo-frontend-slides",
+    "repo-godogen"
   ],
   "entries": [
     {
@@ -1334,6 +1349,86 @@
         "delta": 0.5,
         "reportPath": "benchmarks/reports/2026-12-19-writing-avoid-ai-writing-contract.md",
         "shortSummary": "保住否定事实但中文裸模型已9.0"
+      }
+    },
+    {
+      "slug": "visual-frontend-slides-stage-contract",
+      "category": "visual",
+      "title": "固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律",
+      "author": "Zara Zhang (zarazhangrui/frontend-slides)",
+      "addedAt": "2026-12-20",
+      "sourceUrl": "https://github.com/zarazhangrui/frontend-slides",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-20",
+        "taskId": "visual-06-html-pitch-deck",
+        "mode": "direct",
+        "baselineScore": 5,
+        "treatmentScore": 10,
+        "delta": 5,
+        "reportPath": "benchmarks/reports/2026-12-20-visual-frontend-slides-stage-contract.md",
+        "shortSummary": "固定16:9等比舞台+零重排+满分"
+      }
+    },
+    {
+      "slug": "writing-alihomsi-readonly-taste-editor",
+      "category": "writing",
+      "title": "只读品味编辑与逐句违规定罪法",
+      "author": "Ali Homsi (@Ali_Homsi)",
+      "addedAt": "2026-12-20",
+      "sourceUrl": "https://x.com/Ali_Homsi/status/2133888320555851941",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-20",
+        "taskId": "writing-07-draft-editorial-critique",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 10,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-20-writing-alihomsi-readonly-taste-editor.md",
+        "shortSummary": "禁止代写+逐句定罪，根治审稿脑补"
+      }
+    },
+    {
+      "slug": "gamedev-godogen-silent-failure-guards",
+      "category": "gamedev",
+      "title": "Web / DOM 游戏引擎静默失效排雷铁律",
+      "author": "htdt (htdt/godogen)",
+      "addedAt": "2026-12-20",
+      "sourceUrl": "https://github.com/htdt/godogen",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-20",
+        "taskId": "gamedev-10-grid-roguelike-silent-traps",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 9.5,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-20-gamedev-godogen-silent-failure-guards.md",
+        "shortSummary": "零重绘缓存+墙钟防切屏+纯函数分层"
+      }
+    },
+    {
+      "slug": "coding-jxnl-audit-ai-code",
+      "category": "coding",
+      "title": "AI 生成代码去 Slop 审计与修复契约",
+      "author": "Jason Liu (@jxnlco / jxnl/dots)",
+      "addedAt": "2026-12-20",
+      "sourceUrl": "https://github.com/jxnl/dots/tree/master/agents/skills/audit-ai-code",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-20",
+        "taskId": "coding-17-ai-slop-cleanup",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 10,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-20-coding-jxnl-audit-ai-code.md",
+        "shortSummary": "清后门+超时护栏+领域异常分流满分"
       }
     }
   ],

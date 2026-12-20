@@ -4,8 +4,8 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-19`，全库累计完成 **58 组** 隔离 A/B 盲测实跑（含 57 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**28 条**（`Δ >= +1.5` 且硬探针无倒退）
+截至 `2026-12-20`，全库累计完成 **62 组** 隔离 A/B 盲测实跑（含 61 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**32 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**15 条**（归档见 [watchlist.md](watchlist.md)）
 - **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**15 条**（归档见 [rejected.md](rejected.md)）
 
@@ -14,11 +14,14 @@
 | 日期 | 裁决 | 分类 | 提示词标题 | 测试题 | 基准分 → 实测分（Δ） | 硬探针摘要 | 报告 |
 | :--- | :---: | :--- | :--- | :--- | :---: | :--- | :---: |
 | 2026-12-08 | **PASS** | `coding` | 设计树追问拷打 | `coding-07-ambiguous-spec` | `4 → 9.5`（**+5.5**） | 总字符 `8694→3927`，正文占比 `0.64→1`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-grilling-decision-tree.md) |
+| 2026-12-20 | **PASS** | `visual` | 固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律（frontend-slides） | `visual-06-html-pitch-deck` | `5.0 → 10.0`（**+5.0**） | JS 语法通过，固定 `1920×1080` 等比舞台、零重排断点、零蓝紫渐变、重阴影 `1→0`、`tabular-nums` 与 `prefers-reduced-motion` 全绿 | [报告](reports/2026-12-20-visual-frontend-slides-stage-contract.md) |
 | 2026-12-19 | **PASS** | `visual` | Google Gemini 前端设计硬约束（gemini-frontend-design） | `visual-01-landing-page` | `4.5 → 9.5`（**+5.0**） | `transition: all` `2→0`，重阴影 `2→0`，`<13px` 微字 `13→0`，清零眉标/假定价并交付 Canvas 波形工作台 | [报告](reports/2026-12-19-visual-gemini-frontend-design.md) |
 | 2026-12-08 | **PASS** | `visual` | 封杀默认紫蓝模板（反 AI 味硬约束组合） | `visual-01-landing-page` | `5.0 → 10.0`（**+5.0**） | `transition: all` `3→0`，厚阴影 `2→0`，零编造定价/数据 | [报告](reports/2026-12-08-pilot-visual-anti-slop.md) |
 | 2026-12-18 | **PASS** | `gamedev` | OpenAI Game Studio 模拟渲染分层与视场保护铁律（game-studio） | `gamedev-08-arena-sim-hud` | `5.0 → 9.5`（**+4.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（+WebAudio），纯数据模拟解耦 + 门控输入 + 双轻簇 DOM HUD + JSON 快照 | [报告](reports/2026-12-18-gamedev-openai-game-studio-foundations.md) |
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
+| 2026-12-20 | **PASS** | `writing` | 只读品味编辑与逐句违规定罪法（@Ali_Homsi） | `writing-07-draft-editorial-critique` | `6.0 → 10.0`（**+4.0**） | 零越权代写、零脑补技术细节（对照组凭空编造 4 项实现），给出「定点返修」裁决+6 句定罪+显式保留好句 | [报告](reports/2026-12-20-writing-alihomsi-readonly-taste-editor.md) |
+| 2026-12-20 | **PASS** | `gamedev` | Web / DOM 游戏引擎静默失效排雷铁律（godogen） | `gamedev-10-grid-roguelike-silent-traps` | `6.0 → 9.5`（**+3.5**） | JS 语法通过，零外链零 Emoji，预建 165 格零 `innerHTML` 重绘+墙钟 `visibilitychange`+手势音频锁+`__EMBER_DELVE__` 钩子 | [报告](reports/2026-12-20-gamedev-godogen-silent-failure-guards.md) |
 | 2026-12-17 | **PASS** | `coding` | Anthropic `REVIEW.md` 风险分级与零 Lint 噪音审查契约 | `coding-14-refund-pr-review` | `6.0 → 9.5`（**+3.5**） | 零 Lint 噪音，输出 4 类缺陷跨方法扩散表，拆分网关/落库 `try/catch` 保留 `refundId` 补偿信号 | [报告](reports/2026-12-17-coding-anthropic-review-md-contract.md) |
 | 2026-12-17 | **PASS** | `visual` | 产品域逆向意图与反默认陷阱 UI 工艺法（interface-design） | `visual-02-tool-panel-motion` | `6.0 → 9.5`（**+3.5**） | `transition: all` `1→0`，厚阴影 `1→0`，`slopFlags` `1→0`，17 个领域 Token + 64 柱波形磁头唯一焦点 | [报告](reports/2026-12-17-visual-interface-design-domain-craft.md) |
 | 2026-12-17 | **PASS** | `gamedev` | 禁 Emoji 剪影矩阵 + 元信息调参表 + 定步长原型铁律（Claude-Code-Game-Studios） | `gamedev-02-pixel-platformer` | `5.5 → 9.0`（**+3.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `5→6`，纯代码剪影矩阵 + 38 项 `CONFIG` + 固定步长循环 | [报告](reports/2026-12-17-gamedev-game-studios-silhouette-config.md) |
@@ -27,6 +30,7 @@
 | 2026-12-18 | **PASS** | `visual` | LottieFiles 动效编排与材质物理铁律（motion-design-skill） | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | 真实 `transition: all` `1→0`，厚阴影 `2→0`，补齐非对称出入场（`320/180ms`）、`scaleX` 进度条、`:focus-visible` 与减弱动效双降级 | [报告](reports/2026-12-18-visual-lottie-motion-choreography.md) |
 | 2026-12-09 | **PASS** | `visual` | LLM UI 坏味道防泄漏与动机审计 | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | `transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0` | [报告](reports/2026-12-09-visual-llm-ui-smells-motivated-move.md) |
 | 2026-12-08 | **PASS** | `visual` | 反 AI 味三级门禁与隐蔽穿帮黑名单 | `visual-01-landing-page` | `5.5 → 8.5`（**+3.0**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md) |
+| 2026-12-20 | **PASS** | `coding` | AI 生成代码去 Slop 审计与修复契约（audit-ai-code） | `coding-17-ai-slop-cleanup` | `7.5 → 10.0`（**+2.5**） | 双臂 `node --test` 7/7 全通过，实验组补齐 `AbortController` 超时、`http/https` 校验、`isDomainHttpError` 异常分流与 SSRF/幂等风险提示 | [报告](reports/2026-12-20-coding-jxnl-audit-ai-code.md) |
 | 2026-12-19 | **PASS** | `gamedev` | 游戏原型内置实时参数调试台铁律（Live Tuning Studio） | `gamedev-09-live-tuning-sandbox` | `7.0 → 9.5`（**+2.5**） | JS 语法 `True→True`，外链 `0→0`，20 主控+6 折叠+3 预设+`B` 键改前/后瞬切+源码导出+防滑块劫持方向键 | [报告](reports/2026-12-19-gamedev-live-tuning-studio.md) |
 | 2026-12-19 | **PASS** | `coding` | 编程 Agent 验证闭环与防作弊 E2E 建设契约（Addy Osmani） | `coding-16-agent-verification-harness` | `7.0 → 9.5`（**+2.5**） | 客套 `0→0`，补齐人类复核清单+`retries:0`+反向破测+分级 `smoke/all`+双 Hook+`CODEOWNERS`/CI 防绕过 | [报告](reports/2026-12-19-coding-addyosmani-e2e-verification-harness.md) |
 | 2026-12-17 | **PASS** | `visual` | Vercel 官方 Web 界面工程铁律（web-design-guidelines） | `visual-02-tool-panel-motion` | `6.5 → 9.0`（**+2.5**） | `transition: all` `1→0`，`slopFlags` `1→0`，清零裸 `outline:none` 与 `width` 动画，补齐焦点陷阱与减弱动效 | [报告](reports/2026-12-17-visual-vercel-web-interface-guidelines.md) |

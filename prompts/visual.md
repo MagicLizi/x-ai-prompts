@@ -223,3 +223,33 @@
 - **为什么管用**：同时封死第一代深色紫蓝模板与第二代米白陶土文艺模板，把字体数、正文字号级数、最小字号、眉标/徽章禁令与单 CTA 纪律全部量化为硬死线，不仅清零 `transition: all` / 重阴影 / 假商业定价，还逼出高信噪比的真实交互演示台。
 - **出处与参考**：Google Gemini 官方开源 `google-gemini/demolab`（8,060+ Star，Apache-2.0，`skills/gemini-frontend-design/SKILL.md`：https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md ）。
 - **Benchmark 实测（2026-12-19 PASS）**：盲评 `4.5 → 9.5`（**Δ = +5.0**），`transition: all`（`2→0`）、重阴影（`2→0`）、`slopFlags`（`1→0`）与 `< 13px` 微字（`13→0`）全部清零，代码体量反降 29%，交付广播氧化铝浅底单强调色排版与支持本地音频解码的 Canvas 波形工作台。详见 [实测报告](../benchmarks/reports/2026-12-19-visual-gemini-frontend-design.md)。
+
+
+---
+
+## 12. 固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律（`frontend-slides`：等比缩放 + 禁 `display:none` 切页）
+
+**适用场景**：让编程 Agent 用单文件 HTML 制作产品宣讲 PPT、技术分享 Deck、路演汇报或离线交互演示文稿。专治 AI 写网页 PPT 时套用响应式落地页断点（导致手机竖屏折成单列微缩蚂蚁字）、用 `display: none/block` 切页被 `.slide-content { display: flex }` 覆写叠页，以及满屏蓝紫渐变 SaaS 卡片模板腔。
+
+**直接复制（中文）**
+
+```text
+用单文件 HTML 制作网页演示文稿（Slides / Pitch Deck）时，严格遵守以下工程与设计铁律：
+1. 零依赖单文件 HTML：所有 CSS 与 JS 内联在一个 HTML 文件中，不引入任何构建工具或第三方运行时依赖。
+2. 固定 1920×1080（16:9）不可妥协舞台：
+   - 外层视口容器占满整个浏览器窗口（100vw × 100dvh，overflow: hidden），内部放一个固定尺寸 width: 1920px; height: 1080px 的演示舞台；
+   - 舞台按 Math.min(window.innerWidth / 1920, window.innerHeight / 1080) 整体等比缩放并居中展示，允许上下/左右留白（letterbox/pillarbox），绝不使用响应式媒体查询断点在手机或窄屏重排幻灯片内部布局；
+   - 舞台内全部元素使用面向 1920×1080 的固定像素尺寸，严禁页面滚动、内容溢出或面板重叠。
+3. 禁用 display: none / block 切页陷阱：
+   - 幻灯片显隐必须仅通过 .active 搭配 visibility、opacity 和 pointer-events 控制（防止后续布局类如 .slide-content { display: flex } 覆写导致所有页叠在一起同时显示）。
+4. 密度克制与反 AI 模板美学：
+   - 按演讲主讲型密度控制：每页只讲 1 个核心观点、大字号强视觉层级、充足留白、最多 1–3 条核心要点；内容宁可精炼或拆页也不缩字硬塞；
+   - 彻底避开白底/暗底紫蓝渐变套模板和平庸居中卡片堆砌，用 CSS 变量定义鲜明克制的主色、底色与锐利强调色，主视觉入场使用有节奏的错峰动画（animation-delay），不使用 transition: all 和重模糊阴影。
+5. CSS 健壮性与无障碍：
+   - 支持 prefers-reduced-motion: reduce 降级动画；
+   - 绝不对 CSS 数学函数直接取负号（禁止 -clamp() / -min() / -max()，必须用 calc(-1 * ...)）；clamp() 仅用于舞台外的悬浮控制条。
+```
+
+- **为什么管用**：演示文稿不是流动网页，把「1920×1080 固定舞台 + 整体等比缩放 + 舞台外独立触控条 + `visibility` 切页」锁成不可妥协不变量，立刻根治手机/投影仪切分辨率时的版式崩坏与叠页 Bug，同时把版面从密集 SaaS 卡片拉回到真正的大字号演讲质感。
+- **出处与参考**：Zara Zhang 开源 `zarazhangrui/frontend-slides`（34,786+ Star：https://github.com/zarazhangrui/frontend-slides ），经 X 热推 `@0xCodez`（https://x.com/0xCodez/status/2134393810767732790 ）。
+- **Benchmark 实测（2026-12-20 PASS）**：盲评 `5.0 → 10.0`（**Δ = +5.0**），零重排断点、零紫蓝渐变、重阴影 `1→0`、`tabular-nums` 与 `prefers-reduced-motion` 全绿，交付广电监视器硬朗工业风 4 页演示文稿（含舞台点击与 1–4 跳页），追平视觉分类最高净提升。详见 [实测报告](../benchmarks/reports/2026-12-20-visual-frontend-slides-stage-contract.md)。
