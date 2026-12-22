@@ -1,6 +1,6 @@
 # 高星开源 Agent Skills 仓库精选
 
-下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-20`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
+下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-22`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
 
 ---
 
@@ -24,114 +24,126 @@
 - **仓库地址**：https://github.com/JuliusBrussee/caveman
 - **核心价值**：HN #1 / GitHub Trending #1 现象级编程 Agent 减冗余 Skill 与本地代理（获 Adobe Research 与 JetBrains 实测验证），保留全部技术载荷与代码精确度，砍掉寒暄和过程废话，显著降低 Token 消耗与上下文噪音。
 
+### 5. `google/elephant-goldfish-model`（2.7 万+ Star，经本库 Benchmark PASS `+1.5` 验证）
+- **仓库地址**：https://github.com/google/elephant-goldfish-model
+- **核心价值**：Google 开源的「大象起草 + 金鱼失忆只读盲审」软件设计与技术方案审查插件（Apache-2.0，支持 Claude Code / Cursor / Antigravity / Windsurf），用零历史记忆的独立只读审查 Agent 强制先复述系统机制再三维压测技术方案，本库盲测净提 `+1.5`。
+
 ---
 
 ## 做视觉（反 AI 味 UI、设计工程动效与代码短片）
 
-### 5. `pbakaus/impeccable`（12.2 万+ Star）
+### 6. `pbakaus/impeccable`（12.2 万+ Star）
 - **仓库地址**：https://github.com/pbakaus/impeccable
 - **核心价值**：专治前端 AI 塑料味的设计语言 Skill 集，内置 `polish`、`bolder`、`distill`、`critique`、`audit` 等可组合命令，交付前先做设计审查。
 
-### 6. `Leonxlnx/taste-skill`（12.5 万+ Star）
+### 7. `Leonxlnx/taste-skill`（12.5 万+ Star）
 - **仓库地址**：https://github.com/Leonxlnx/taste-skill
 - **核心价值**：给编程 Agent 注入审美约束：强制先定美术方向、配合参考图与真实浏览器渲染验收，封杀千篇一律的 AI 默认落地页。
 
-### 7. `Nutlope/hallmark`（6.8 万+ Star）
+### 8. `Nutlope/hallmark`（6.8 万+ Star）
 - **仓库地址**：https://github.com/Nutlope/hallmark
 - **核心价值**：Together AI 出品、Hassan El Mghari 开源的反 AI 味网页设计 Skill（支持 Claude Code / Codex / Cursor / OpenCode），内置 50 套材质主题、`Floor / Reflex / Finish` 三级门禁、真实浏览器 `sloplint` 隐蔽机器味扫描与零上下文独立复审流程。
 
-### 8. `emilkowalski/skills`（6.2 万+ Star）
+### 9. `emilkowalski/skills`（6.2 万+ Star）
 - **仓库地址**：https://github.com/emilkowalski/skills
 - **核心价值**：设计工程师 Emil Kowalski 开源的 UI 与动效 Skill 合集（核心包含 `emil-design-eng`、`animate`、`animation-performance`、`apple-design` 等），把 300ms 动效时长、自定义缓动曲线和硬件合成性能规则写进 Agent 肌肉记忆。
 
-### 9. `ibelick/skills`（1,800+ Star）
+### 10. `ibelick/skills`（1,800+ Star）
 - **仓库地址**：https://github.com/ibelick/skills
 - **核心价值**：设计工程师 Julien Thibeaut（`@ibelick`）开源的界面工程 Skills 合集，核心亮点 `extract-taste` 可把任意网站、图片或视频直接实测提取为带精确数值规则的真代码品味画布（Taste Canvas），并附带未见新组件迁移验证与 1:1 视觉核对。
 
-### 10. `JamesDimachkie/make-the-film`（660+ Star）
+### 11. `JamesDimachkie/make-the-film`（660+ Star）
 - **仓库地址**：https://github.com/JamesDimachkie/make-the-film
 - **核心价值**：仅 57 行的极简短片与动态影像制作 Skill（不依赖外部视频生成模型和模板），引导编程 Agent 写自定义渲染器与同轴合成音轨，通过「因果两句话 → 风险最小验证 → 音画粗剪 → 5 处关键帧抽查 → 成片双重验收」完整产出短片。
 
-### 11. `jakubkrehel/make-interfaces-feel-better`（4,500+ Star，经本库 Benchmark PASS 验证）
+### 12. `jakubkrehel/make-interfaces-feel-better`（4,500+ Star，经本库 Benchmark PASS 验证）
 - **仓库地址**：https://github.com/jakubkrehel/make-interfaces-feel-better
 - **核心价值**：设计工程师 Jakub Krehel 开源的界面微质感工程 Skill（支持快速与全量审查模式），将“手作感”沉淀为 19 条可验证细则：同心圆角公式、光学对齐、分层透明阴影与结构描边分离、可中断 CSS transition、`scale(0.96)` 按压反馈、伪元素外扩 `40–44px` 热区与统一线宽单 SVG 图标切态。
 
-### 12. `felipebasurto/unslop-ui`（1,100+ Star，经本库 Benchmark PASS +4.5 验证）
+### 13. `felipebasurto/unslop-ui`（1,100+ Star，经本库 Benchmark PASS +4.5 验证）
 - **仓库地址**：https://github.com/felipebasurto/unslop-ui
 - **核心价值**：专注清理 Web 界面、数据看板与图表 AI 装饰腔的开源 Agent Skill（含 U1–U25 可引用编码细则），一键清除眉标、01/02/03 伪编号、机器人解说、呼吸脉冲点、彩色粗边条与图表多重冗余编码，坚持“能删就删、绝不编造界面未绑定的指标”。
 
-### 13. `zahT3/china`（150+ Star，百万播放短片开源实战）
+### 14. `zahT3/china`（150+ Star，百万播放短片开源实战）
 - **仓库地址**：https://github.com/zahT3/china
 - **核心价值**：全网 97.7 万+ 播放量爆款宣传片《China》的完整 Claude Code 制片仓库（含代码、提示词、锁弧/卡顿测量脚本与《用 coding agent 做短片的十步》通用工作流），沉淀了 Agent 调度生成模型拍片的报价、测机制与防假感铁律。
 
-### 14. `vercel-labs/agent-skills`（3.6 万+ Star，经本库双 PASS `+2.5 / +4.5` 验证）
+### 15. `vercel-labs/agent-skills`（3.6 万+ Star，经本库双 PASS `+2.5 / +4.5` 验证）
 - **仓库地址**：https://github.com/vercel-labs/agent-skills
 - **核心价值**：Vercel 官方维护的 Agent Skills 集合，覆盖前端工程规范（`web-design-guidelines`，强约束语义可访问性、`:focus-visible`、合成器动效、`prefers-reduced-motion` 与防滚动穿透）、技术写作去 AI 腔铁律（`writing-guidelines`，精准封杀六类 AI 写作穿帮结构）以及 React 最佳实践与 View Transitions。
 
-### 15. `Dammyjay93/interface-design`（6,100+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 16. `Dammyjay93/interface-design`（6,100+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/Dammyjay93/interface-design
 - **核心价值**：面向工具类仪表盘、工作台与数据界面的设计工程 Skill，核心通过「意图先行 → 产品领域词汇/色彩探索 → 领域命名 CSS Token → 唯一视觉焦点 + 60/30/10 克制配比 + 专属标志件」强力打破 AI 默认 SaaS 模板感。
 
-### 16. `LottieFiles/motion-design-skill`（4,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
+### 17. `LottieFiles/motion-design-skill`（4,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
 - **仓库地址**：https://github.com/LottieFiles/motion-design-skill
 - **核心价值**：LottieFiles 官方开源的通用 UI 动效工程 Skill（MIT），将迪士尼动画与材质物理沉淀为可落 CSS 变量的工程常数表：单一动效人格（招牌曲线 + 三档时长 + 统一入场）、非对称出入场时长（退场比入场短 30-50%、弹窗 0% 过冲）、双「三分之一」法则与 `<500ms` 交错预算，适配 CSS / Framer Motion / GSAP / Lottie。
 
-### 17. `google-gemini/demolab`（8,000+ Star，经本库 Benchmark PASS `+5.0` 验证）
+### 18. `google-gemini/demolab`（8,000+ Star，经本库 Benchmark PASS `+5.0` 验证）
 - **仓库地址**：https://github.com/google-gemini/demolab
 - **核心价值**：Google Gemini 官方开源的 Demo Skills 与提示词仓库（Apache-2.0），代表作 `skills/gemini-frontend-design/SKILL.md` 用硬量化约束彻底封杀第一代深色紫蓝与第二代米白陶土模板、50/50 分栏、眉标/装饰徽章与 `<13px` 微字，锁定严格三级正文字号与单一强调色，本库盲测净提 `+5.0`。
 
-### 18. `zarazhangrui/frontend-slides`（3.4 万+ Star，经本库 Benchmark PASS `+5.0` 验证）
+### 19. `zarazhangrui/frontend-slides`（3.4 万+ Star，经本库 Benchmark PASS `+5.0` 验证）
 - **仓库地址**：https://github.com/zarazhangrui/frontend-slides
 - **核心价值**：零依赖单文件 HTML 网页演示文稿（Slides / Pitch Deck）制作 Skill，以「固定 `1920×1080` 等比缩放舞台 + 禁断点重排 + 禁 `display:none/block` 切页 + 演讲密度控制 + `prefers-reduced-motion`」彻底解决 AI 写网页 PPT 在多屏裁切叠页和 SaaS 模板腔痛点，本库盲测满分 `+5.0`。
+
+### 20. `heydamir/unslop`（3.2 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/heydamir/unslop
+- **核心价值**：Damir Sokolovsky（`@heydamir`）开源的反 AI 塑料味 UI 重绘 Skill（CC BY 4.0），以「安静外壳 + 单一焦点 + 5 行方向锁 + 九轮红线顺序」清零毛玻璃/重阴影/发光紫蓝模板，并罕见内置完整的中文/日文/韩文 CJK 排版专项覆写规则（`references/cjk.md`），本库盲测 `+3.5`。
 
 ---
 
 ## 做游戏（多引擎游戏开发、3D 角色管线与程序化像素）
 
-### 19. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
+### 21. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
 - **仓库地址**：https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 - **核心价值**：汇总 79 个经真实引擎验证的游戏开发 Skills 与路由器，覆盖 Godot、Unity、Unreal、Roblox、Three.js、Phaser、Bevy 等主流引擎，包含打击感（Juice）、像素规范、关卡与性能检查等实用模块。
 
-### 20. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
+### 22. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
 - **仓库地址**：https://github.com/majidmanzarpour/threejs-game-skills
 - **核心价值**：面向 Codex、Claude Code、Antigravity 的 10 技能 Three.js 浏览器游戏开发套件（含 `threejs-game-director` 导演路由、AAA 视觉/VFX、音频与 QA 发布），自带确定性随机种子、测试钩子与 Playwright 自动化 Bot 试玩/视觉回归基线模板。
 
-### 21. `xikhar/pixelcore`（820+ Star，持续升温）
+### 23. `xikhar/pixelcore`（820+ Star，持续升温）
 - **仓库地址**：https://github.com/xikhar/pixelcore
 - **核心价值**：`@xikhar` 开源的零依赖 WebGL2 像素艺术游戏与动画 Agent Skill，内置 2D 延迟光照引擎与无头截帧检查脚本；摒弃静态精灵图，用景深平面 + 剪影/法线/材质 + 实时光照算子 + 色板吸附生成“活着”的像素游戏与无缝循环动画。
 
-### 22. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
+### 24. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
 - **仓库地址**：https://github.com/MengTo/Skills
 - **核心价值**：设计师兼开发者 `@MengTo` 持续维护的跨 Agent 技能库（适配 Claude Code / Codex / Cursor），其中 `agent-skills/game-development` 目录包含 40 余个细分游戏开发 Skill，覆盖动作战斗状态机（`design-action-combat`）、游戏音频反馈（`build-game-audio-feedback`）、镜头控制、钓鱼/耕种/烹饪循环与 Web 游戏发布验收（`ship-web-games`）。
 
-### 23. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
+### 25. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
 - **仓库地址**：https://github.com/StarKnightt/world-taste
 - **核心价值**：Prasenjit Nayak（`@prasenx`）面向 Three.js / React Three Fiber / WebGPU 开源的 3D 世界美术导演与浏览器视觉检查 Skill，覆盖单一光向定调、反塑料清单（禁用高环境光洗平、水面岸深、干湿粗糙度、前景锚点与纯净首帧）以及 Playwright 截图比对循环。
 
-### 24. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
+### 26. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
 - **仓库地址**：https://github.com/HKUDS/Game-Anything
 - **核心价值**：HKUDS 开源的浏览器可玩游戏构建与 Playwright 评测 Agent Harness（含 30+ 细分开发 Skill），其中 `ga-game-design`（玩法防退化六票否决门）与 `ga-camera-feel`（稳态 HUD 抗震隔离、四阶段核心动词反馈、表现层顿帧不吞输入缓冲与减弱动效降级）经本库实测显著拉开可玩成品感。
 
-### 25. `Donchitos/Claude-Code-Game-Studios`（4.3 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 27. `Donchitos/Claude-Code-Game-Studios`（4.3 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/Donchitos/Claude-Code-Game-Studios
 - **核心价值**：将编程 Agent 组织为完整独立游戏工作室的 49 角色 + 75 技能仓库，涵盖单次浏览器可玩原型（`/prototype` 禁 Emoji/色块剪影、`{value,min,max,step}` 集中配置表与固定步长仿真）、平衡审计（`/balance-check` 缺数据时强制 `NOT ASSESSED` 防假通过）与美术/音效/QA 验收。
 
-### 26. `openai/plugins`（`plugins/game-studio`，1.1 万+ Star，经本库 Benchmark PASS `+4.5` 验证）
+### 28. `openai/plugins`（`plugins/game-studio`，1.1 万+ Star，经本库 Benchmark PASS `+4.5` 验证）
 - **仓库地址**：https://github.com/openai/plugins/tree/main/plugins/game-studio
 - **核心价值**：OpenAI 官方开源的浏览器游戏开发插件套件（含 `web-game-foundations`、`game-ui-frontend`、`phaser-2d-game`、`three-webgl-game`、`game-playtest` 等 9 个专项 Skill），强约束模拟与渲染解耦、显式动作输入映射与弹窗门控、DOM 低干扰双簇 HUD 视场保护、可序列化纯 JSON 存档边界与自动化试玩验收。
 
-### 27. `htdt/godogen`（7,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 29. `htdt/godogen`（7,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/htdt/godogen
 - **核心价值**：覆盖 Godot 4、Bevy、Babylon.js、Three.js 与 DOM/HTML 的多引擎游戏开发与无头截帧录制 Skill 套件，其 `engine-guide` 精准沉淀各引擎「能编译但运行期静默失效」的工程暗坑（零 `innerHTML` 重绘、等宽禁 Emoji、墙钟防后台降频、手势解锁音频、Three.js `SRGBColorSpace` 与物理衰减等），本库盲测 `+3.5`。
 
-### 28. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
+### 30. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
 - **仓库地址**：https://github.com/bakboem/ai-3d-character-pipeline
 - **核心价值**：中文独立开发者 `@icebakbum` 从实机 WebGPU ARPG《千甲者》抽离开源的 Agent 通用 3D 角色管线（四视图出图 → Tripo Studio MCP → Blender 精修与 Meshopt 压制 → Mixamo 动作烘焙与 19 项修复工具），以「整身穿装建模 + 骨骼朝向 <0.5° 对齐」直出 ~1.1 MB 60fps 绑骨 GLB，彻底省掉传统分件换装刷权重穿模噩梦。
+
+### 31. `scenario-labs/skills`（5,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/scenario-labs/skills
+- **核心价值**：Scenario Labs（`@hervenivon`）开源的 MIT 许可多引擎与 3D/DCC 制作 Agent Skills 套件（覆盖 Godot、Unity、Unreal、Blender、Maya、ZBrush 等 180+ 生产技能），其 `scenario-godot-2d` 将 2D 跳跃物理手感沉淀为「瓦片跳高反解 + `+0.5*g*dt` 离散补偿 + 60Hz 整数 Tick 宽容窗口 + `moveToward` 零抖动减速 + 前瞻解耦相机」，本库盲测满分 `+3.5`。
 
 ---
 
 ## 去 AI 味写作与角色人设
 
-### 29. `Eas00000n/persona-loop`（90+ Star）
+### 32. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。

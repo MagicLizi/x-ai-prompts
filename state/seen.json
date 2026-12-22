@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-20T10:18:00+08:00",
-  "lastUpdatedAt": "2026-12-20T10:18:00+08:00",
+  "lastCheckedAt": "2026-12-22T10:18:00+08:00",
+  "lastUpdatedAt": "2026-12-22T10:18:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -40,7 +40,11 @@
     "2134076778138476587",
     "2134393810767732790",
     "2134391232369680386",
-    "2133888320555851941"
+    "2133888320555851941",
+    "2134178453067030828",
+    "2134272609202127019",
+    "2134669139457216914",
+    "2135172681322639606"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -124,7 +128,15 @@
     "https://github.com/zarazhangrui/frontend-slides",
     "https://x.com/xmyttle/status/2134391232369680386",
     "https://github.com/htdt/godogen",
-    "https://x.com/Ali_Homsi/status/2133888320555851941"
+    "https://x.com/Ali_Homsi/status/2133888320555851941",
+    "https://x.com/itsharmanjot/status/2134178453067030828",
+    "https://github.com/heydamir/unslop",
+    "https://x.com/rosenacry/status/2134272609202127019",
+    "https://github.com/google/elephant-goldfish-model",
+    "https://x.com/vexkern/status/2134669139457216914",
+    "https://github.com/scenario-labs/skills",
+    "https://x.com/exixia/status/2135172681322639606",
+    "https://huggingface.co/papers/2612.04613"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -218,7 +230,14 @@
     "gamedev-godogen-silent-failure-guards",
     "coding-jxnl-audit-ai-code",
     "repo-frontend-slides",
-    "repo-godogen"
+    "repo-godogen",
+    "visual-heydamir-unslop-cjk",
+    "coding-google-egm-goldfish-review",
+    "gamedev-scenario-2d-measurable-feel",
+    "coding-swebench-minimal-change-oes",
+    "repo-heydamir-unslop",
+    "repo-elephant-goldfish-model",
+    "repo-scenario-labs-skills"
   ],
   "entries": [
     {
@@ -1430,6 +1449,86 @@
         "reportPath": "benchmarks/reports/2026-12-20-coding-jxnl-audit-ai-code.md",
         "shortSummary": "清后门+超时护栏+领域异常分流满分"
       }
+    },
+    {
+      "slug": "visual-heydamir-unslop-cjk",
+      "category": "visual",
+      "title": "安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约（heydamir/unslop）",
+      "author": "Damir Sokolovsky (@heydamir)",
+      "addedAt": "2026-12-22",
+      "sourceUrl": "https://github.com/heydamir/unslop",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-22",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 9.5,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-22-visual-heydamir-unslop-cjk.md",
+        "shortSummary": "安静外壳+CJK排版+交互波形+3.5"
+      }
+    },
+    {
+      "slug": "gamedev-scenario-2d-measurable-feel",
+      "category": "gamedev",
+      "title": "可量化 2D 物理手感与整数 Tick 宽容窗口契约（scenario-labs/skills）",
+      "author": "Scenario Labs (@hervenivon)",
+      "addedAt": "2026-12-22",
+      "sourceUrl": "https://github.com/scenario-labs/skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-22",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 10,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-22-gamedev-scenario-2d-measurable-feel.md",
+        "shortSummary": "60Hz整数Tick+跳高补偿满分+3.5"
+      }
+    },
+    {
+      "slug": "coding-google-egm-goldfish-review",
+      "category": "coding",
+      "title": "金鱼失忆视角：只读技术方案盲审与落地就绪度审计契约（google/elephant-goldfish-model）",
+      "author": "Google (elephant-goldfish-model)",
+      "addedAt": "2026-12-22",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-22",
+        "taskId": "coding-18-egm-spec-audit",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9.5,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-22-coding-google-egm-goldfish-review.md",
+        "shortSummary": "金鱼失忆复述揪出5处字面矛盾+1.5"
+      }
+    },
+    {
+      "slug": "coding-swebench-minimal-change-oes",
+      "category": "coding",
+      "title": "SWE-bench 6,790 次实验「极简改动防过度工程」短约束（Paper 2612.04613）",
+      "author": "HuggingFace Paper 2612.04613 / @exixia",
+      "addedAt": "2026-12-22",
+      "sourceUrl": "https://huggingface.co/papers/2612.04613",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-22",
+        "taskId": "coding-19-legacy-cache-bugfix",
+        "mode": "direct",
+        "baselineScore": 9.5,
+        "treatmentScore": 10,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2026-12-22-coding-swebench-minimal-change-oes.md",
+        "shortSummary": "代码改动相同仅砍废话，单轮饱和+0.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1875,6 +1974,21 @@
       "reason": "6.8k+ Star 热推仓实测：精准保住“不只是简单参数调优”否定信息且零误改受保护代码/URL/引号/祈使句（任务与无副作用双满分）；但 2026 裸模型中文改稿已达 9.0 且段落节奏更顺滑，加之原仓规则针对英文语料校准，中文边际收益仅 +0.5 未达 +1.5 强门槛",
       "reportPath": "benchmarks/reports/2026-12-19-writing-avoid-ai-writing-contract.md",
       "shortSummary": "保住否定事实但中文裸模型已9.0"
+    },
+    {
+      "slug": "coding-swebench-minimal-change-oes",
+      "category": "coding",
+      "title": "SWE-bench 6,790 次实验「极简改动防过度工程」短约束（Paper 2612.04613）",
+      "author": "HuggingFace Paper 2612.04613 / @exixia",
+      "testedAt": "2026-12-22",
+      "taskId": "coding-19-legacy-cache-bugfix",
+      "mode": "direct",
+      "baselineScore": 9.5,
+      "treatmentScore": 10,
+      "delta": 0.5,
+      "reason": "论文实测短规则单轮验证：双臂 node --test 均 6/6 通过且代码 Diff 完全一致（均仅 2 行最小改动），2026 裸模型单轮修 Bug 已达 9.5；该约束仅将非代码解释从 409 字精简至 264 字（+0.5），未达 +1.5 强门槛，更适合在多轮自主改大仓的 Agent 场景按模型单测后启用",
+      "reportPath": "benchmarks/reports/2026-12-22-coding-swebench-minimal-change-oes.md",
+      "shortSummary": "代码改动相同仅砍废话，单轮饱和+0.5"
     }
   ]
 }

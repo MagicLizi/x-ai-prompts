@@ -136,3 +136,27 @@
 - **为什么管用**：它不是泛泛喊“写干净点”，而是按固定审查顺序把 AI 代码的典型残留逐一扫雷——既保住兼容签名、跑通单测，又能迫使模型补齐裸模型极易漏掉的出站超时、URL 协议校验、领域异常与程序 Bug 分离，并主动暴露 SSRF/幂等等遗留架构风险。
 - **出处与参考**：Jason Liu（`@jxnlco`）开源 `audit-ai-code` Skill（https://github.com/jxnl/dots/tree/master/agents/skills/audit-ai-code ），经 X 热推 `@0xCodez`（https://x.com/0xCodez/status/2134393810767732790 ）。
 - **Benchmark 实测（2026-12-20 PASS）**：盲评 `7.5 → 10.0`（**Δ = +2.5**），双臂 `node --test` 均 7/7 通过；实验组独有补齐 `AbortController` 超时控制（`504 WEBHOOK_TIMEOUT`）、`http/https` URL 协议校验、`isDomainHttpError` 异常边界分离与 `resolveSyncPolicy` 内部策略收敛，并前瞻提示 SSRF/幂等/旧调用方兼容风险。详见 [实测报告](../benchmarks/reports/2026-12-20-coding-jxnl-audit-ai-code.md)。
+
+
+---
+
+## 7. 金鱼失忆视角：只读技术方案盲审与落地就绪度审计契约（`google/elephant-goldfish-model`）
+
+**适用场景**：在把技术方案（RFC / Tech Spec / Implementation Plan）交给编程 Agent 或工程师开工编码前，另起一个零历史上下文的只读会话做上线前压测审计。专治起草者与同一会话里的 AI 陷入“默契盲区”——把未定义术语、自相矛盾的目标、甩给开发临场拍板的模糊决策与跨包验证盲区当成“大家都懂”而直接放行。
+
+**直接复制（中文）**
+
+```text
+请以「金鱼失忆盲审模式（Elephant-Goldfish Read-Only Review）」严格审计这份技术方案：
+1. 只读与零历史假设（Goldfish Isolation）：假设你是今天刚入职、没有任何前期对话记忆的工程师，只依据文档字面内容评审，严禁脑补未写出的上下文，也不要输出客套寒暄。
+2. 先用自己的话复述（Paraphrase First）：先用 3～5 句自己的话复述“现有系统如何工作”与“本次变更如何流转”；凡是字面上衔接不上、无法自洽复述的环节，直接标为 🔴 Blocker。
+3. 三维严格审计并按严重度分级（🔴 Blocker / 🟠 Major / 🟡 Minor），每条问题必须给出字面证据、失效场景与明确补齐要求：
+   - 可理解性与定义完备度：揪出所有未在文内定义或无链接的自定义术语、格式与边界约定；
+   - 架构抗压与证据校验：拆穿所有缺乏计算依据或边界分析的性能/容量/并发/一致性断言（包括数据重复、同时间戳漏数/重复、内存与超时预算）；
+   - 落地就绪度（Implementation Readiness）：追问“拿着这份文档能否立刻编码而无需开发临场拍板设计决策？”——揪出所有留给开发自决的模糊项、缺失的数据结构/迁移与历史存量回填/回滚方案、以及构建或验证命令的覆盖盲区。
+4. 结尾给出明确裁决（READY / BLOCKED）及开工前必须拍板的最小决策清单。
+```
+
+- **为什么管用**：Google EGM 最狠的一招不是“帮我找漏洞”，而是强迫审稿人在挑刺前先用自己的话复述系统流转（`Paraphrase First`）——只要文档前后逻辑断裂（例如宣称只扫增量却喊 50 万条 2 秒、新增 CLI 参数却说上线自动切换、月度对账却用全局游标），复述阶段就会当场暴露为 `Blocker`，再配合逐条「字面证据 → 失效场景 → 补齐要求」闭环与最小拍板清单，直接堵死开工返工。
+- **出处与参考**：Google 开源 `google/elephant-goldfish-model`（27,849+ Star，Apache-2.0，`agents/{design_critic,implementation_readiness,comprehension}.md`：https://github.com/google/elephant-goldfish-model ），经 X 热推 `@rosenacry`（387 赞 / 773 收藏：https://x.com/rosenacry/status/2134272609202127019 ）。
+- **Benchmark 实测（2026-12-22 PASS）**：盲评 `8.0 → 9.5`（**Δ = +1.5**），零客套且严格只读不越权重写代码；实验组通过前置复述一举揪出 5 处字面自相矛盾，完整命中全部 7 项工程隐患（含跨月游标冲突、回执全量加载 OOM 与 `cron-worker` 跨包验证盲区），全部 11 条审计严格闭环并收束为 `BLOCKED` 裁决与 5 条开工前最小决策清单。详见 [实测报告](../benchmarks/reports/2026-12-22-coding-google-egm-goldfish-review.md)。

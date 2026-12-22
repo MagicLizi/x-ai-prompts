@@ -253,3 +253,29 @@
 - **为什么管用**：演示文稿不是流动网页，把「1920×1080 固定舞台 + 整体等比缩放 + 舞台外独立触控条 + `visibility` 切页」锁成不可妥协不变量，立刻根治手机/投影仪切分辨率时的版式崩坏与叠页 Bug，同时把版面从密集 SaaS 卡片拉回到真正的大字号演讲质感。
 - **出处与参考**：Zara Zhang 开源 `zarazhangrui/frontend-slides`（34,786+ Star：https://github.com/zarazhangrui/frontend-slides ），经 X 热推 `@0xCodez`（https://x.com/0xCodez/status/2134393810767732790 ）。
 - **Benchmark 实测（2026-12-20 PASS）**：盲评 `5.0 → 10.0`（**Δ = +5.0**），零重排断点、零紫蓝渐变、重阴影 `1→0`、`tabular-nums` 与 `prefers-reduced-motion` 全绿，交付广电监视器硬朗工业风 4 页演示文稿（含舞台点击与 1–4 跳页），追平视觉分类最高净提升。详见 [实测报告](../benchmarks/reports/2026-12-20-visual-frontend-slides-stage-contract.md)。
+
+
+---
+
+## 13. 安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约（`heydamir/unslop`：5 行方向锁 + 4px 网格 + CJK 排版覆盖）
+
+**适用场景**：用 AI 做中文官网、独立工具落地页、工作台或改造已有“AI 塑料感”界面。专治常见反 AI 味提示词照搬拉丁排版习惯导致中文页面发虚（只写 Inter 回退系统字体、中文标题字重不够、斜体拉歪笔画、行高挤成一团），以及毛玻璃顶栏、英文全大写眉标、重阴影与到处抢戏的伪装饰。
+
+**直接复制（中文）**
+
+```text
+请按「安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约」完成页面（不输出多余解释，直接交付完整单文件 HTML）：
+1. 动手前先在 HTML 顶部注释锁定 5 行方向：产品一句话、气质（2～3 个具体词，禁用 clean/modern/sleek/minimal/premium 等空洞模板词）、材质世界、1～2 个焦点时刻、1 个产品专属签名细节。
+2. 安静外壳 + 单一亮眼焦点：导航、按钮、容器与文字严格使用带微弱色调倾向的中性色阶与 1 个强调色，零发光阴影、零紫蓝渐变、零玻璃拟态彩边、零模糊色块背景；把全部色彩与精致度集中到页面上 1 个代表产品真实世界的核心视觉焦点（如真实感音频波形/静音切除预览画布）。
+3. 严格按 4px 间距网格排布，清除一切任意像素值；禁止 Emoji/✨ 图标、全大写宽字距英文装饰标签、感叹号/问候式废话标题与虚假背书数字；标题落在留白安静区，主/次动作各不超过 1 个且不堆叠附属元素。
+4. 中文 CJK 专项排版规则（优先级高于拉丁排版习惯）：
+   - 根节点必须声明 `lang="zh-Hans"`；字体栈必须显式指定包含多字重的中文字体（如 Noto Sans SC / PingFang SC / Source Han Sans SC），绝不能只写 Inter/Geist 让中文回退系统默认字体；
+   - 中文笔画稠密，主标题字重用 600～700（全站严控 400 / 500 / 700 三档字重），全站禁用斜体（`italic`）；
+   - 正文行高 1.5～1.7、字距 0，大标题字距不超过 -0.02em；正文加 `line-break: strict`，短标题加 `text-wrap: balance`；
+   - 严格使用规范全角中文标点，不中英混排；完整句保留句号，标签/按钮/标题不加句号；不为每条标题上方硬挂无意义的小号加粗眉标。
+5. 数字统一使用 `tabular-nums`，禁止 `transition: all` 与 `scale(0)` 动效。
+```
+
+- **为什么管用**：它把“高级感”拆成一条极容易执行的结构原则——外壳彻底静音（去毛玻璃、重阴影、英文眉标与彩边），只留 1 个真实产品交互焦点吃满质感；再叠加上手即生效的中文 CJK 排版覆写规则（`lang="zh-Hans"`、中文字体栈、`line-break: strict`、`text-wrap: balance`、禁斜体），精准补齐多数英文设计 Skill 在中文页面上的短板。
+- **出处与参考**：Damir Sokolovsky（`@heydamir`）开源 `heydamir/unslop`（32,669+ Star，CC BY 4.0，`skills/unslop/{SKILL.md,references/signs.md,references/cjk.md}`：https://github.com/heydamir/unslop ），经 X 热推 `@itsharmanjot`（https://x.com/itsharmanjot/status/2134178453067030828 ）。
+- **Benchmark 实测（2026-12-22 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），彻底清零毛玻璃顶栏、重阴影（`1→0`）、英文全大写装饰眉标与特殊符号（`1→0`），完整落地 `lang="zh-Hans"`、`line-break: strict`、`text-wrap: balance` 与 `tabular-nums`，并交付支持 3 档预设与剪前/剪后联动重绘的 SVG 全轨波形 + 局部毫秒级刀口放大画布。详见 [实测报告](../benchmarks/reports/2026-12-22-visual-heydamir-unslop-cjk.md)。

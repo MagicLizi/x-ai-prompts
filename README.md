@@ -14,14 +14,14 @@
 
 | 分类 | 内容重点 | 入口 |
 | :--- | :--- | :--- |
-| **写代码（6 条 PASS）** | 设计树追问拷打（+5.5）、高杠杆工程术语硬约束（+3.5）、Anthropic REVIEW.md 审查契约（+3.5）、仓库规则审计与盲法消融（+2.5）、编程 Agent 验证闭环与防作弊 E2E 契约（+2.5）、AI 生成代码去 Slop 审计与修复契约（+2.5） | [prompts/coding.md](prompts/coding.md) |
-| **做视觉（12 条 PASS）** | 封杀默认紫蓝模板（+5.0）、Google Gemini 前端设计硬约束（+5.0）、固定 16:9 舞台 HTML 演示文稿铁律（+5.0）、UI 文案与装饰硬删铁律（+4.5）、砍废话排版（+3.5）、产品域逆向意图工艺法（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、LottieFiles 动效编排铁律（+3.0）、Vercel Web 界面工程铁律（+2.5）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
-| **做游戏（11 条 PASS）** | OpenAI Game Studio 模拟渲染分层与视场保护（+4.5）、禁 Emoji 剪影与定步长原型铁律（+3.5）、Web/DOM 游戏静默失效排雷铁律（+3.5）、单文件游戏多视口防裁切（+2.5）、玩法防退化与四阶段反馈铁律（+2.5）、游戏原型内置实时参数调试台（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
+| **写代码（7 条 PASS）** | 设计树追问拷打（+5.5）、高杠杆工程术语硬约束（+3.5）、Anthropic REVIEW.md 审查契约（+3.5）、仓库规则审计与盲法消融（+2.5）、编程 Agent 验证闭环与防作弊 E2E 契约（+2.5）、AI 生成代码去 Slop 审计与修复契约（+2.5）、Google 金鱼失忆技术方案盲审契约（+1.5） | [prompts/coding.md](prompts/coding.md) |
+| **做视觉（13 条 PASS）** | 封杀默认紫蓝模板（+5.0）、Google Gemini 前端设计硬约束（+5.0）、固定 16:9 舞台 HTML 演示文稿铁律（+5.0）、UI 文案与装饰硬删铁律（+4.5）、安静外壳 + 中文 CJK 反塑料味重绘（+3.5）、砍废话排版（+3.5）、产品域逆向意图工艺法（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、LottieFiles 动效编排铁律（+3.0）、Vercel Web 界面工程铁律（+2.5）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
+| **做游戏（12 条 PASS）** | OpenAI Game Studio 模拟渲染分层与视场保护（+4.5）、禁 Emoji 剪影与定步长原型铁律（+3.5）、Web/DOM 游戏静默失效排雷铁律（+3.5）、可量化 2D 物理手感与整数 Tick 宽容窗口契约（+3.5）、单文件游戏多视口防裁切（+2.5）、玩法防退化与四阶段反馈铁律（+2.5）、游戏原型内置实时参数调试台（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
 | **写作与人设（3 条 PASS）** | Vercel 技术文档去 AI 腔六大结构铁律（+4.5）、只读品味编辑与逐句违规定罪法（+4.0）、角色人设盲审自循环（+2.5） | [prompts/writing.md](prompts/writing.md) |
 | **高星开源 Skill 仓** | 已核实可装的工程、设计、动效、游戏开发 Agent Skills 仓库 | [skills-and-repos.md](skills-and-repos.md) |
-| **Benchmark 总榜（62 组实测）** | 全量隔离 A/B 盲测跑分总表（32 PASS / 15 WATCHLIST / 15 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
+| **Benchmark 总榜（66 组实测）** | 全量隔离 A/B 盲测跑分总表（35 PASS / 16 WATCHLIST / 15 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
 | **打假 / 淘汰档案（15 条）** | 实测无效、天花板饱和或过度工程倒退的 X 热门提示词公开归档（全脱敏） | [benchmarks/rejected.md](benchmarks/rejected.md) |
-| **观望 / 受限档案（15 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
+| **观望 / 受限档案（16 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
 
 ---
 
@@ -39,6 +39,7 @@
 
 ## 最近更新
 
+- **2026-12-22（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**3 条 PASS 正式收录**（`安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约 / heydamir/unslop` **+3.5**、`可量化 2D 物理手感与整数 Tick 宽容窗口契约 / scenario-labs/skills` **+3.5**、`金鱼失忆视角：只读技术方案盲审与落地就绪度审计契约 / google/elephant-goldfish-model` **+1.5**）、**1 条 WATCHLIST 观望**（SWE-bench 论文 `2612.04613` 极简改动防过度工程短约束单轮实测 **+0.5**）；新增 3 个经 PASS 验证的高星开源 Skill 仓 `heydamir/unslop`、`google/elephant-goldfish-model` 与 `scenario-labs/skills`。详见 [daily-log/2026-12-22.md](daily-log/2026-12-22.md)。
 - **2026-12-20（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**4 条全线 PASS 正式收录**（`固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律 / frontend-slides` **+5.0**、`只读品味编辑与逐句违规定罪法 / @Ali_Homsi` **+4.0**、`Web / DOM 游戏引擎静默失效排雷铁律 / godogen` **+3.5**、`AI 生成代码去 Slop 审计与修复契约 / audit-ai-code` **+2.5**）；新增 2 个经 PASS 验证的高星开源 Skill 仓 `zarazhangrui/frontend-slides` 与 `htdt/godogen`。详见 [daily-log/2026-12-20.md](daily-log/2026-12-20.md)。
 - **2026-12-19（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**3 条 PASS 正式收录**（`Google Gemini 前端设计硬约束 / gemini-frontend-design` **+5.0**、`游戏原型内置实时参数调试台铁律 / Live Tuning Studio` **+2.5**、`编程 Agent 验证闭环与防作弊 E2E 建设契约 / Addy Osmani` **+2.5**）、**1 条 WATCHLIST 观望**（6.8k+ Star `conorbronsdon/avoid-ai-writing` 去 AI 写作腔编辑契约中文实测 **+0.5**）；新增 1 个经 PASS 验证的开源 Skill 仓 `google-gemini/demolab`。详见 [daily-log/2026-12-19.md](daily-log/2026-12-19.md)。
 - **2026-12-18（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**2 条 PASS 正式收录**（`OpenAI Game Studio 模拟渲染分层与视场保护铁律 / game-studio` **+4.5**、`LottieFiles 动效编排与材质物理铁律 / motion-design-skill` **+3.0**）、**2 条 WATCHLIST 观望**（10.9k+ Star `lieflat-less-ai-tone` 520 万字去 AI 味规则单轮实测 **+1.0**、296k+ Star DeepSeek 官方 `dsh-prose-standard` 契约注释规范实测 **+0.5**）；新增 2 个经 PASS 验证的开源 Skill 仓 `openai/plugins`（`game-studio`）与 `LottieFiles/motion-design-skill`。详见 [daily-log/2026-12-18.md](daily-log/2026-12-18.md)。

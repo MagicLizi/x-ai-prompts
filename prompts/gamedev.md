@@ -237,3 +237,25 @@
 - **为什么管用**：大模型写 DOM 网页游戏最爱偷懒每次 `gridEl.innerHTML = ""` 重画整块区域，导致自己写的 CSS 过渡动画和滚动状态当场失效；这套排雷铁律直接封死 5 大高频静默坑，把原型一次性拉到工程可用水准。
 - **出处与参考**：`htdt/godogen`（7,765+ Star，`skills/engine-guide/{SKILL,html,threejs}.md`：https://github.com/htdt/godogen ），经 X 热推 `@xmyttle`（https://x.com/xmyttle/status/2134391232369680386 ）。
 - **Benchmark 实测（2026-12-20 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），JS 语法全过且零外链零 Emoji；实验组预建 165 格 DOM 节点做脏检查更新、日志按 `epoch` 增量追加、事件委托 + `Date.now()` 墙钟与 `visibilitychange` 实时联动地图光圈、首次手势解锁音频并暴露 `__EMBER_DELVE__` 验证钩子，完胜对照组每回合 `innerHTML` 清空重建与静止光照脱节缺陷。详见 [实测报告](../benchmarks/reports/2026-12-20-gamedev-godogen-silent-failure-guards.md)。
+
+
+---
+
+## 12. 可量化 2D 物理手感与整数 Tick 宽容窗口契约（`scenario-labs/skills`：跳高反解补偿 + 60Hz 整数 Tick + `moveToward` 解耦相机）
+
+**适用场景**：让 AI 开发 2D 平台跳跃、横版动作或俯视角街机游戏原型（HTML5 Canvas / Godot / Phaser 通用）。专治 AI 写 2D 游戏时“拍脑袋填重力常量、用可变 `dt` 直接欧拉积分、浮点秒倒计时少算 1 帧、松键截跳与 144Hz 帧率耦合导致高刷屏跳高漂移，以及小视口破坏像素整数缩放”的工程通病。
+
+**直接复制（中文）**
+
+```text
+请按「可量化 2D 物理手感与整数 Tick 宽容窗口契约」构建此单文件 HTML5 像素风平台跳跃原型（直接输出完整可运行 HTML，不附多余说明）：
+1. 手感参数全部可计算、可验证：顶部集中定义 `PHYSICS / TUNING` 常量区，设定明确瓦片尺寸（如 16px），由「目标跳高（瓦片整数倍）」与「升至顶点时间 `t_apex`」解析公式反解重力 `g` 与起跳初速度 `v0`，并显式加入离散步长补偿（`+ g * dt / 2`）抵消固定步长欧拉积分造成的高度损耗，而非凭感觉拍脑袋填数值。
+2. 固定 60Hz 物理 Tick + 整数 Tick 宽容窗口：使用固定 1/60s accumulator 物理步进驱动角色运动（隔离高刷屏抖动）；土狼时间（Coyote Time）、跳跃预输入（Jump Buffer）、顶头撞角修正（Corner Correction）与松键截跳（Jump Cut）一律按整数物理 Tick 计数（例如 6 tick），绝不用浮点秒倒计时导致边界少算 1 帧。
+3. 水平减速用 `moveToward` 零抖动收敛：加速与地面/空中阻尼统一用向目标速度收敛的 `moveToward(v, target, step)`，严禁直接减速度长度导致过零符号来回震荡。
+4. 相机与角色解耦设计：即使单屏或微卷轴，也通过独立相机状态实现水平前瞻（Lookahead）、空中忽略小幅垂直抖动/落地平滑重校准基准线、阻尼跟随，以及带一键开关（如按键 M 或 HUD 开关）的衰减震屏；同时配 Web Audio 实时合成音效与收集/受击粒子反馈。
+5. 像素整数锁格防糊：固定低分辨率逻辑画布（如 320×180）配合整数倍缩放、关闭 `imageSmoothingEnabled` 与 `image-rendering: pixelated`，零外部素材链接，按 R 零延迟重置并恢复全部金币与状态。
+```
+
+- **为什么管用**：源自 Scenario Labs 从大量 Godot 2D 实测提炼的“手感即可测数字”工程铁律——直接从瓦片倍数的目标跳高反解物理并补偿离散步长损耗，把土狼时间、预输入、顶头撞角修正和截跳全钉死在 60Hz 整数 Tick 上，彻底消除帧率耦合漂移，同时补齐整数倍缩放、前瞻解耦相机与音画反馈。
+- **出处与参考**：Scenario Labs（`@hervenivon`）开源 `scenario-labs/skills`（5,722+ Star，MIT，`skills/game-engines/godot/scenario-godot-2d/SKILL.md`：https://github.com/scenario-labs/skills ），经 X 热推 `@vexkern`（130 赞 / 206 收藏：https://x.com/vexkern/status/2134669139457216914 ）。
+- **Benchmark 实测（2026-12-22 PASS）**：盲评 `6.5 → 10.0`（**Δ = +3.5**），JS 语法通过且零外链；游戏性硬探针 `4/7 → 7/7` 全满，8 项可量化物理工程指标（60Hz accumulator、`+0.5*g*dt` 步长补偿、`moveToward`、整数 Tick 宽容窗口、顶头撞角修正、前瞻解耦相机、震屏开关、严格整数倍缩放）全部从 `false → true`，还自带 `[T]` 实时跳高遥测面板核验契约，盲评满分胜出。详见 [实测报告](../benchmarks/reports/2026-12-22-gamedev-scenario-2d-measurable-feel.md)。

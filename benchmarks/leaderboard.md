@@ -4,9 +4,9 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-20`，全库累计完成 **62 组** 隔离 A/B 盲测实跑（含 61 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**32 条**（`Δ >= +1.5` 且硬探针无倒退）
-- **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**15 条**（归档见 [watchlist.md](watchlist.md)）
+截至 `2026-12-22`，全库累计完成 **66 组** 隔离 A/B 盲测实跑（含 65 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**35 条**（`Δ >= +1.5` 且硬探针无倒退）
+- **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**16 条**（归档见 [watchlist.md](watchlist.md)）
 - **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**15 条**（归档见 [rejected.md](rejected.md)）
 
 ---
@@ -21,6 +21,8 @@
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
 | 2026-12-20 | **PASS** | `writing` | 只读品味编辑与逐句违规定罪法（@Ali_Homsi） | `writing-07-draft-editorial-critique` | `6.0 → 10.0`（**+4.0**） | 零越权代写、零脑补技术细节（对照组凭空编造 4 项实现），给出「定点返修」裁决+6 句定罪+显式保留好句 | [报告](reports/2026-12-20-writing-alihomsi-readonly-taste-editor.md) |
+| 2026-12-22 | **PASS** | `visual` | 安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约（heydamir/unslop） | `visual-01-landing-page` | `6.0 → 9.5`（**+3.5**） | 清零毛玻璃、重阴影 `1→0`、英文眉标与符号 `1→0`，`lang="zh-Hans"` / `line-break: strict` / `text-wrap: balance` / `tabular-nums` 全绿 + 可交互 SVG 全轨波形与刀口放大画布 | [报告](reports/2026-12-22-visual-heydamir-unslop-cjk.md) |
+| 2026-12-22 | **PASS** | `gamedev` | 可量化 2D 物理手感与整数 Tick 宽容窗口契约（scenario-labs/skills） | `gamedev-02-pixel-platformer` | `6.5 → 10.0`（**+3.5**） | JS 语法通过，外链 `0→0`，手感信号 `4/7→7/7`，60Hz 固定步长 + `+0.5*g*dt` 跳高补偿 + 整数 Tick 土狼/预输入/撞角修正 + `moveToward` + 严格整数缩放 + `[T]` 跳高遥测 | [报告](reports/2026-12-22-gamedev-scenario-2d-measurable-feel.md) |
 | 2026-12-20 | **PASS** | `gamedev` | Web / DOM 游戏引擎静默失效排雷铁律（godogen） | `gamedev-10-grid-roguelike-silent-traps` | `6.0 → 9.5`（**+3.5**） | JS 语法通过，零外链零 Emoji，预建 165 格零 `innerHTML` 重绘+墙钟 `visibilitychange`+手势音频锁+`__EMBER_DELVE__` 钩子 | [报告](reports/2026-12-20-gamedev-godogen-silent-failure-guards.md) |
 | 2026-12-17 | **PASS** | `coding` | Anthropic `REVIEW.md` 风险分级与零 Lint 噪音审查契约 | `coding-14-refund-pr-review` | `6.0 → 9.5`（**+3.5**） | 零 Lint 噪音，输出 4 类缺陷跨方法扩散表，拆分网关/落库 `try/catch` 保留 `refundId` 补偿信号 | [报告](reports/2026-12-17-coding-anthropic-review-md-contract.md) |
 | 2026-12-17 | **PASS** | `visual` | 产品域逆向意图与反默认陷阱 UI 工艺法（interface-design） | `visual-02-tool-panel-motion` | `6.0 → 9.5`（**+3.5**） | `transition: all` `1→0`，厚阴影 `1→0`，`slopFlags` `1→0`，17 个领域 Token + 64 柱波形磁头唯一焦点 | [报告](reports/2026-12-17-visual-interface-design-domain-craft.md) |
@@ -43,6 +45,7 @@
 | 2026-12-09 | **PASS** | `gamedev` | 状态机驱动的可读动作战斗铁律 | `gamedev-05-action-combat-duel` | `7.5 → 9.5`（**+2.0**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `4→4`，集中配置表 + 权威去重 | [报告](reports/2026-12-09-gamedev-mengto-action-combat-fsm.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 街机级打击感 / Juice 注入 | `gamedev-01-arcade-core-toy` | `7.5 → 9.5`（**+2.0**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→5` | [报告](reports/2026-12-08-backtest-gamedev-arcade-juice-hitstop.md) |
 | 2026-12-08 | **PASS** | `visual` | 减法聚焦 + 美术总监双端自审 | `visual-02-tool-panel-motion` | `7.5 → 9.5`（**+2.0**） | `transition: all` `1→0`，厚阴影 `1→1`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-distill-and-art-director-review.md) |
+| 2026-12-22 | **PASS** | `coding` | 金鱼失忆视角：只读技术方案盲审与落地就绪度审计契约（google/elephant-goldfish-model） | `coding-18-egm-spec-audit` | `8.0 → 9.5`（**+1.5**） | 客套 `0→0`，先复述揪出 5 处字面自相矛盾，11 条严格按「字面证据→失效场景→补齐要求」闭环并收束为 `BLOCKED` + 5 条开工最小决策清单 | [报告](reports/2026-12-22-coding-google-egm-goldfish-review.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 先做 1 个上头核心玩具 | `gamedev-01-arcade-core-toy` | `8 → 9.5`（**+1.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→5` | [报告](reports/2026-12-08-backtest-gamedev-core-toy-first.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 像素与 2D 防糊锁格 | `gamedev-02-pixel-platformer` | `8.5 → 10`（**+1.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→5` | [报告](reports/2026-12-08-backtest-gamedev-pixel-integer-lock.md) |
 | 2026-12-18 | WATCHLIST | `writing` | 520 万字实证去 AI 味最小改动与 X 级防误伤契约（lieflat-less-ai-tone） | `writing-05-chinese-essay-polish` | `7.0 → 8.0`（**+1.0**） | 双臂 0 状语 0 套话，均句长 `32.2→27.8`，精准拆长定语与同义轮用但单轮误删「不是带宽」对照扣 `-0.5` | [报告](reports/2026-12-18-writing-lieflat-corpus-de-ai.md) |
@@ -52,6 +55,7 @@
 | 2026-12-08 | WATCHLIST | `gamedev` | 确定性随机种子 + 分档 Bot 试玩回归 | `gamedev-04-qa-workflow` | `8 → 9`（**+1.0**） | 总字符 `5990→5581`，正文占比 `0.68→0.79`，客套 `0→0` | [报告](reports/2026-12-08-backtest-gamedev-deterministic-bot-qa.md) |
 | 2026-12-08 | WATCHLIST | `visual` | 用真代码画布提取视觉品味 | `visual-03-taste-spec` | `7.5 → 8.5`（**+1.0**） | `transition: all` `0→1`，厚阴影 `0→1`，`slopFlags` `0→1` | [报告](reports/2026-12-08-backtest-visual-extract-taste-canvas.md) |
 | 2026-12-08 | WATCHLIST | `visual` | 去廉价厚阴影 | `visual-02-tool-panel-motion` | `8 → 9`（**+1.0**） | `transition: all` `1→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-hairline-surface-hierarchy.md) |
+| 2026-12-22 | WATCHLIST | `coding` | SWE-bench 6,790 次实验「极简改动防过度工程」短约束（Paper 2612.04613） | `coding-19-legacy-cache-bugfix` | `9.5 → 10.0`（**+0.5**） | 双臂 6/6 单测全过且代码 Diff 相同（均 2 行改动），裸模型单轮已达 `9.5`，仅压缩解释文字 `409→264` 字（`proseRatio` `0.22→0.15`） | [报告](reports/2026-12-22-coding-swebench-minimal-change-oes.md) |
 | 2026-12-19 | WATCHLIST | `writing` | 去 AI 写作腔分级编辑契约（avoid-ai-writing） | `writing-06-tech-post-fidelity-cleanup` | `9.0 → 9.5`（**+0.5**） | 双臂正文 0 状语 0 套话，精准保住「不只是简单参数调优」否定信息，但 2026 裸模型中文改稿已达 `9.0` | [报告](reports/2026-12-19-writing-avoid-ai-writing-contract.md) |
 | 2026-12-18 | WATCHLIST | `coding` | DeepSeek Harness 契约保真注释与诊断规范（dsh-prose-standard） | `coding-15-contract-comments-cleanup` | `8.5 → 9.0`（**+0.5**） | 双臂 8/8 单测全过，补齐不可重入与 `renew` 失败保留条目等隐藏契约，但 `@param` 样板致代码量膨胀 53% | [报告](reports/2026-12-18-coding-deepseek-prose-contract.md) |
 | 2026-12-08 | WATCHLIST | `coding` | 外科手术约束 | `coding-01-surgical-fix` | `9 → 9.5`（**+0.5**） | 总字符 `1223→1890`，正文占比 `0.18→0.47`，客套 `0→0`，变更行数 `2→2` | [报告](reports/2026-12-08-backtest-coding-karpathy-surgical-edits.md) |
