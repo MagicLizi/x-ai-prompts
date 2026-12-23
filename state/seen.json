@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-22T10:18:00+08:00",
-  "lastUpdatedAt": "2026-12-22T10:18:00+08:00",
+  "lastCheckedAt": "2026-12-23T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-23T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -44,7 +44,11 @@
     "2134178453067030828",
     "2134272609202127019",
     "2134669139457216914",
-    "2135172681322639606"
+    "2135172681322639606",
+    "2134737896871432361",
+    "2135286381358227582",
+    "2134639455474442400",
+    "2135324971857772613"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -136,7 +140,13 @@
     "https://x.com/vexkern/status/2134669139457216914",
     "https://github.com/scenario-labs/skills",
     "https://x.com/exixia/status/2135172681322639606",
-    "https://huggingface.co/papers/2612.04613"
+    "https://huggingface.co/papers/2612.04613",
+    "https://x.com/crlaze/status/2134737896871432361",
+    "https://x.com/Dionisselamii/status/2135286381358227582",
+    "https://github.com/benjitaylor/skills",
+    "https://x.com/RealMarvelX/status/2134639455474442400",
+    "https://x.com/Kira199601/status/2135324971857772613",
+    "https://github.com/zenstory-ai/oh-story-claudecode"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -237,7 +247,13 @@
     "coding-swebench-minimal-change-oes",
     "repo-heydamir-unslop",
     "repo-elephant-goldfish-model",
-    "repo-scenario-labs-skills"
+    "repo-scenario-labs-skills",
+    "coding-crlaze-abstain-contract",
+    "visual-stageshow-faux-ui-craft",
+    "gamedev-realmarvelx-senior-team-macro",
+    "writing-oh-story-deslop-3layer",
+    "repo-benjitaylor-skills",
+    "repo-oh-story-claudecode"
   ],
   "entries": [
     {
@@ -1529,6 +1545,86 @@
         "reportPath": "benchmarks/reports/2026-12-22-coding-swebench-minimal-change-oes.md",
         "shortSummary": "代码改动相同仅砍废话，单轮饱和+0.5"
       }
+    },
+    {
+      "slug": "coding-crlaze-abstain-contract",
+      "category": "coding",
+      "title": "PR 审查契约与强制弃权条款",
+      "author": "@crlaze",
+      "addedAt": "2026-12-23",
+      "sourceUrl": "https://x.com/crlaze/status/2134737896871432361",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-23",
+        "taskId": "coding-20-pr-diff-abstain",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 10,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-23-coding-crlaze-abstain-contract.md",
+        "shortSummary": "区分已证实与缺上下文弃权，零误报噪音"
+      }
+    },
+    {
+      "slug": "visual-stageshow-faux-ui-craft",
+      "category": "visual",
+      "title": "产品主图 UI 裁切框景与五大禁区",
+      "author": "Benji Taylor",
+      "addedAt": "2026-12-23",
+      "sourceUrl": "https://github.com/benjitaylor/skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-23",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 5,
+        "treatmentScore": 10,
+        "delta": 5,
+        "reportPath": "benchmarks/reports/2026-12-23-visual-stageshow-faux-ui-craft.md",
+        "shortSummary": "出血裁切工作台+卫星卡，清零SaaS堆砌"
+      }
+    },
+    {
+      "slug": "gamedev-realmarvelx-senior-team-macro",
+      "category": "gamedev",
+      "title": "「扮演资深游戏团队」一站式全栈开发宏提示词",
+      "author": "@RealMarvelX",
+      "addedAt": "2026-12-23",
+      "sourceUrl": "https://x.com/RealMarvelX/status/2134639455474442400",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-23",
+        "taskId": "gamedev-01-arcade-core-toy",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 6.5,
+        "delta": -1,
+        "reportPath": "benchmarks/reports/2026-12-23-gamedev-realmarvelx-senior-team-macro.md",
+        "shortSummary": "473赞宏口号致4×膨胀，硬塞商店毁极简"
+      }
+    },
+    {
+      "slug": "writing-oh-story-deslop-3layer",
+      "category": "writing",
+      "title": "中文叙事三层去 AI 味法则（oh-story-claudecode）",
+      "author": "zenstory-ai (@Kira199601 推荐)",
+      "addedAt": "2026-12-23",
+      "sourceUrl": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-23",
+        "taskId": "writing-08-chinese-narrative-scene",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9.5,
+        "delta": 3,
+        "reportPath": "benchmarks/reports/2026-12-23-writing-oh-story-deslop-3layer.md",
+        "shortSummary": "清破折号与鸡汤尾，实物细节+真实博弈"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1757,6 +1853,21 @@
       "reason": "24.7k+ Star 中文去 AI 味顶流仓实测：事实与不确定性口径保真满分且未硬拆加粗清单，但保护连接词条款过保守导致残留“全面重构/三项核心能力/与此同时/此外”四处通稿腔，自然度倒扣 -0.5 持平出局",
       "reportPath": "benchmarks/reports/2026-12-11-writing-humanizer-zh-fidelity.md",
       "shortSummary": "保真满分但过于保守，残留通稿过渡腔平局"
+    },
+    {
+      "slug": "gamedev-realmarvelx-senior-team-macro",
+      "category": "gamedev",
+      "title": "「扮演资深游戏团队」一站式全栈开发宏提示词",
+      "author": "@RealMarvelX",
+      "testedAt": "2026-12-23",
+      "taskId": "gamedev-01-arcade-core-toy",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 6.5,
+      "delta": -1,
+      "reason": "X 473 赞 / 737 收藏热门宏口号实测打假：虽补齐子步进物理与 Web Audio 音效，但“扮演资深团队 + 加 UI/成长系统 + 绝不停留在原型”诱发 4.1× 篇幅膨胀，代码前硬塞 3,000 字文档违背直接输出要求，且强加全屏标题遮罩、关间商店与 localStorage 存档破坏“极简原型、打开就能玩”定位",
+      "reportPath": "benchmarks/reports/2026-12-23-gamedev-realmarvelx-senior-team-macro.md",
+      "shortSummary": "473赞宏口号致4×膨胀，硬塞商店毁极简"
     }
   ],
   "watchlistEntries": [

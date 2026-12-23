@@ -279,3 +279,29 @@
 - **为什么管用**：它把“高级感”拆成一条极容易执行的结构原则——外壳彻底静音（去毛玻璃、重阴影、英文眉标与彩边），只留 1 个真实产品交互焦点吃满质感；再叠加上手即生效的中文 CJK 排版覆写规则（`lang="zh-Hans"`、中文字体栈、`line-break: strict`、`text-wrap: balance`、禁斜体），精准补齐多数英文设计 Skill 在中文页面上的短板。
 - **出处与参考**：Damir Sokolovsky（`@heydamir`）开源 `heydamir/unslop`（32,669+ Star，CC BY 4.0，`skills/unslop/{SKILL.md,references/signs.md,references/cjk.md}`：https://github.com/heydamir/unslop ），经 X 热推 `@itsharmanjot`（https://x.com/itsharmanjot/status/2134178453067030828 ）。
 - **Benchmark 实测（2026-12-22 PASS）**：盲评 `6.0 → 9.5`（**Δ = +3.5**），彻底清零毛玻璃顶栏、重阴影（`1→0`）、英文全大写装饰眉标与特殊符号（`1→0`），完整落地 `lang="zh-Hans"`、`line-break: strict`、`text-wrap: balance` 与 `tabular-nums`，并交付支持 3 档预设与剪前/剪后联动重绘的 SVG 全轨波形 + 局部毫秒级刀口放大画布。详见 [实测报告](../benchmarks/reports/2026-12-22-visual-heydamir-unslop-cjk.md)。
+
+
+---
+
+## 14. 产品主图 UI 五大翻车禁区与裁切框景法则（`benjitaylor/skills` · `stageshow`）
+
+**适用场景**：为独立工具或 SaaS 产品做落地页首屏主视觉、产品示意界面（Faux Product UI）与交互演示卡片。专治 AI 一写产品页就惯性滑回“胶囊眉标 + 双按钮 + 把整个窗口四周留均等边距塞进居中圆角卡片 + 下方硬拼三栏卡片/对比表/FAQ 墙”的模板感。
+
+**直接复制（中文）**
+
+```text
+页面中的产品界面主视觉与整页设计，严格遵守以下「真实产品主图与框景减法」规则：
+1. 先定单一焦点与视觉层级：界面必须一眼像真实可用产品，把全部注意力集中在唯一核心动作上；次要区域用安静灰层级和简洁占位线条交代上下文，只对当前核心故事写真实文字，绝不把每一行都塞满假文字和假数字。
+2. 彻底避开五大翻车模式：
+   - 忌太满（Too much）：拒绝信息堆砌、无意义统计卡片、虚假用户背书与满屏浮动徽章；
+   - 忌线框糊弄（Wireframe）：不要用粗糙灰块敷衍，保留产品可辨识的真实控件与结构；
+   - 忌死板套框（Boxed）：不要把整个产品窗口四周留均等边距塞进居中卡片，用有意图的裁切与出血框景（crop & bleed）把视线直接落到核心功能区，必要时仅配 1 个跨边缘的轻量卫星细节卡；
+   - 忌扁平无重心（Flat）：拒绝所有元素同权重、到处套相同边框卡片，用表面明暗、字重对比与留白拉开主次；
+   - 忌平庸套壳（Bland）：禁用紫蓝渐变背景和通用 SaaS 居中双按钮模板，配色克制（安静底色 + 细腻 1px 描边 + 最多 1 个刻意强调色）。
+3. 动效克制有因果：若有交互或演示动画，每个动作必须有清晰因果（仅动画 transform/opacity，拒绝 transition: all），在“更花哨的剧情”和“更稳重清晰的画面”之间永远选后者。
+4. 交付前按苛刻设计师标准自查细节：检查数字 tabular-nums 对齐、无孤立换行单位、无文案贴边、桌面与移动端分别做适配重构而非硬挤缩放。
+```
+
+- **为什么管用**：它直接指出了产品落地页主图最常见的五类构图败笔（太满、线框糊弄、死板套框、扁平无重心、平庸套壳），用“局部出血裁切（crop & bleed）+ 次要区安静灰阶占位线 + 唯一跨边缘卫星细节卡”把画面焦点钉死在产品真实核心动作上。
+- **出处与参考**：Benji Taylor 开源 `benjitaylor/skills`（4,786+ Star，MIT，`stageshow/SKILL.md`：https://github.com/benjitaylor/skills ），经 X 推荐 `@Dionisselamii`（https://x.com/Dionisselamii/status/2135286381358227582 ）。
+- **Benchmark 实测（2026-12-23 PASS）**：盲评 `5.0 → 10.0`（**Δ = +5.0**），`transition: all`（`3→0`）与 `slopFlags`（`1→0`）清零，全数字启用 `tabular-nums` 与 `&nbsp;` 防折行，以非对称首屏 + 向右出血裁切工作台 + 左下角唯一深色跨边缘卫星卡彻底甩开对照组的 SaaS 卡片/对比表/FAQ 堆砌，追平视觉分类最高净提升。详见 [实测报告](../benchmarks/reports/2026-12-23-visual-stageshow-faux-ui-craft.md)。

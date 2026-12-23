@@ -4,22 +4,24 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-22`，全库累计完成 **66 组** 隔离 A/B 盲测实跑（含 65 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**35 条**（`Δ >= +1.5` 且硬探针无倒退）
+截至 `2026-12-23`，全库累计完成 **70 组** 隔离 A/B 盲测实跑（含 69 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**38 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**16 条**（归档见 [watchlist.md](watchlist.md)）
-- **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**15 条**（归档见 [rejected.md](rejected.md)）
+- **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**16 条**（归档见 [rejected.md](rejected.md)）
 
 ---
 
 | 日期 | 裁决 | 分类 | 提示词标题 | 测试题 | 基准分 → 实测分（Δ） | 硬探针摘要 | 报告 |
 | :--- | :---: | :--- | :--- | :--- | :---: | :--- | :---: |
 | 2026-12-08 | **PASS** | `coding` | 设计树追问拷打 | `coding-07-ambiguous-spec` | `4 → 9.5`（**+5.5**） | 总字符 `8694→3927`，正文占比 `0.64→1`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-grilling-decision-tree.md) |
+| 2026-12-23 | **PASS** | `visual` | 产品主图 UI 五大翻车禁区与裁切框景法则（stageshow） | `visual-01-landing-page` | `5.0 → 10.0`（**+5.0**） | `transition: all` `3→0`，`slopFlags` `1→0`，`tabular-nums` 全启用，非对称出血裁切工作台 + 唯一深色跨边缘卫星卡清零 SaaS 模板堆砌 | [报告](reports/2026-12-23-visual-stageshow-faux-ui-craft.md) |
 | 2026-12-20 | **PASS** | `visual` | 固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律（frontend-slides） | `visual-06-html-pitch-deck` | `5.0 → 10.0`（**+5.0**） | JS 语法通过，固定 `1920×1080` 等比舞台、零重排断点、零蓝紫渐变、重阴影 `1→0`、`tabular-nums` 与 `prefers-reduced-motion` 全绿 | [报告](reports/2026-12-20-visual-frontend-slides-stage-contract.md) |
 | 2026-12-19 | **PASS** | `visual` | Google Gemini 前端设计硬约束（gemini-frontend-design） | `visual-01-landing-page` | `4.5 → 9.5`（**+5.0**） | `transition: all` `2→0`，重阴影 `2→0`，`<13px` 微字 `13→0`，清零眉标/假定价并交付 Canvas 波形工作台 | [报告](reports/2026-12-19-visual-gemini-frontend-design.md) |
 | 2026-12-08 | **PASS** | `visual` | 封杀默认紫蓝模板（反 AI 味硬约束组合） | `visual-01-landing-page` | `5.0 → 10.0`（**+5.0**） | `transition: all` `3→0`，厚阴影 `2→0`，零编造定价/数据 | [报告](reports/2026-12-08-pilot-visual-anti-slop.md) |
 | 2026-12-18 | **PASS** | `gamedev` | OpenAI Game Studio 模拟渲染分层与视场保护铁律（game-studio） | `gamedev-08-arena-sim-hud` | `5.0 → 9.5`（**+4.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（+WebAudio），纯数据模拟解耦 + 门控输入 + 双轻簇 DOM HUD + JSON 快照 | [报告](reports/2026-12-18-gamedev-openai-game-studio-foundations.md) |
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
+| 2026-12-23 | **PASS** | `coding` | PR 审查契约与强制弃权条款（@crlaze） | `coding-20-pr-diff-abstain` | `6.0 → 10.0`（**+4.0**） | 纯结构化 JSON（`proseRatio` `0.70→0.00`），1/1 确诊 SQL 注入、2/2 缺上下文鉴权诚实标 `insufficient_context`，对 `tmp_x` 零误报噪音 | [报告](reports/2026-12-23-coding-crlaze-abstain-contract.md) |
 | 2026-12-20 | **PASS** | `writing` | 只读品味编辑与逐句违规定罪法（@Ali_Homsi） | `writing-07-draft-editorial-critique` | `6.0 → 10.0`（**+4.0**） | 零越权代写、零脑补技术细节（对照组凭空编造 4 项实现），给出「定点返修」裁决+6 句定罪+显式保留好句 | [报告](reports/2026-12-20-writing-alihomsi-readonly-taste-editor.md) |
 | 2026-12-22 | **PASS** | `visual` | 安静外壳 + 单一焦点 + 中文 CJK 反 AI 塑料味重绘契约（heydamir/unslop） | `visual-01-landing-page` | `6.0 → 9.5`（**+3.5**） | 清零毛玻璃、重阴影 `1→0`、英文眉标与符号 `1→0`，`lang="zh-Hans"` / `line-break: strict` / `text-wrap: balance` / `tabular-nums` 全绿 + 可交互 SVG 全轨波形与刀口放大画布 | [报告](reports/2026-12-22-visual-heydamir-unslop-cjk.md) |
 | 2026-12-22 | **PASS** | `gamedev` | 可量化 2D 物理手感与整数 Tick 宽容窗口契约（scenario-labs/skills） | `gamedev-02-pixel-platformer` | `6.5 → 10.0`（**+3.5**） | JS 语法通过，外链 `0→0`，手感信号 `4/7→7/7`，60Hz 固定步长 + `+0.5*g*dt` 跳高补偿 + 整数 Tick 土狼/预输入/撞角修正 + `moveToward` + 严格整数缩放 + `[T]` 跳高遥测 | [报告](reports/2026-12-22-gamedev-scenario-2d-measurable-feel.md) |
@@ -29,6 +31,7 @@
 | 2026-12-17 | **PASS** | `gamedev` | 禁 Emoji 剪影矩阵 + 元信息调参表 + 定步长原型铁律（Claude-Code-Game-Studios） | `gamedev-02-pixel-platformer` | `5.5 → 9.0`（**+3.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `5→6`，纯代码剪影矩阵 + 38 项 `CONFIG` + 固定步长循环 | [报告](reports/2026-12-17-gamedev-game-studios-silhouette-config.md) |
 | 2026-12-11 | **PASS** | `coding` | 高杠杆工程术语硬约束（不可表示状态 + 解析而非校验） | `coding-12-subscription-state-parse` | `6.5 → 10.0`（**+3.5**） | 双臂 `node --test` 全通过（`4/4` vs `11/11`），下游重复校验 `3→0`，私有 Symbol 品牌防伪造 | [报告](reports/2026-12-11-coding-superlinear-type-invariants.md) |
 | 2026-12-08 | **PASS** | `visual` | 砍废话排版 | `visual-01-landing-page` | `6 → 9.5`（**+3.5**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-luinlee-no-secondary-labels.md) |
+| 2026-12-23 | **PASS** | `writing` | 中文叙事三层去 AI 味法则（oh-story-claudecode · story-deslop） | `writing-08-chinese-narrative-scene` | `6.5 → 9.5`（**+3.0**） | `adverbialDiCount` `1→0`，彻底清除破折号解释、情绪直白旁白与鸡汤说教尾，用实物动作与三段真实博弈干脆收口 | [报告](reports/2026-12-23-writing-oh-story-deslop-3layer.md) |
 | 2026-12-18 | **PASS** | `visual` | LottieFiles 动效编排与材质物理铁律（motion-design-skill） | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | 真实 `transition: all` `1→0`，厚阴影 `2→0`，补齐非对称出入场（`320/180ms`）、`scaleX` 进度条、`:focus-visible` 与减弱动效双降级 | [报告](reports/2026-12-18-visual-lottie-motion-choreography.md) |
 | 2026-12-09 | **PASS** | `visual` | LLM UI 坏味道防泄漏与动机审计 | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | `transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0` | [报告](reports/2026-12-09-visual-llm-ui-smells-motivated-move.md) |
 | 2026-12-08 | **PASS** | `visual` | 反 AI 味三级门禁与隐蔽穿帮黑名单 | `visual-01-landing-page` | `5.5 → 8.5`（**+3.0**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md) |
@@ -71,6 +74,7 @@
 | 2026-12-08 | REJECTED | `coding` | 禁止拍马屁 | `coding-02-anti-sycophancy` | `9.5 → 9`（**-0.5**） | 总字符 `9697→7587`，正文占比 `0.24→0.37`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-anti-sycophancy.md) |
 | 2026-12-08 | REJECTED | `gamedev` | 自动试玩 + 4 帧美术自查 | `gamedev-04-qa-workflow` | `8.5 → 8`（**-0.5**） | 总字符 `5990→4826`，正文占比 `0.68→0.91`，客套 `0→0` | [报告](reports/2026-12-08-backtest-gamedev-auto-playtest-4-frames.md) |
 | 2026-12-08 | REJECTED | `visual` | 代码拍短片五步法 | `visual-04-film-production` | `9.5 → 9`（**-0.5**） | 总字数 `9605→8816`，均句长 `86.5→66.3`，套话 `0→0` | [报告](reports/2026-12-08-backtest-visual-make-the-film-workprint.md) |
+| 2026-12-23 | REJECTED | `gamedev` | 「扮演资深游戏团队」一站式全栈开发宏提示词（@RealMarvelX） | `gamedev-01-arcade-core-toy` | `7.5 → 6.5`（**-1.0**） | JS 语法通过且补齐音效/震屏，但宏口号致总长暴涨 4.1×（`14.6k→60.0k`）、前置 3 千字 GDD 且硬塞标题遮罩与商店存档毁极简 | [报告](reports/2026-12-23-gamedev-realmarvelx-senior-team-macro.md) |
 | 2026-12-08 | REJECTED | `coding` | 自证跑通 | `coding-03-terse-debug` | `9.5 → 8.5`（**-1.0**） | 总字符 `7935→6358`，正文占比 `0.25→0.3`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-prove-it-works.md) |
 | 2026-12-10 | REJECTED | `writing` | 去 AI 写作腔八条结构铁律（stop-slop） | `writing-01-indie-devlog` | `9.0 → 7.5`（**-1.5**） | 均句长 `44.8→36.7`，双臂 0 状语 0 套话，但硬套中文诱发五连“你”与脑补细节 | [报告](reports/2026-12-10-writing-stop-slop-prose-rules.md) |
 | 2026-12-08 | REJECTED | `coding` | 执行与只读验货分权 | `coding-08-handoff-verify` | `8.5 → 7`（**-1.5**） | 总字符 `5238→7260`，正文占比 `0.39→0.34`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-builder-verifier-split.md) |

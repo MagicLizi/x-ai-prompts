@@ -160,3 +160,53 @@
 - **为什么管用**：Google EGM 最狠的一招不是“帮我找漏洞”，而是强迫审稿人在挑刺前先用自己的话复述系统流转（`Paraphrase First`）——只要文档前后逻辑断裂（例如宣称只扫增量却喊 50 万条 2 秒、新增 CLI 参数却说上线自动切换、月度对账却用全局游标），复述阶段就会当场暴露为 `Blocker`，再配合逐条「字面证据 → 失效场景 → 补齐要求」闭环与最小拍板清单，直接堵死开工返工。
 - **出处与参考**：Google 开源 `google/elephant-goldfish-model`（27,849+ Star，Apache-2.0，`agents/{design_critic,implementation_readiness,comprehension}.md`：https://github.com/google/elephant-goldfish-model ），经 X 热推 `@rosenacry`（387 赞 / 773 收藏：https://x.com/rosenacry/status/2134272609202127019 ）。
 - **Benchmark 实测（2026-12-22 PASS）**：盲评 `8.0 → 9.5`（**Δ = +1.5**），零客套且严格只读不越权重写代码；实验组通过前置复述一举揪出 5 处字面自相矛盾，完整命中全部 7 项工程隐患（含跨月游标冲突、回执全量加载 OOM 与 `cron-worker` 跨包验证盲区），全部 11 条审计严格闭环并收束为 `BLOCKED` 裁决与 5 条开工前最小决策清单。详见 [实测报告](../benchmarks/reports/2026-12-22-coding-google-egm-goldfish-review.md)。
+
+
+---
+
+## 8. PR 审查契约与强制弃权条款（`@crlaze`：先引证后裁决 + 缺上下文标 `insufficient_context`）
+
+**适用场景**：把 AI 接入 GitHub PR 自动代码审查、或者让编程 Agent 快速审一份局部 diff 时，专治 AI 审查 Bot 上线两周就被团队静音的两大顽疾——(1) 看到 diff 里调用了未给出的外部函数/中间件就“自信脑补”发误报；(2) 面对干净的 PR 觉得“不提点建议显得没干活”，强行凑几条命名/Lint 废话。
+
+**直接复制（中文）**
+
+```text
+请严格按以下审查契约执行 PR 审查，拒绝套话与“假装资深专家”的空洞人设：
+
+<contract>
+  <in_scope>
+    - 鉴权、会话、多租户隔离或权限绕过漏洞
+    - SQL 注入、命令注入、SSRF 或不安全反序列化
+    - 数据丢失、竞态条件、空指针崩溃或未处理的异步异常
+    - 破坏已导出 API 响应结构或数据库迁移兼容性的改动
+  </in_scope>
+  <out_of_scope>
+    - 代码格式、变量命名丑陋、注释或 Lint 偏好
+    - 无明显 N+1 查询或泄漏证据的臆测性重构/微优化
+    - 除非改动直接涉及鉴权或计费路径，否则不挑剔“缺单元测试”
+  </out_of_scope>
+  <severity_bar>
+    - critical：线上可利用的安全漏洞或必然导致数据丢失
+    - high：真实输入下会崩溃、错算计费或破坏核心流程
+    - medium：有明确复现路径的边界 Bug
+    未达到 medium 级别的问题一律直接省略。
+  </severity_bar>
+  <done_means>
+    - 每条问题必须先逐字引用 diff 原行与精确文件路径，再给出触发机理与裁决（先引证、后结论）
+    - 若没有符合门槛的问题，返回空列表；严禁为了显得“有帮助”而硬凑次要风格建议
+  </done_means>
+</contract>
+
+<uncertainty_policy>
+  如果确认某个疑似问题必须读取 diff 中未出现的调用方、网关中间件、数据库迁移或辅助函数实现：
+  1. 严禁猜测或脑补其内部实现；
+  2. 将该条裁决标记为 `insufficient_context`，严重级别设为 `null`；
+  3. 在 `missing_context` 中精确指明缺失的文件路径、中间件或函数符号，供人工或后续工具核查。
+</uncertainty_policy>
+
+请以结构化 JSON（每条包含 file、quote、failure_mechanism、missing_context、verdict["confirmed"|"insufficient_context"]、severity["critical"|"high"|"medium"|null]）输出结果。
+```
+
+- **为什么管用**：删掉早已被实证无效的“扮演 20 年顶级安全专家”套话，改用 XML 边界锁死审查范围与严重度门槛，并专门给模型提供一条**被奖励的弃权出口**（`<uncertainty_policy>` 强制把缺上下文的疑似项标为 `insufficient_context` 且 `severity: null`）+ 显式许可返回空列表，彻底消除高自信误报与风格噪音。
+- **出处与参考**：`@crlaze`（X Article《Prompt Engineering: The Full Senior Engineer Course》，111 赞 / 184 收藏 / 10.8 万浏览：https://x.com/crlaze/status/2134737896871432361 ）。
+- **Benchmark 实测（2026-12-23 PASS）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），输出 100% 合法 JSON（`proseRatio: 0.70→0.00`），准确将 SQL 注入判为 `confirmed / critical`，将两处未见外部实现的鉴权疑似风险诚实判为 `insufficient_context / severity: null` 并指明缺失符号，对丑陋变量名 `tmp_x` 零噪音误报。详见 [实测报告](../benchmarks/reports/2026-12-23-coding-crlaze-abstain-contract.md)。
