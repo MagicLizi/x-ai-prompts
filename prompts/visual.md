@@ -305,3 +305,24 @@
 - **为什么管用**：它直接指出了产品落地页主图最常见的五类构图败笔（太满、线框糊弄、死板套框、扁平无重心、平庸套壳），用“局部出血裁切（crop & bleed）+ 次要区安静灰阶占位线 + 唯一跨边缘卫星细节卡”把画面焦点钉死在产品真实核心动作上。
 - **出处与参考**：Benji Taylor 开源 `benjitaylor/skills`（4,786+ Star，MIT，`stageshow/SKILL.md`：https://github.com/benjitaylor/skills ），经 X 推荐 `@Dionisselamii`（https://x.com/Dionisselamii/status/2135286381358227582 ）。
 - **Benchmark 实测（2026-12-23 PASS）**：盲评 `5.0 → 10.0`（**Δ = +5.0**），`transition: all`（`3→0`）与 `slopFlags`（`1→0`）清零，全数字启用 `tabular-nums` 与 `&nbsp;` 防折行，以非对称首屏 + 向右出血裁切工作台 + 左下角唯一深色跨边缘卫星卡彻底甩开对照组的 SaaS 卡片/对比表/FAQ 堆砌，追平视觉分类最高净提升。详见 [实测报告](../benchmarks/reports/2026-12-23-visual-stageshow-faux-ui-craft.md)。
+
+
+---
+
+## 15. 反 AI 塑料味 UI 硬基线（`ibelick/ui-skills` · `baseline-ui`：合成层动效 + 单强调色 + 原生交互）
+
+**适用场景**：用 AI 快速搭工具面板、后台列表、交互表单与设置弹窗时，一次性堵死最高频的 UI 工程硬伤：`transition: all`、进度条动画 `width` 触发布局重排、滥用 `backdrop-filter` 与 `50px` 厚阴影、多色状态标签乱飞、空状态只有死文本、自定义 div 弹窗与缺失 `prefers-reduced-motion`。
+
+**直接复制（中文）**
+
+```text
+实现前端界面时严格遵守以下反 AI 塑料味 UI 硬基线：
+1. 视觉克制：未经明确要求严禁使用渐变、紫蓝/多色渐变或发光（glow）作为主交互提示；每个视图最多使用 1 种强调色；空状态必须给出 1 个明确下一步动作；使用固定层级 `z-index` 标尺，拒绝随意的大数字层级。
+2. 排版与数据：标题使用 `text-wrap: balance`，正文段落使用 `text-wrap: pretty`；所有数字、时长、进度与文件大小强制使用 `font-variant-numeric: tabular-nums` 等宽对齐；长文本在紧凑区做好截断；未经要求不要乱改字距（letter-spacing）。
+3. 动效与性能硬约束：仅允许动画合成层属性（`transform`、`opacity`），严禁动画布局属性（width/height/top/left/margin/padding）或大面积 `blur()`/`backdrop-filter`；交互反馈动效时长绝不超过 `200ms`，入场用 `ease-out` 且不编造奇怪自定义曲线；必须尊重 `prefers-reduced-motion`；禁止在非激活态常驻 `will-change`。
+4. 交互与可访问性：全屏高度用 `100dvh` 不用 `100vh`；所有纯图标按钮必须带 `aria-label`；错误提示紧贴触发操作显示；禁止阻止输入框粘贴；高危/破坏性操作用明确的二次确认弹窗，不自行重写原生键盘与焦点机制。
+```
+
+- **为什么管用**：把“干净专业的前端基线”全部写成无歧义的 CSS/HTML 硬规范（仅 `transform/opacity`、`<= 200ms`、`100dvh`、固定 `z-index` 标尺、单强调色、空状态必给下一步动作、原生 `<dialog>` + 高危二次确认与内联报错），直接将裸模型常见演示页拉升至可上线工程水准。
+- **出处与参考**：Julien Thibeaut（`@ibelick`，`ibelick/ui-skills` 12,639+ Star，MIT：https://github.com/ibelick/ui-skills ，规则原文 `ibelick/skills/skills/baseline-ui/SKILL.md`：https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md ），经 X 热推 `@Dionisselamii`（371 赞 / 601 收藏：https://x.com/Dionisselamii/status/2135499108081074284 ）。
+- **Benchmark 实测（2026-12-24 PASS）**：盲评 `5.5 → 10.0`（**Δ = +4.5**），`transition: all`（`2→0`）与 `slopFlags`（`1→0`）清零，进度条用合成层 `transform: scaleX(...)` 取代重排 `width 0.25s`，全面补齐 `100dvh`、`prefers-reduced-motion`、`text-wrap: balance/pretty`、原生 `<dialog>` + 高危二次确认、内联 `role="alert"` 报错与空状态恢复动作，清零 `backdrop-filter` 与 `50px` 重阴影，拿下满分。详见 [实测报告](../benchmarks/reports/2026-12-24-visual-ibelick-baseline-ui.md)。

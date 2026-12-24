@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-23T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-23T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-24T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-24T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -48,7 +48,11 @@
     "2134737896871432361",
     "2135286381358227582",
     "2134639455474442400",
-    "2135324971857772613"
+    "2135324971857772613",
+    "2135759551819383007",
+    "2135499108081074284",
+    "2135709250735501493",
+    "2135140759816847730"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -146,7 +150,15 @@
     "https://github.com/benjitaylor/skills",
     "https://x.com/RealMarvelX/status/2134639455474442400",
     "https://x.com/Kira199601/status/2135324971857772613",
-    "https://github.com/zenstory-ai/oh-story-claudecode"
+    "https://github.com/zenstory-ai/oh-story-claudecode",
+    "https://x.com/aashir_codes/status/2135759551819383007",
+    "https://github.com/DietrichGebert/ponytail",
+    "https://x.com/Dionisselamii/status/2135499108081074284",
+    "https://github.com/ibelick/ui-skills",
+    "https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md",
+    "https://x.com/shamimai1/status/2135709250735501493",
+    "https://x.com/SeTi553191/status/2135140759816847730",
+    "https://github.com/blader/humanizer"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -253,7 +265,14 @@
     "gamedev-realmarvelx-senior-team-macro",
     "writing-oh-story-deslop-3layer",
     "repo-benjitaylor-skills",
-    "repo-oh-story-claudecode"
+    "repo-oh-story-claudecode",
+    "coding-ponytail-lazy-senior",
+    "visual-ibelick-baseline-ui",
+    "gamedev-gpt-ada-5step-contract",
+    "writing-blader-humanizer-v5",
+    "repo-ponytail",
+    "repo-ui-skills",
+    "repo-humanizer"
   ],
   "entries": [
     {
@@ -1624,6 +1643,86 @@
         "delta": 3,
         "reportPath": "benchmarks/reports/2026-12-23-writing-oh-story-deslop-3layer.md",
         "shortSummary": "清破折号与鸡汤尾，实物细节+真实博弈"
+      }
+    },
+    {
+      "slug": "coding-ponytail-lazy-senior",
+      "category": "coding",
+      "title": "懒惰资深工程师最小改动契约（Ponytail）",
+      "author": "DietrichGebert/ponytail",
+      "addedAt": "2026-12-24",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-24",
+        "taskId": "coding-21-ponytail-coupon-cap",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9.5,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-24-coding-ponytail-lazy-senior.md",
+        "shortSummary": "代码更短还自带 9 条断言并披露舍入风险"
+      }
+    },
+    {
+      "slug": "visual-ibelick-baseline-ui",
+      "category": "visual",
+      "title": "反 AI 塑料味 UI 硬基线（baseline-ui）",
+      "author": "Julien Thibeaut (@ibelick)",
+      "addedAt": "2026-12-24",
+      "sourceUrl": "https://github.com/ibelick/ui-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-24",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 10,
+        "delta": 4.5,
+        "reportPath": "benchmarks/reports/2026-12-24-visual-ibelick-baseline-ui.md",
+        "shortSummary": "合成层 scaleX 取代 width 动效，硬基线满分"
+      }
+    },
+    {
+      "slug": "gamedev-gpt-ada-5step-contract",
+      "category": "gamedev",
+      "title": "GPT-Ada 五段式游戏构建与交付自检契约",
+      "author": "@shamimai1",
+      "addedAt": "2026-12-24",
+      "sourceUrl": "https://x.com/shamimai1/status/2135709250735501493",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-24",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-24-gamedev-gpt-ada-5step-contract.md",
+        "shortSummary": "整数倍缩放+位图字+音效，剪影手感全拉满"
+      }
+    },
+    {
+      "slug": "writing-blader-humanizer-v5",
+      "category": "writing",
+      "title": "Humanizer v5 声音保真与 AI 句式清理契约",
+      "author": "blader/humanizer",
+      "addedAt": "2026-12-24",
+      "sourceUrl": "https://github.com/blader/humanizer",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-24",
+        "taskId": "writing-09-voice-preserved-deslop",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-24-writing-blader-humanizer-v5.md",
+        "shortSummary": "零漏事实拆掉加粗清单，短段直出真人更新口吻"
       }
     }
   ],
