@@ -281,3 +281,24 @@
 - **为什么管用**：大多数游戏提示词只写了第 1 步（我要做什么），却漏了真正挡住半成品交付的第 2、4、5 步——先钉死剪影/网格/对比度不变量，再强制交卷前在运动态里自查最显眼的发糊与手感硬伤，直接逼出整数倍缩放、位图字体、1px 轮廓精灵与音画反馈。
 - **出处与参考**：`@shamimai1`（X 4.1 万+ 浏览 / 23 赞 / 13 转，提炼自 OpenAI GPT-Ada 游戏演示五段式提示结构：https://x.com/shamimai1/status/2135709250735501493 ）。
 - **Benchmark 实测（2026-12-24 PASS）**：盲评 `7.5 → 9.0`（**Δ = +1.5**），JS 语法通过且零外链；游戏性硬探针从 `4/7` 升至 `6/7`（补齐 Web Audio 8-bit 音效与整数像素震屏），同时落实 `Math.floor` 整数倍缩放、`3×5` 像素位图字体、`1px` 轮廓 7 帧像素角色精灵、60Hz 固定步长与 `blur` 防卡键。详见 [实测报告](../benchmarks/reports/2026-12-24-gamedev-gpt-ada-5step-contract.md)。
+
+
+---
+
+## 14. 纯代码 Three.js 建筑级 3D 场景硬约束（`Moh4696/open-3d-skills` · `threejs-scene`：米制常量 + `InstancedMesh` + PMREM 天空光 + 弧线运镜）
+
+**适用场景**：让 AI 不靠任何外部 GLB/图片资产、用纯代码 Three.js / WebGL 构建交互式 3D 游戏场景、建筑微缩模型或产品展示页时，根治“玩具失真比例、几百个散落 Mesh 拖垮 Draw Call、缺天空环境反射像塑料、阴影粉刺、直线运镜穿模与每帧 CPU 重算顶点法线”等典型硬伤。
+
+**直接复制（中文）**
+
+```text
+你正在用纯代码 Three.js 构建一个建筑模型级实时 3D 场景（零外部模型/贴图文件）。严守以下硬约束：
+1. 先定真实米制比例常量：在脚本顶部集中声明以米为单位的尺寸常量（塔高、基座半径、码头长宽、栏杆间距、台阶高度等），绝不凭感觉猜玩具比例；重复构件（如护栏柱、石墩、窗户、礁石）按“同类型一次建模 + InstancedMesh 批量实例化”控住 Draw Call，圆形件（塔身/灯罩/灯柱）用 LatheGeometry，材质纹理用固定随机种子的 Canvas 程序化绘制（石纹、木板、海面法线/色彩、砖纹），确保零外链且每次加载一致。
+2. 物理级光照与色彩管理：开启 `ACESFilmicToneMapping` 并按光照预设匹配 exposure（0.6～1.0），像素比封顶 `Math.min(window.devicePixelRatio, 2)`；单主太阳方向光在黄金时刻采用低角度（5°～10°）拉出修长阴影，阴影相机视锥紧贴主体并设合理 `normalBias` 防阴影粉刺与漂浮；夜晚将太阳强度压至 ~0.15，靠窗户/灯塔自发光 + 少量物理衰减点光源（`decay: 2`）撑起氛围，强度为 0 的灯必须设 `visible = false` 省掉无效阴影通道；细小、远处或平坦物体关闭 `castShadow`。
+3. 镜头语言与克制相机：使用长焦克制视野（FOV = 38°），限制 `OrbitControls` 的 `maxPolarAngle` 略低于地平线、设好合理 min/maxDistance 并开启阻尼；具名视角预设切换时采用中段微微抬升的缓动弧线飞行（而非直线穿模插值）；响应 `prefers-reduced-motion`（直接瞬切并暂停自动动态）。
+4. 接地与防伪影自检：所有构件严丝合缝贴合基座或海面（零悬空、零下陷），共面贴花/标线偏移 1～2cm 杜绝 Z-fighting；统一管理时间推进并在窗口尺寸变化时正确适配窄屏垂直 FOV。
+```
+
+- **为什么管用**：把优秀 Three.js 场景最拉开差距的 4 项工程底盘——真实米制常量、`InstancedMesh`/`LatheGeometry` 合批车削、`PMREMGenerator` 天空环境光 + 低仰角阴影/物理 `decay: 2`/零强度灯关闭、以及 38° 长焦弧线运镜与窄屏 FOV 适配——全部写成可检验硬参数，单次生成就能把“能转的塑料方块”推升至建筑微缩模型级成品。
+- **出处与参考**：`Moh4696/open-3d-skills`（842+ Star，MIT，`skills/threejs-scene/SKILL.md`：https://github.com/Moh4696/open-3d-skills ），经 X 3D 游戏资产热帖 `@heynexushq` 推荐（118 赞 / 225 收藏 / 1.1 万浏览：https://x.com/heynexushq/status/2136173697773789239 ）。
+- **Benchmark 实测（2026-12-25 PASS）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），双臂 ESM 语法通过且零外链；实验组一次落齐 1:1 `METRIC` 常量、**11 组 `InstancedMesh`**（对比 `0`）、**5 处 `LatheGeometry`**（对比 `0`）、`PMREMGenerator` 天空反射、`shadow.normalBias`、38° 窄屏自适应 FOV、物理 `decay: 2` + 零强度灯自动隐藏、`prefers-reduced-motion`、中段抬升弧线飞行与 `0.016m` 防 Z-fighting 偏移，拿下满分。详见 [实测报告](../benchmarks/reports/2026-12-25-gamedev-open-3d-skills-threejs.md)。

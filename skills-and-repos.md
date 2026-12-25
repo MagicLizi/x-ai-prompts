@@ -1,6 +1,6 @@
 # 高星开源 Agent Skills 仓库精选
 
-下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-24`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
+下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-25`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
 
 ---
 
@@ -104,66 +104,74 @@
 - **仓库地址**：https://github.com/ibelick/ui-skills
 - **核心价值**：Julien Thibeaut（`@ibelick`）开源的设计工程师 UI Skills 注册表、CLI 与 MCP 服务（MIT，技能本体托管于 `ibelick/skills`），其中 `baseline-ui` 将合成层动效（`<= 200ms`、禁 `width`/大面积 `blur`）、`100dvh`、固定 `z-index` 标尺、单强调色、原生弹窗与空状态引导写成零歧义基线，本库盲测满分 `+4.5`。
 
+### 24. `LeoStehlik/no-slop-ui`（300+ Star，经本库 Benchmark PASS `+4.0` 验证）
+- **仓库地址**：https://github.com/LeoStehlik/no-slop-ui
+- **核心价值**：Leo Stehlik 开源的业务后台、表格、表单与工具面板反 AI 塑料味设计与审查 Skill（MIT，含 `SKILL.md` 与 `references/banned-patterns.md` 黑名单），直击“装饰性 KPI 墙、毛玻璃、厚阴影、999px 胶囊、中点拼接、眉标与 `transition: all`”等内部工具高频塑料味，本库盲测净提 `+4.0`。
+
 ---
 
 ## 做游戏（多引擎游戏开发、3D 角色管线与程序化像素）
 
-### 24. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
+### 25. `gamedev-skills/awesome-gamedev-agent-skills`（1.3 万+ Star）
 - **仓库地址**：https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 - **核心价值**：汇总 79 个经真实引擎验证的游戏开发 Skills 与路由器，覆盖 Godot、Unity、Unreal、Roblox、Three.js、Phaser、Bevy 等主流引擎，包含打击感（Juice）、像素规范、关卡与性能检查等实用模块。
 
-### 25. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
+### 26. `majidmanzarpour/threejs-game-skills`（3,400+ Star）
 - **仓库地址**：https://github.com/majidmanzarpour/threejs-game-skills
 - **核心价值**：面向 Codex、Claude Code、Antigravity 的 10 技能 Three.js 浏览器游戏开发套件（含 `threejs-game-director` 导演路由、AAA 视觉/VFX、音频与 QA 发布），自带确定性随机种子、测试钩子与 Playwright 自动化 Bot 试玩/视觉回归基线模板。
 
-### 26. `xikhar/pixelcore`（820+ Star，持续升温）
+### 27. `xikhar/pixelcore`（820+ Star，持续升温）
 - **仓库地址**：https://github.com/xikhar/pixelcore
 - **核心价值**：`@xikhar` 开源的零依赖 WebGL2 像素艺术游戏与动画 Agent Skill，内置 2D 延迟光照引擎与无头截帧检查脚本；摒弃静态精灵图，用景深平面 + 剪影/法线/材质 + 实时光照算子 + 色板吸附生成“活着”的像素游戏与无缝循环动画。
 
-### 27. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
+### 28. `MengTo/Skills`（9,800+ Star，含 40+ 游戏开发与设计工程 Skills）
 - **仓库地址**：https://github.com/MengTo/Skills
 - **核心价值**：设计师兼开发者 `@MengTo` 持续维护的跨 Agent 技能库（适配 Claude Code / Codex / Cursor），其中 `agent-skills/game-development` 目录包含 40 余个细分游戏开发 Skill，覆盖动作战斗状态机（`design-action-combat`）、游戏音频反馈（`build-game-audio-feedback`）、镜头控制、钓鱼/耕种/烹饪循环与 Web 游戏发布验收（`ship-web-games`）。
 
-### 28. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
+### 29. `StarKnightt/world-taste`（270+ Star，经本库 Benchmark PASS +2.0 验证）
 - **仓库地址**：https://github.com/StarKnightt/world-taste
 - **核心价值**：Prasenjit Nayak（`@prasenx`）面向 Three.js / React Three Fiber / WebGPU 开源的 3D 世界美术导演与浏览器视觉检查 Skill，覆盖单一光向定调、反塑料清单（禁用高环境光洗平、水面岸深、干湿粗糙度、前景锚点与纯净首帧）以及 Playwright 截图比对循环。
 
-### 29. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
+### 30. `HKUDS/Game-Anything`（8,000+ Star，经本库 Benchmark PASS +2.5 验证）
 - **仓库地址**：https://github.com/HKUDS/Game-Anything
 - **核心价值**：HKUDS 开源的浏览器可玩游戏构建与 Playwright 评测 Agent Harness（含 30+ 细分开发 Skill），其中 `ga-game-design`（玩法防退化六票否决门）与 `ga-camera-feel`（稳态 HUD 抗震隔离、四阶段核心动词反馈、表现层顿帧不吞输入缓冲与减弱动效降级）经本库实测显著拉开可玩成品感。
 
-### 30. `Donchitos/Claude-Code-Game-Studios`（4.3 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 31. `Donchitos/Claude-Code-Game-Studios`（4.3 万+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/Donchitos/Claude-Code-Game-Studios
 - **核心价值**：将编程 Agent 组织为完整独立游戏工作室的 49 角色 + 75 技能仓库，涵盖单次浏览器可玩原型（`/prototype` 禁 Emoji/色块剪影、`{value,min,max,step}` 集中配置表与固定步长仿真）、平衡审计（`/balance-check` 缺数据时强制 `NOT ASSESSED` 防假通过）与美术/音效/QA 验收。
 
-### 31. `openai/plugins`（`plugins/game-studio`，1.1 万+ Star，经本库 Benchmark PASS `+4.5` 验证）
+### 32. `openai/plugins`（`plugins/game-studio`，1.1 万+ Star，经本库 Benchmark PASS `+4.5` 验证）
 - **仓库地址**：https://github.com/openai/plugins/tree/main/plugins/game-studio
 - **核心价值**：OpenAI 官方开源的浏览器游戏开发插件套件（含 `web-game-foundations`、`game-ui-frontend`、`phaser-2d-game`、`three-webgl-game`、`game-playtest` 等 9 个专项 Skill），强约束模拟与渲染解耦、显式动作输入映射与弹窗门控、DOM 低干扰双簇 HUD 视场保护、可序列化纯 JSON 存档边界与自动化试玩验收。
 
-### 32. `htdt/godogen`（7,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 33. `htdt/godogen`（7,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/htdt/godogen
 - **核心价值**：覆盖 Godot 4、Bevy、Babylon.js、Three.js 与 DOM/HTML 的多引擎游戏开发与无头截帧录制 Skill 套件，其 `engine-guide` 精准沉淀各引擎「能编译但运行期静默失效」的工程暗坑（零 `innerHTML` 重绘、等宽禁 Emoji、墙钟防后台降频、手势解锁音频、Three.js `SRGBColorSpace` 与物理衰减等），本库盲测 `+3.5`。
 
-### 33. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
+### 34. `bakboem/ai-3d-character-pipeline`（X 179 赞 / 245 收藏）
 - **仓库地址**：https://github.com/bakboem/ai-3d-character-pipeline
 - **核心价值**：中文独立开发者 `@icebakbum` 从实机 WebGPU ARPG《千甲者》抽离开源的 Agent 通用 3D 角色管线（四视图出图 → Tripo Studio MCP → Blender 精修与 Meshopt 压制 → Mixamo 动作烘焙与 19 项修复工具），以「整身穿装建模 + 骨骼朝向 <0.5° 对齐」直出 ~1.1 MB 60fps 绑骨 GLB，彻底省掉传统分件换装刷权重穿模噩梦。
 
-### 34. `scenario-labs/skills`（5,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 35. `scenario-labs/skills`（5,700+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/scenario-labs/skills
 - **核心价值**：Scenario Labs（`@hervenivon`）开源的 MIT 许可多引擎与 3D/DCC 制作 Agent Skills 套件（覆盖 Godot、Unity、Unreal、Blender、Maya、ZBrush 等 180+ 生产技能），其 `scenario-godot-2d` 将 2D 跳跃物理手感沉淀为「瓦片跳高反解 + `+0.5*g*dt` 离散补偿 + 60Hz 整数 Tick 宽容窗口 + `moveToward` 零抖动减速 + 前瞻解耦相机」，本库盲测满分 `+3.5`。
+
+### 36. `Moh4696/open-3d-skills`（840+ Star，经本库 Benchmark PASS `+4.0` 验证）
+- **仓库地址**：https://github.com/Moh4696/open-3d-skills
+- **核心价值**：开源的纯代码交互式 3D 场景、爆炸图与镜头录制 Agent Skills 套件（MIT），其 `threejs-scene` 将建筑模型级实时 3D 场景沉淀为「真实米制常量 + `InstancedMesh` 合批与 `LatheGeometry` 车削 + 程序化天空 `PMREMGenerator` 环境反射 + 低仰角阴影/物理 `decay: 2`/零强度灯关闭 + 38° 长焦弧线运镜与减弱动效降级」，本库盲测满分 `+4.0`。
 
 ---
 
 ## 去 AI 味写作与角色人设
 
-### 35. `Eas00000n/persona-loop`（90+ Star）
+### 37. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。
 
-### 36. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
+### 38. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
 - **仓库地址**：https://github.com/zenstory-ai/oh-story-claudecode
 - **核心价值**：面向中文长短篇与网文连载的开源写作 Agent 技能包（适配 Claude Code / Codex），涵盖扫榜、拆文、大纲细纲、伏笔追踪与收尾去 AI 味；其核心 `story-deslop` 表达/用笔/局部因果三层去味法则（清辩证评述腔、砍三层同义复述、禁鸡汤尾与电报体）经本库中文冲突叙事实测净提 `+3.0`。
 
-### 37. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
+### 39. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
 - **仓库地址**：https://github.com/blader/humanizer
 - **核心价值**：基于维基百科 *Signs of AI writing* 沉淀的 v5 去 AI 味写作 Skill（MIT），将「直接引语与事实口径最高优先级保护」「作者风格样本只借语气不借经历」与「26 类高频 AI 句式与装饰性加粗清单清扫」结合，本库带样本中文改写实测净提 `+2.0`。

@@ -326,3 +326,24 @@
 - **为什么管用**：把“干净专业的前端基线”全部写成无歧义的 CSS/HTML 硬规范（仅 `transform/opacity`、`<= 200ms`、`100dvh`、固定 `z-index` 标尺、单强调色、空状态必给下一步动作、原生 `<dialog>` + 高危二次确认与内联报错），直接将裸模型常见演示页拉升至可上线工程水准。
 - **出处与参考**：Julien Thibeaut（`@ibelick`，`ibelick/ui-skills` 12,639+ Star，MIT：https://github.com/ibelick/ui-skills ，规则原文 `ibelick/skills/skills/baseline-ui/SKILL.md`：https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md ），经 X 热推 `@Dionisselamii`（371 赞 / 601 收藏：https://x.com/Dionisselamii/status/2135499108081074284 ）。
 - **Benchmark 实测（2026-12-24 PASS）**：盲评 `5.5 → 10.0`（**Δ = +4.5**），`transition: all`（`2→0`）与 `slopFlags`（`1→0`）清零，进度条用合成层 `transform: scaleX(...)` 取代重排 `width 0.25s`，全面补齐 `100dvh`、`prefers-reduced-motion`、`text-wrap: balance/pretty`、原生 `<dialog>` + 高危二次确认、内联 `role="alert"` 报错与空状态恢复动作，清零 `backdrop-filter` 与 `50px` 重阴影，拿下满分。详见 [实测报告](../benchmarks/reports/2026-12-24-visual-ibelick-baseline-ui.md)。
+
+
+---
+
+## 16. 业务后台与工具面板反 AI 塑料味操作契约（`LeoStehlik/no-slop-ui`：禁装饰 KPI/毛玻璃/胶囊/中点拼接）
+
+**适用场景**：构建或重构数据看板、批处理队列、审批表、内部运营后台等高频操作界面时，专治 AI 爱堆的“装饰性 KPI 卡片墙 + 毛玻璃弹窗 + 50px 厚阴影 + 全圆角胶囊 + 中点 `·` 拼接文案 + 卡片里塞静态硬编码副标题”。
+
+**直接复制（中文）**
+
+```text
+你正在构建一个面向真实操作者的业务工具面板。严格遵守以下反 AI 塑料味硬约束（No-Slop UI 契约）：
+1. 内容与核心动作优先：禁止在内部面板顶部塞 Hero 横幅或默认堆一排装饰性 KPI 统计卡；用清晰标题直指当前任务，删除所有装饰性副标题、重复总数、小号全大写眉标（如 <small>SECTION LABEL</small>）与空洞口号；绝不把设计说明或提示词碎片泄漏进界面文案。
+2. 信息排版克制：相关字段用留白、对齐或简短标签分组，数字使用等宽对齐（font-variant-numeric: tabular-nums）；新文案禁止滥用中点（·）和破折号（—）拼接，禁止用 ::before 伪元素画花哨发光状态点。
+3. 表面与组件禁令：禁用毛玻璃浮层（backdrop-filter）、渐变背景/渐变按钮/渐变边框、满屏全圆角胶囊按钮、20px 以上超大圆角、彩色发光（glow）与厚重阴影；卡片/面板圆角上限 8～12px、按钮 6～10px、用细 1px 边框与表面明暗分层，阴影不超过 `0 2px 8px rgba(0,0,0,0.08)`；单套无衬线字体不混排衬线；表单标签固定在输入框上方且使用清晰 `outline` 焦点环；顶部筛选标签用下划线或边框指示，不做滑动胶囊或位移动画。
+4. 动效克制与真实交互：动效仅限 100～200ms ease 的 opacity/color 过渡，严禁 `transition: all`、严禁弹跳/弹簧、严禁悬停放大卡片、严禁弹窗从 `scale(0)` 弹出或花哨滑入（居中淡入即可）；弹窗设置修改与筛选切换必须真实可操作并如实反馈状态，同时补齐筛选空态提示与移动端响应式断点。
+```
+
+- **为什么管用**：它不是泛泛聊“极简审美”，而是针对操作型业务后台列出了一份精确到像素与 CSS 属性的黑名单（圆角上限 6～12px、阴影上限 `0 2px 8px`、禁用毛玻璃/999px 胶囊/中点拼接/眉标、强制 `tabular-nums` 与下划线筛选标签、要求真实交互反馈与空态/响应式），直接把 AI 默认的深色卡片堆砌改造成高扫描效率的真实工具面板。
+- **出处与参考**：Leo Stehlik（`LeoStehlik/no-slop-ui` 302+ Star，MIT，v0.8.3：https://github.com/LeoStehlik/no-slop-ui ），经 X 三条高互动帖集中推荐：`@BenjaminUIX`（2,936 赞 / 5,043 收藏：https://x.com/BenjaminUIX/status/2135653447517016221 ）、`@stopslopai`（1,100 赞 / 1,892 收藏：https://x.com/stopslopai/status/2135757251591684431 ）与 `@Dionisselamii`（565 赞 / 932 收藏：https://x.com/Dionisselamii/status/2135781933888008267 ）。
+- **Benchmark 实测（2026-12-25 PASS）**：盲评 `5.5 → 9.5`（**Δ = +4.0**），`transition: all`（`1→0`）、重阴影（`2→0`）、`backdrop-filter`（有→无）、`999px` 胶囊（`3→0`）与中点 `·`（`6→0`）全面清零，升级为 6 列 CSS Grid 表格 + 全量 `tabular-nums` + 2px `:focus-visible` 焦点环 + 720px 响应式断点 + 完整队列操作与焦点还原闭环。详见 [实测报告](../benchmarks/reports/2026-12-25-visual-no-slop-ui-operational.md)。

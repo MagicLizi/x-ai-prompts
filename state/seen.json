@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-24T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-24T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-25T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-25T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -52,7 +52,13 @@
     "2135759551819383007",
     "2135499108081074284",
     "2135709250735501493",
-    "2135140759816847730"
+    "2135140759816847730",
+    "2135653447517016221",
+    "2135757251591684431",
+    "2135781933888008267",
+    "2136173697773789239",
+    "2136127439428542603",
+    "2135646072299241930"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -158,7 +164,16 @@
     "https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md",
     "https://x.com/shamimai1/status/2135709250735501493",
     "https://x.com/SeTi553191/status/2135140759816847730",
-    "https://github.com/blader/humanizer"
+    "https://github.com/blader/humanizer",
+    "https://x.com/BenjaminUIX/status/2135653447517016221",
+    "https://x.com/stopslopai/status/2135757251591684431",
+    "https://x.com/Dionisselamii/status/2135781933888008267",
+    "https://github.com/LeoStehlik/no-slop-ui",
+    "https://x.com/heynexushq/status/2136173697773789239",
+    "https://github.com/Moh4696/open-3d-skills",
+    "https://x.com/chiraagaarya/status/2136127439428542603",
+    "https://x.com/stephdreals/status/2135646072299241930",
+    "https://stephdrealss.github.io/Prompt-/"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -272,7 +287,13 @@
     "writing-blader-humanizer-v5",
     "repo-ponytail",
     "repo-ui-skills",
-    "repo-humanizer"
+    "repo-humanizer",
+    "visual-no-slop-ui-operational",
+    "gamedev-open-3d-skills-threejs",
+    "coding-chiraag-993-session-rules",
+    "writing-stephdreals-human-editor",
+    "repo-no-slop-ui",
+    "repo-open-3d-skills"
   ],
   "entries": [
     {
@@ -1724,6 +1745,86 @@
         "reportPath": "benchmarks/reports/2026-12-24-writing-blader-humanizer-v5.md",
         "shortSummary": "零漏事实拆掉加粗清单，短段直出真人更新口吻"
       }
+    },
+    {
+      "slug": "visual-no-slop-ui-operational",
+      "category": "visual",
+      "title": "业务后台与工具面板反 AI 塑料味操作契约（no-slop-ui）",
+      "author": "Leo Stehlik (LeoStehlik/no-slop-ui)",
+      "addedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/LeoStehlik/no-slop-ui",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-25",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9.5,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-25-visual-no-slop-ui-operational.md",
+        "shortSummary": "清零厚阴影毛玻璃中点，表格与焦环全齐"
+      }
+    },
+    {
+      "slug": "gamedev-open-3d-skills-threejs",
+      "category": "gamedev",
+      "title": "纯代码 Three.js 建筑级 3D 场景硬约束（open-3d-skills）",
+      "author": "Moh4696 (open-3d-skills)",
+      "addedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/Moh4696/open-3d-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-25",
+        "taskId": "gamedev-20261225-threejs-lighthouse",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 10,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-25-gamedev-open-3d-skills-threejs.md",
+        "shortSummary": "11组实例化+PMREM天空光+弧线运镜"
+      }
+    },
+    {
+      "slug": "coding-chiraag-993-session-rules",
+      "category": "coding",
+      "title": "993 条对话提炼的 Agent 交付与交接 6 条契约（@chiraagaarya）",
+      "author": "@chiraagaarya",
+      "addedAt": "2026-12-25",
+      "sourceUrl": "https://x.com/chiraagaarya/status/2136127439428542603",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-25",
+        "taskId": "coding-20261225-checkout-handoff",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 10,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-25-coding-chiraag-993-session-rules.md",
+        "shortSummary": "顶置跳过步骤+Done验收集+NOW交接"
+      }
+    },
+    {
+      "slug": "writing-stephdreals-human-editor",
+      "category": "writing",
+      "title": "去 AI 味编辑器硬约束与 [待补充] 占位法（@stephdreals）",
+      "author": "@stephdreals",
+      "addedAt": "2026-12-25",
+      "sourceUrl": "https://x.com/stephdreals/status/2135646072299241930",
+      "status": "rejected",
+      "benchmark": {
+        "verdict": "rejected",
+        "testedAt": "2026-12-25",
+        "taskId": "writing-20261225-ai-draft-edit",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 7,
+        "delta": 0,
+        "reportPath": "benchmarks/reports/2026-12-25-writing-stephdreals-human-editor.md",
+        "shortSummary": "去AI味有效但塞[待补充]与改动清单毁直发"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -1967,6 +2068,21 @@
       "reason": "X 473 赞 / 737 收藏热门宏口号实测打假：虽补齐子步进物理与 Web Audio 音效，但“扮演资深团队 + 加 UI/成长系统 + 绝不停留在原型”诱发 4.1× 篇幅膨胀，代码前硬塞 3,000 字文档违背直接输出要求，且强加全屏标题遮罩、关间商店与 localStorage 存档破坏“极简原型、打开就能玩”定位",
       "reportPath": "benchmarks/reports/2026-12-23-gamedev-realmarvelx-senior-team-macro.md",
       "shortSummary": "473赞宏口号致4×膨胀，硬塞商店毁极简"
+    },
+    {
+      "slug": "writing-stephdreals-human-editor",
+      "category": "writing",
+      "title": "去 AI 味编辑器硬约束与 [待补充] 占位法（@stephdreals）",
+      "author": "@stephdreals",
+      "testedAt": "2026-12-25",
+      "taskId": "writing-20261225-ai-draft-edit",
+      "mode": "direct",
+      "baselineScore": 7,
+      "treatmentScore": 7,
+      "delta": 0,
+      "reason": "拆散三连排比与压低均句长（45.0→30.0）去AI味有效（痛点+1.0、质感+0.5），但强塞3处[待补充]并追加293字改动清单令210字短帖涨至503字无法直发（完成-0.5、克制-1.0），净差归零",
+      "reportPath": "benchmarks/reports/2026-12-25-writing-stephdreals-human-editor.md",
+      "shortSummary": "去AI味有效但塞[待补充]与改动清单毁直发"
     }
   ],
   "watchlistEntries": [
