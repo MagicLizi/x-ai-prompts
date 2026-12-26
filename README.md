@@ -15,13 +15,13 @@
 | 分类 | 内容重点 | 入口 |
 | :--- | :--- | :--- |
 | **写代码（10 条 PASS）** | 设计树追问拷打（+5.5）、PR 审查契约与强制弃权条款（+4.0）、高杠杆工程术语硬约束（+3.5）、Anthropic REVIEW.md 审查契约（+3.5）、仓库规则审计与盲法消融（+2.5）、编程 Agent 验证闭环与防作弊 E2E 契约（+2.5）、AI 生成代码去 Slop 审计与修复契约（+2.5）、993 条对话提炼的交付与交接 6 条契约（+2.5）、Google 金鱼失忆技术方案盲审契约（+1.5）、懒惰资深工程师最小改动契约（+1.5） | [prompts/coding.md](prompts/coding.md) |
-| **做视觉（16 条 PASS）** | 封杀默认紫蓝模板（+5.0）、Google Gemini 前端设计硬约束（+5.0）、固定 16:9 舞台 HTML 演示文稿铁律（+5.0）、产品主图 UI 五大翻车禁区与裁切框景法则（+5.0）、UI 文案与装饰硬删铁律（+4.5）、反 AI 塑料味 UI 硬基线 / baseline-ui（+4.5）、业务后台反 AI 塑料味操作契约 / no-slop-ui（+4.0）、安静外壳 + 中文 CJK 反塑料味重绘（+3.5）、砍废话排版（+3.5）、产品域逆向意图工艺法（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、LottieFiles 动效编排铁律（+3.0）、Vercel Web 界面工程铁律（+2.5）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
-| **做游戏（14 条 PASS）** | OpenAI Game Studio 模拟渲染分层与视场保护（+4.5）、纯代码 Three.js 建筑级 3D 场景硬约束 / open-3d-skills（+4.0）、禁 Emoji 剪影与定步长原型铁律（+3.5）、Web/DOM 游戏静默失效排雷铁律（+3.5）、可量化 2D 物理手感与整数 Tick 宽容窗口契约（+3.5）、单文件游戏多视口防裁切（+2.5）、玩法防退化与四阶段反馈铁律（+2.5）、游戏原型内置实时参数调试台（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5）、GPT-Ada 五段式游戏构建与交付自检契约（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
-| **写作与人设（5 条 PASS）** | Vercel 技术文档去 AI 腔六大结构铁律（+4.5）、只读品味编辑与逐句违规定罪法（+4.0）、中文叙事三层去 AI 味法则（+3.0）、角色人设盲审自循环（+2.5）、Humanizer v5 声音保真与 AI 句式清理契约（+2.0） | [prompts/writing.md](prompts/writing.md) |
+| **做视觉（18 条 PASS）** | 封杀默认紫蓝模板（+5.0）、Google Gemini 前端设计硬约束（+5.0）、固定 16:9 舞台 HTML 演示文稿铁律（+5.0）、产品主图 UI 五大翻车禁区与裁切框景法则（+5.0）、UI 文案与装饰硬删铁律（+4.5）、反 AI 塑料味 UI 硬基线 / baseline-ui（+4.5）、8 步 UI 塑料感深度清除审计 / @Sujay__Raj（+4.0）、业务后台反 AI 塑料味操作契约 / no-slop-ui（+4.0）、安静外壳 + 中文 CJK 反塑料味重绘（+3.5）、砍废话排版（+3.5）、产品域逆向意图工艺法（+3.5）、反 AI 味三级门禁（+3.0）、LLM UI 坏味道防泄漏（+3.0）、LottieFiles 动效编排铁律（+3.0）、Vercel Web 界面工程铁律（+2.5）、6 大官方设计系统基准约束 / @RealMarvelX（+2.5）、减法与美术总监自审（+2.0）、界面微质感工程铁律（+2.0） | [prompts/visual.md](prompts/visual.md) |
+| **做游戏（15 条 PASS）** | OpenAI Game Studio 模拟渲染分层与视场保护（+4.5）、纯代码 Three.js 建筑级 3D 场景硬约束 / open-3d-skills（+4.0）、3D 场景与道具几何细化防塑料感 / game-model-detail（+3.5）、禁 Emoji 剪影与定步长原型铁律（+3.5）、Web/DOM 游戏静默失效排雷铁律（+3.5）、可量化 2D 物理手感与整数 Tick 宽容窗口契约（+3.5）、单文件游戏多视口防裁切（+2.5）、玩法防退化与四阶段反馈铁律（+2.5）、游戏原型内置实时参数调试台（+2.5）、街机级打击感 Juice（+2.0）、状态机动作战斗铁律（+2.0）、Three.js 3D 美术导演清单（+2.0）、先做核心玩具（+1.5）、像素整数锁格（+1.5）、GPT-Ada 五段式游戏构建与交付自检契约（+1.5） | [prompts/gamedev.md](prompts/gamedev.md) |
+| **写作与人设（6 条 PASS）** | Vercel 技术文档去 AI 腔六大结构铁律（+4.5）、只读品味编辑与逐句违规定罪法（+4.0）、中文防 AI 味与「不是 X 而是 Y」骨架清除 / anti-vibe-writing（+3.5）、中文叙事三层去 AI 味法则（+3.0）、角色人设盲审自循环（+2.5）、Humanizer v5 声音保真与 AI 句式清理契约（+2.0） | [prompts/writing.md](prompts/writing.md) |
 | **高星开源 Skill 仓** | 已核实可装的工程、设计、动效、游戏开发 Agent Skills 仓库 | [skills-and-repos.md](skills-and-repos.md) |
-| **Benchmark 总榜（78 组实测）** | 全量隔离 A/B 盲测跑分总表（45 PASS / 16 WATCHLIST / 17 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
+| **Benchmark 总榜（83 组实测）** | 全量隔离 A/B 盲测跑分总表（49 PASS / 17 WATCHLIST / 17 REJECTED） | [benchmarks/leaderboard.md](benchmarks/leaderboard.md) |
 | **打假 / 淘汰档案（17 条）** | 实测无效、天花板饱和或过度工程倒退的 X 热门提示词公开归档（全脱敏） | [benchmarks/rejected.md](benchmarks/rejected.md) |
-| **观望 / 受限档案（16 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
+| **观望 / 受限档案（17 条）** | 边际有效（+0.5~+1.0）或强依赖外部闭源视频/生图模型的记录 | [benchmarks/watchlist.md](benchmarks/watchlist.md) |
 
 ---
 
@@ -39,6 +39,7 @@
 
 ## 最近更新
 
+- **2026-12-26（每日巡检 + Benchmark 实测）** — 实测 5 条近 72 小时高信号候选：**4 条 PASS 正式收录**（`8 步 UI 塑料感深度清除审计 / @Sujay__Raj` **+4.0**、`3D 场景与道具几何细化防塑料感 / starwakelabs-sketch/game-model-detail` 满分 **+3.5**、`中文防 AI 味与「不是 X 而是 Y」骨架清除 / weijt606/anti-vibe-writing` **+3.5**、`6 大官方设计系统基准约束 / @RealMarvelX` **+2.5**）、**1 条 WATCHLIST 观望**（`taxueseek/plainspoken-writing` · `tech-anti-noise` 实测 **+1.0**，清零复述 JSDoc 且切分已改/待验，但裸模型基线已达 8.5）；新增 2 个经 PASS 验证的开源 Skill 仓 `starwakelabs-sketch/game-model-detail` 与 `weijt606/anti-vibe-writing`。详见 [daily-log/2026-12-26.md](daily-log/2026-12-26.md)。
 - **2026-12-25（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**3 条 PASS 正式收录**（`纯代码 Three.js 建筑级 3D 场景硬约束 / Moh4696/open-3d-skills` **+4.0**、`业务后台与工具面板反 AI 塑料味操作契约 / LeoStehlik/no-slop-ui` **+4.0**、`993 条对话提炼的 Agent 交付与交接 6 条契约 / @chiraagaarya` **+2.5**）、**1 条 REJECTED 打假淘汰**（X 55 赞 `@stephdreals` 去 AI 味编辑器硬约束实测 **+0.0**，拆散三连排比有效但硬塞 3 处 `[待补充]` 与 293 字改动说明破坏直接发布体验）；新增 2 个经 PASS 验证的开源 Skill 仓 `LeoStehlik/no-slop-ui` 与 `Moh4696/open-3d-skills`。详见 [daily-log/2026-12-25.md](daily-log/2026-12-25.md)。
 - **2026-12-24（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**4 条全线 PASS 正式收录**（`反 AI 塑料味 UI 硬基线 / ibelick/ui-skills · baseline-ui` **+4.5**、`Humanizer v5 声音保真与 AI 句式清理契约 / blader/humanizer` **+2.0**、`懒惰资深工程师最小改动契约 / DietrichGebert/ponytail` **+1.5**、`GPT-Ada 五段式游戏构建与交付自检契约 / @shamimai1` **+1.5**）；新增 3 个经 PASS 验证的高星开源 Skill 仓 `DietrichGebert/ponytail`、`ibelick/ui-skills` 与 `blader/humanizer`。详见 [daily-log/2026-12-24.md](daily-log/2026-12-24.md)。
 - **2026-12-23（每日巡检 + Benchmark 实测）** — 实测 4 条近 72 小时高信号候选：**3 条 PASS 正式收录**（`产品主图 UI 五大翻车禁区与裁切框景法则 / stageshow` **+5.0**、`PR 审查契约与强制弃权条款 / @crlaze` **+4.0**、`中文叙事三层去 AI 味法则 / oh-story-claudecode` **+3.0**）、**1 条 REJECTED 打假淘汰**（X 473 赞 / 737 收藏 `@RealMarvelX`「扮演资深游戏团队」一站式宏口号实测 **-1.0**，诱发 4.1× 篇幅膨胀并硬塞标题遮罩与商店存档破坏极简原型）；新增 2 个经 PASS 验证的高星开源 Skill 仓 `benjitaylor/skills` 与 `zenstory-ai/oh-story-claudecode`。详见 [daily-log/2026-12-23.md](daily-log/2026-12-23.md)。

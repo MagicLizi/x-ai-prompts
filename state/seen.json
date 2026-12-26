@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-25T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-25T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-26T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-26T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -58,7 +58,12 @@
     "2135781933888008267",
     "2136173697773789239",
     "2136127439428542603",
-    "2135646072299241930"
+    "2135646072299241930",
+    "2136269756206600463",
+    "2136447337807429837",
+    "2135717058427900143",
+    "2136062585925767267",
+    "2136611699642024275"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -173,7 +178,15 @@
     "https://github.com/Moh4696/open-3d-skills",
     "https://x.com/chiraagaarya/status/2136127439428542603",
     "https://x.com/stephdreals/status/2135646072299241930",
-    "https://stephdrealss.github.io/Prompt-/"
+    "https://stephdrealss.github.io/Prompt-/",
+    "https://x.com/web3xiaoyua/status/2136269756206600463",
+    "https://github.com/taxueseek/plainspoken-writing",
+    "https://x.com/Sujay__Raj/status/2136447337807429837",
+    "https://x.com/RealMarvelX/status/2135717058427900143",
+    "https://x.com/0xTanlang/status/2136062585925767267",
+    "https://github.com/starwakelabs-sketch/game-model-detail",
+    "https://x.com/Jicv0208/status/2136611699642024275",
+    "https://github.com/weijt606/anti-vibe-writing"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -293,7 +306,14 @@
     "coding-chiraag-993-session-rules",
     "writing-stephdreals-human-editor",
     "repo-no-slop-ui",
-    "repo-open-3d-skills"
+    "repo-open-3d-skills",
+    "coding-tech-anti-noise",
+    "visual-sujay-ui-slop-removal",
+    "visual-realmarvelx-6-design-systems",
+    "gamedev-game-model-detail",
+    "writing-anti-vibe-writing-zh",
+    "repo-game-model-detail",
+    "repo-anti-vibe-writing"
   ],
   "entries": [
     {
@@ -1825,6 +1845,106 @@
         "reportPath": "benchmarks/reports/2026-12-25-writing-stephdreals-human-editor.md",
         "shortSummary": "去AI味有效但塞[待补充]与改动清单毁直发"
       }
+    },
+    {
+      "slug": "visual-sujay-ui-slop-removal",
+      "category": "visual",
+      "title": "8 步 UI 塑料感深度清除审计（@Sujay__Raj）",
+      "author": "@Sujay__Raj",
+      "addedAt": "2026-12-26",
+      "sourceUrl": "https://x.com/Sujay__Raj/status/2136447337807429837",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-26",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9.5,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-26-visual-sujay-ui-slop-removal.md",
+        "shortSummary": "清零嵌套卡与全员徽章，切表补焦点闭环"
+      }
+    },
+    {
+      "slug": "gamedev-game-model-detail",
+      "category": "gamedev",
+      "title": "3D 场景与道具几何细化防塑料感（game-model-detail）",
+      "author": "@0xTanlang (starwakelabs-sketch/game-model-detail)",
+      "addedAt": "2026-12-26",
+      "sourceUrl": "https://github.com/starwakelabs-sketch/game-model-detail",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-26",
+        "taskId": "gamedev-20261226-3d-prop-detail",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 10,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-26-gamedev-game-model-detail.md",
+        "shortSummary": "破除贴图糊塑料，真出编织骨条与三态车辙"
+      }
+    },
+    {
+      "slug": "writing-anti-vibe-writing-zh",
+      "category": "writing",
+      "title": "中文防 AI 味与「不是 X 而是 Y」骨架清除（anti-vibe-writing）",
+      "author": "weijt606 (weijt606/anti-vibe-writing)",
+      "addedAt": "2026-12-26",
+      "sourceUrl": "https://github.com/weijt606/anti-vibe-writing",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-26",
+        "taskId": "writing-01-indie-devlog",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-26-writing-anti-vibe-writing-zh.md",
+        "shortSummary": "拔除「不是…就是」与营销腔，互动更真人"
+      }
+    },
+    {
+      "slug": "visual-realmarvelx-6-design-systems",
+      "category": "visual",
+      "title": "6 大官方设计系统基准约束（@RealMarvelX）",
+      "author": "@RealMarvelX",
+      "addedAt": "2026-12-26",
+      "sourceUrl": "https://x.com/RealMarvelX/status/2135717058427900143",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-26",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 8.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-26-visual-realmarvelx-6-design-systems.md",
+        "shortSummary": "锚定单刻度设计系统，换真交互与全套无障碍"
+      }
+    },
+    {
+      "slug": "coding-tech-anti-noise",
+      "category": "coding",
+      "title": "代码注释、PR 与技术文档极简降噪（tech-anti-noise）",
+      "author": "taxueseek (taxueseek/plainspoken-writing)",
+      "addedAt": "2026-12-26",
+      "sourceUrl": "https://github.com/taxueseek/plainspoken-writing",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-26",
+        "taskId": "coding-20261226-tech-noise",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 9.5,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-26-coding-tech-anti-noise.md",
+        "shortSummary": "清零复述JSDoc与补验边界，但基线已8.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -2315,6 +2435,21 @@
       "reason": "论文实测短规则单轮验证：双臂 node --test 均 6/6 通过且代码 Diff 完全一致（均仅 2 行最小改动），2026 裸模型单轮修 Bug 已达 9.5；该约束仅将非代码解释从 409 字精简至 264 字（+0.5），未达 +1.5 强门槛，更适合在多轮自主改大仓的 Agent 场景按模型单测后启用",
       "reportPath": "benchmarks/reports/2026-12-22-coding-swebench-minimal-change-oes.md",
       "shortSummary": "代码改动相同仅砍废话，单轮饱和+0.5"
+    },
+    {
+      "slug": "coding-tech-anti-noise",
+      "category": "coding",
+      "title": "代码注释、PR 与技术文档极简降噪（tech-anti-noise）",
+      "author": "taxueseek (taxueseek/plainspoken-writing)",
+      "testedAt": "2026-12-26",
+      "taskId": "coding-20261226-tech-noise",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 9.5,
+      "delta": 1,
+      "reason": "双臂 4/4 Node 单测全过且均保住唯一 WHY 注释；实验组将代码注释由 8 行压降至 1 行（彻底清零复述签名 JSDoc）并在 PR 描述中以 Why/What/Verify 切开「已完成 vs 待验证（未实际运行）」（痛点+质感 +1.5），但 2026 裸模型单轮清理已达 8.5，且部署步骤略预设 [待补] 环境变量/重启命令扣 -0.5，净差 +1.0 未达 +1.5 强门槛",
+      "reportPath": "benchmarks/reports/2026-12-26-coding-tech-anti-noise.md",
+      "shortSummary": "清零复述JSDoc与补验边界，但基线已8.5"
     }
   ]
 }

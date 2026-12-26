@@ -1,6 +1,6 @@
 # 高星开源 Agent Skills 仓库精选
 
-下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-25`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
+下面都是已核实真实存在、社区验证度极高的开源 Skill / 规则仓（最近核实日期：`2026-12-26`），可直接按需安装到 Claude Code、Codex、Cursor、Antigravity 等工具中，与本库提示词搭配使用。
 
 ---
 
@@ -160,18 +160,26 @@
 - **仓库地址**：https://github.com/Moh4696/open-3d-skills
 - **核心价值**：开源的纯代码交互式 3D 场景、爆炸图与镜头录制 Agent Skills 套件（MIT），其 `threejs-scene` 将建筑模型级实时 3D 场景沉淀为「真实米制常量 + `InstancedMesh` 合批与 `LatheGeometry` 车削 + 程序化天空 `PMREMGenerator` 环境反射 + 低仰角阴影/物理 `decay: 2`/零强度灯关闭 + 38° 长焦弧线运镜与减弱动效降级」，本库盲测满分 `+4.0`。
 
+### 37. `starwakelabs-sketch/game-model-detail`（46+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/starwakelabs-sketch/game-model-detail
+- **核心价值**：`@0xTanlang` 开源的 3D 游戏场景与道具几何细化 Skill（含 14 条分部位实操提示词，兼容 Blender / UE / Three.js），专治“贴图糊盒子与塑料反光”，将房屋门窗进深、车辙三态干湿铺石、交错编织藤筐、分片木桶与同机位灰模前后对照拆成可落地工序，本库盲测满分 `+3.5`。
+
 ---
 
 ## 去 AI 味写作与角色人设
 
-### 37. `Eas00000n/persona-loop`（90+ Star）
+### 38. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。
 
-### 38. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
+### 39. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
 - **仓库地址**：https://github.com/zenstory-ai/oh-story-claudecode
 - **核心价值**：面向中文长短篇与网文连载的开源写作 Agent 技能包（适配 Claude Code / Codex），涵盖扫榜、拆文、大纲细纲、伏笔追踪与收尾去 AI 味；其核心 `story-deslop` 表达/用笔/局部因果三层去味法则（清辩证评述腔、砍三层同义复述、禁鸡汤尾与电报体）经本库中文冲突叙事实测净提 `+3.0`。
 
-### 39. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
+### 40. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
 - **仓库地址**：https://github.com/blader/humanizer
 - **核心价值**：基于维基百科 *Signs of AI writing* 沉淀的 v5 去 AI 味写作 Skill（MIT），将「直接引语与事实口径最高优先级保护」「作者风格样本只借语气不借经历」与「26 类高频 AI 句式与装饰性加粗清单清扫」结合，本库带样本中文改写实测净提 `+2.0`。
+
+### 41. `weijt606/anti-vibe-writing`（143+ Star，经本库 Benchmark PASS `+3.5` 验证）
+- **仓库地址**：https://github.com/weijt606/anti-vibe-writing
+- **核心价值**：中英双语分开建模的去 AI 味编辑 Skill（MIT，含专门的中文 AI 味清单与前后基准），精准拔除中文高频对比骨架（“不是 X 而是 Y / 不是……就是……”）、三连排比、营销口号与模板收尾，把推广通稿压回真人社区口吻，本库盲测净提 `+3.5`。
