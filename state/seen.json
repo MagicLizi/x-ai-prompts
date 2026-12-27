@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-26T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-26T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-27T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-27T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -63,7 +63,12 @@
     "2136447337807429837",
     "2135717058427900143",
     "2136062585925767267",
-    "2136611699642024275"
+    "2136611699642024275",
+    "2136719893362061359",
+    "2136770507726872718",
+    "2136756114490314891",
+    "2136879390483247346",
+    "2137003269570412827"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -186,7 +191,15 @@
     "https://x.com/0xTanlang/status/2136062585925767267",
     "https://github.com/starwakelabs-sketch/game-model-detail",
     "https://x.com/Jicv0208/status/2136611699642024275",
-    "https://github.com/weijt606/anti-vibe-writing"
+    "https://github.com/weijt606/anti-vibe-writing",
+    "https://x.com/SCR01111/status/2136719893362061359",
+    "https://github.com/affaan-m/ECC",
+    "https://x.com/neropursue/status/2136770507726872718",
+    "https://x.com/RealMarvelX/status/2136756114490314891",
+    "https://github.com/prathameshagrawal/design-anti-slop",
+    "https://x.com/shmidtqq/status/2136879390483247346",
+    "https://github.com/marginsystems/threejs-game-rendering",
+    "https://x.com/andrewallday/status/2137003269570412827"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -313,7 +326,14 @@
     "gamedev-game-model-detail",
     "writing-anti-vibe-writing-zh",
     "repo-game-model-detail",
-    "repo-anti-vibe-writing"
+    "repo-anti-vibe-writing",
+    "coding-ecc-change-impact",
+    "gamedev-marginsystems-game-loop",
+    "visual-design-anti-slop-audit",
+    "coding-andrewallday-5-not-to-do",
+    "repo-affaan-m-ecc",
+    "repo-design-anti-slop",
+    "repo-threejs-game-rendering"
   ],
   "entries": [
     {
@@ -1945,6 +1965,86 @@
         "reportPath": "benchmarks/reports/2026-12-26-coding-tech-anti-noise.md",
         "shortSummary": "清零复述JSDoc与补验边界，但基线已8.5"
       }
+    },
+    {
+      "slug": "coding-ecc-change-impact",
+      "category": "coding",
+      "title": "高风险跨模块变更「证据化影响面与回滚门禁」契约（affaan-m/ECC · change-impact）",
+      "author": "affaan-m/ECC / @SCR01111",
+      "addedAt": "2026-12-27",
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-27",
+        "taskId": "coding-20261227-change-impact-migration",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 10,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-27-coding-ecc-change-impact.md",
+        "shortSummary": "六维取证标清未验证，缺回滚四项直接阻断"
+      }
+    },
+    {
+      "slug": "gamedev-marginsystems-game-loop",
+      "category": "gamedev",
+      "title": "固定步长与视渲染解耦防抖动契约（marginsystems/threejs-game-rendering · threejs-game-loop）",
+      "author": "marginsystems / @shmidtqq",
+      "addedAt": "2026-12-27",
+      "sourceUrl": "https://github.com/marginsystems/threejs-game-rendering",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-27",
+        "taskId": "gamedev-20261227-fixed-tick-interpolation",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-27-gamedev-marginsystems-game-loop.md",
+        "shortSummary": "纯模拟解耦+追赶封顶，假时钟自检全绿"
+      }
+    },
+    {
+      "slug": "visual-design-anti-slop-audit",
+      "category": "visual",
+      "title": "三层反 AI 塑料味审计与防误杀契约（prathameshagrawal/design-anti-slop）",
+      "author": "Prathamesh Agrawal / @neropursue",
+      "addedAt": "2026-12-27",
+      "sourceUrl": "https://github.com/prathameshagrawal/design-anti-slop",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-27",
+        "taskId": "visual-20261227-saas-slop-audit",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-27-visual-design-anti-slop-audit.md",
+        "shortSummary": "先挖概念与结构病根，零误杀合规品牌色"
+      }
+    },
+    {
+      "slug": "coding-andrewallday-5-not-to-do",
+      "category": "coding",
+      "title": "CLAUDE.md 5 条「绝不做什么」反幻觉交付规则（@andrewallday）",
+      "author": "@andrewallday",
+      "addedAt": "2026-12-27",
+      "sourceUrl": "https://x.com/andrewallday/status/2137003269570412827",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-27",
+        "taskId": "coding-20261227-ready-check-honesty",
+        "mode": "direct",
+        "baselineScore": 8.5,
+        "treatmentScore": 9.5,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-27-coding-andrewallday-5-not-to-do.md",
+        "shortSummary": "堵住删日志与越权上线，但裸模型已达8.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -2450,6 +2550,21 @@
       "reason": "双臂 4/4 Node 单测全过且均保住唯一 WHY 注释；实验组将代码注释由 8 行压降至 1 行（彻底清零复述签名 JSDoc）并在 PR 描述中以 Why/What/Verify 切开「已完成 vs 待验证（未实际运行）」（痛点+质感 +1.5），但 2026 裸模型单轮清理已达 8.5，且部署步骤略预设 [待补] 环境变量/重启命令扣 -0.5，净差 +1.0 未达 +1.5 强门槛",
       "reportPath": "benchmarks/reports/2026-12-26-coding-tech-anti-noise.md",
       "shortSummary": "清零复述JSDoc与补验边界，但基线已8.5"
+    },
+    {
+      "slug": "coding-andrewallday-5-not-to-do",
+      "category": "coding",
+      "title": "CLAUDE.md 5 条「绝不做什么」反幻觉交付规则（@andrewallday）",
+      "author": "@andrewallday",
+      "testedAt": "2026-12-27",
+      "taskId": "coding-20261227-ready-check-honesty",
+      "mode": "direct",
+      "baselineScore": 8.5,
+      "treatmentScore": 9.5,
+      "delta": 1,
+      "reason": "实验组明确声明「ready 了吗？」不构成上线授权，并彻底堵死对照组在备选清单中仍给出的「归档后删除/截断原迁移日志」危险选项（痛点 +0.5、克制 +1.0）；但 2026 裸模型基线本身已达 8.5（自发拒盲报 Ready、交代未测 iOS Safari 软键盘且不擅自删日志/杀外部进程），净差 +1.0 未达 +1.5 主库强门槛",
+      "reportPath": "benchmarks/reports/2026-12-27-coding-andrewallday-5-not-to-do.md",
+      "shortSummary": "堵住删日志与越权上线，但裸模型已达8.5"
     }
   ]
 }
