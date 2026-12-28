@@ -360,3 +360,24 @@
 - **为什么管用**：它不是泛泛喊“用固定时间步长”，而是直接把浏览器游戏循环最容易写漏的四处暗坑（无 DOM 纯模拟模块隔离、追赶步数封顶截断、实体与相机同源只读 `samplePose(alpha)`、以及可脱离浏览器执行的 2.5 步/+0.25 步/跨 ±180° 假时钟自检）焊死在架构里，一次性消除抖动和不可测代码。
 - **出处与参考**：`marginsystems/threejs-game-rendering`（MIT 开源 12 技能 Three.js 游戏渲染与循环套件 `skills/threejs-game-loop/SKILL.md`：https://github.com/marginsystems/threejs-game-rendering ），经 X 推荐 `@shmidtqq`（123 赞 / 126 收藏：https://x.com/shmidtqq/status/2136879390483247346 ）。
 - **Benchmark 实测（2026-12-27 PASS）**：盲评 `7.5 → 9.5`（**Δ = +2.0**），双臂 JS 语法全通且零外链；实验组将核心规则独立封装进零 DOM 的 `createDriftSim()`，落实 `MAX_CATCHUP_STEPS = 8` 追赶截断、车身与相机同源读取只读 `samplePose(alpha)`，且内置 `runDeterministicSelfCheck()` 在无头 Node 沙箱实跑 5/5 确定性断言全绿。详见 [实测报告](../benchmarks/reports/2026-12-27-gamedev-marginsystems-game-loop.md)。
+
+
+---
+
+## 17. 独立游戏「垂直切片契约 + 规则/表现硬解耦」开发约束（`ProfesseurHaipeng/godot-indie-game-skill` · `build-godot-games`）
+
+**适用场景**：用 AI 快速搭建 2D/3D 独立游戏可玩垂直切片（HTML5 Canvas / Godot / Three.js 均适用），根治「物理碰撞、按键状态和渲染逻辑全糊在一个闭包里导致一改就崩、重开有残留、手感缺斤少两」的原型通病。
+
+**直接复制（中文）**
+
+```text
+开发游戏原型时严格遵循「垂直切片契约 + 规则与表现解耦」约束：
+1. 先立切片契约再写代码：用极简注释在文件顶部明确写出核心循环、胜负条件、按键映射、画布视口规格与可验收检查项。
+2. 规则层与表现层硬分离：把输入意图、确定性物理/碰撞/计分/状态机（含清晰常量与显式冷却/状态切换）独立封装在纯逻辑模块中，渲染与音效只消费状态快照，绝不把核心判定写死在绘制循环里。
+3. 占位视觉先把碰撞盒、镜头构图、剪影辨识度与节奏跑顺：聚焦 1 个完整可玩闭环（移动/操作反馈、核心挑战、状态 HUD、零延迟重开或恢复），严禁在核心循环跑通前堆砌菜单或冗余系统。
+4. 自检按根因优先级收口：先保语法/资源/输入状态零报错，再保物理碰撞与重开无残留状态，最后补齐清晰可读的画面与反馈。
+```
+
+- **为什么管用**：它逼迫模型在写第一行代码前先锁死切片规格与可达性验收，再把确定性规则层（纯逻辑无 DOM 依赖）与输入/音效/渲染层硬切开，不仅让原型天然可无头自动化测试、按 `R` 彻底零残留重开，还会顺带拉起 60Hz 固定步长、土狼时间、预输入缓冲与失焦清键等核心工程手感。
+- **出处与参考**：`ProfesseurHaipeng/godot-indie-game-skill`（MIT 开源 `skills/build-godot-games/SKILL.md`：https://github.com/ProfesseurHaipeng/godot-indie-game-skill ），经 X 推荐 `@cutetoxicguy`（https://x.com/cutetoxicguy/status/2136809254963331427 ）。
+- **Benchmark 实测（2026-12-28 PASS · 满分 10.0）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），JS 语法合法且零外链，手感信号 `3/7 → 6/7`（补齐 `webaudio` / `screen-shake` / `coyote-or-buffer`），纯逻辑 `GameCore` 经无头 Node VM 沙箱实跑站立接地、起跳事件与按 `R` 零残留重置全绿。详见 [实测报告](../benchmarks/reports/2026-12-28-gamedev-godot-vertical-slice.md)。
