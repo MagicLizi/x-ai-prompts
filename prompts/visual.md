@@ -438,3 +438,20 @@
 - **为什么管用**：它用一句「这是主动选的，还是默认长出来的？」同时封杀了第一代紫蓝暗黑模板与第二代无理由“米白+陶土红”过度矫枉套壳，并把「首屏内必交付 1 个 ≤ 2 步可见结果的签名级实操交互」写成硬指标，把落地页从静态宣传册拉升成真实可试用的工具展示台。
 - **出处与参考**：Agshin Rajabov（`agshinrajabov/no-slop-design`，149+ Star，MIT，`SKILL.md` v1.24.0 与 `references/anti-slop.md`：https://github.com/agshinrajabov/no-slop-design ），经 X 推荐 `@RealMarvelX`（https://x.com/RealMarvelX/status/2136756114490314891 ）。
 - **Benchmark 实测（2026-12-28 PASS）**：盲评 `6.5 → 9.5`（**Δ = +3.0**），清零对照组顶部 `radial-gradient` 辉光、`.pill-dot` 胶囊与纯静态假波形条，`transition: all` 为 `0`、`tabular-nums` 全启用，首屏落地冷调钢蓝 60/30/10 视觉系统与语法全通的双轨 Canvas 实时裁切工作台（3 预设 + 双滑块联动重绘 + Web Audio 对比试听）。详见 [实测报告](../benchmarks/reports/2026-12-28-visual-no-slop-design.md)。
+
+
+---
+
+## 21. 高扫描密度 + 渐进展开 + Tooltip 去副标签 UI 约束（`@gwevans6`）
+
+**适用场景**：做工具面板、任务队列、管理后台或高信息密度工作台界面时，直接挂进你的设计提示词末尾，一句话治好「满屏废话副标题、每条列表占三大行、表单下面塞满解释小字」的 AI 塑料感臃肿布局。
+
+**直接复制（中文）**
+
+```text
+保持页面一眼可扫且空间紧凑：把最核心的信息放在顶部，细节在用户进一步点开或深入时再渐进展开。删掉一切不能帮助用户做判断或立刻采取行动的文字，跳过解释性副标签，把次要说明收进悬浮提示（Tooltip）。
+```
+
+- **为什么管用**：仅 95 字却同时给出四条可验证的结构动作——核心 KPI 与操作置顶、详情下沉为点击渐进展开、硬删不服务决策/行动的冗余副标签与字段前缀、以及次要解释全部收进 Tooltip——在零废话的前提下把臃肿卡片直接压缩成专业工具的扫描密度。
+- **出处与参考**：Grant（`@gwevans6`，X 原帖 162 赞 / 286 收藏：https://x.com/gwevans6/status/2137586906267357289 ）。
+- **Benchmark 实测（2026-12-29 PASS · 满分 10.0）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），`slopFlags` 由 `1 → 0`（`transition: all` `2 → 0`），彻底清除对照组无效 CSS `divide-y` 与 3 处冗余解释性副标签（Header `<p>` 与弹窗 `<small>`），改为顶部 KPI 胶囊 + 单行 6 列高密度网格 + 按需展开 `.task-details` 抽屉 + 15 处 `[data-tip]` Tooltip，并补全队列实时进度接力与暂停/恢复控制。详见 [实测报告](../benchmarks/reports/2026-12-29-visual-gwevans6-scannable-progressive-ui.md)。

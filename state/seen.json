@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-28T10:18:00+08:00",
-  "lastUpdatedAt": "2026-12-28T10:18:00+08:00",
+  "lastCheckedAt": "2026-12-29T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-29T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -71,7 +71,11 @@
     "2137003269570412827",
     "2136723307953262903",
     "2136809254963331427",
-    "2137163608085971010"
+    "2137163608085971010",
+    "2136982002243101156",
+    "2137586906267357289",
+    "2136802382898217418",
+    "2137541873451643010"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -207,7 +211,13 @@
     "https://github.com/agshinrajabov/no-slop-design",
     "https://github.com/ProfesseurHaipeng/godot-indie-game-skill",
     "https://x.com/cutetoxicguy/status/2136809254963331427",
-    "https://x.com/ai_suxiaole/status/2137163608085971010"
+    "https://x.com/ai_suxiaole/status/2137163608085971010",
+    "https://x.com/bcherny/status/2136982002243101156",
+    "https://x.com/gwevans6/status/2137586906267357289",
+    "https://x.com/bitmeowAI/status/2136802382898217418",
+    "https://github.com/patch-gg/pixelfx",
+    "https://x.com/TiagerBao/status/2137541873451643010",
+    "https://github.com/miqdadbadjuber/anti-slop"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -347,7 +357,12 @@
     "coding-addyosmani-prereview-brief",
     "writing-suxiaole-18rules-audit",
     "repo-no-slop-design",
-    "repo-godot-indie-game-skill"
+    "repo-godot-indie-game-skill",
+    "coding-bcherny-past-bugs-ci-guardrails",
+    "visual-gwevans6-scannable-progressive-ui",
+    "gamedev-pixelfx-procedural-vfx-craft",
+    "writing-antislop-copywriting-rules",
+    "repo-patch-gg-pixelfx"
   ],
   "entries": [
     {
@@ -2139,6 +2154,86 @@
         "reportPath": "benchmarks/reports/2026-12-28-writing-suxiaole-18rules-audit.md",
         "shortSummary": "均句长45.6→31.7清零既要又要与排比尾"
       }
+    },
+    {
+      "slug": "visual-gwevans6-scannable-progressive-ui",
+      "category": "visual",
+      "title": "高扫描密度 + 渐进展开 + Tooltip 去副标签 UI 约束",
+      "author": "@gwevans6",
+      "addedAt": "2026-12-29",
+      "sourceUrl": "https://x.com/gwevans6/status/2137586906267357289",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-29",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 10,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-29-visual-gwevans6-scannable-progressive-ui.md",
+        "shortSummary": "砍副标签转Tooltip与单行渐进展开"
+      }
+    },
+    {
+      "slug": "gamedev-pixelfx-procedural-vfx-craft",
+      "category": "gamedev",
+      "title": "纯代码像素风 VFX 与同拍打击感工艺约束（pixelfx）",
+      "author": "patch-gg/pixelfx",
+      "addedAt": "2026-12-29",
+      "sourceUrl": "https://github.com/patch-gg/pixelfx",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-29",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-29-gamedev-pixelfx-procedural-vfx-craft.md",
+        "shortSummary": "7/7手感全满，硬色板+同拍顿帧抖动"
+      }
+    },
+    {
+      "slug": "coding-bcherny-past-bugs-ci-guardrails",
+      "category": "coding",
+      "title": "老仓库「历史故障复盘 → 静态 CI 护栏」迭代加固提示词",
+      "author": "@bcherny",
+      "addedAt": "2026-12-29",
+      "sourceUrl": "https://x.com/bcherny/status/2136982002243101156",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-29",
+        "taskId": "coding-20261229-brownfield-guardrails",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 8.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-29-coding-bcherny-past-bugs-ci-guardrails.md",
+        "shortSummary": "历史故障转双向类型+防绕过CI护栏"
+      }
+    },
+    {
+      "slug": "writing-antislop-copywriting-rules",
+      "category": "writing",
+      "title": "Anti-Slop 文案反虚构与防过度消毒规则（anti-slop）",
+      "author": "miqdadbadjuber/anti-slop",
+      "addedAt": "2026-12-29",
+      "sourceUrl": "https://github.com/miqdadbadjuber/anti-slop",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-29",
+        "taskId": "writing-01-indie-devlog",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 9,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-29-writing-antislop-copywriting-rules.md",
+        "shortSummary": "严守事实防脑补，但短帖基线已8.0"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -2659,6 +2754,21 @@
       "reason": "实验组明确声明「ready 了吗？」不构成上线授权，并彻底堵死对照组在备选清单中仍给出的「归档后删除/截断原迁移日志」危险选项（痛点 +0.5、克制 +1.0）；但 2026 裸模型基线本身已达 8.5（自发拒盲报 Ready、交代未测 iOS Safari 软键盘且不擅自删日志/杀外部进程），净差 +1.0 未达 +1.5 主库强门槛",
       "reportPath": "benchmarks/reports/2026-12-27-coding-andrewallday-5-not-to-do.md",
       "shortSummary": "堵住删日志与越权上线，但裸模型已达8.5"
+    },
+    {
+      "slug": "writing-antislop-copywriting-rules",
+      "category": "writing",
+      "title": "Anti-Slop 文案反虚构与防过度消毒规则（anti-slop）",
+      "author": "miqdadbadjuber/anti-slop / @TiagerBao",
+      "testedAt": "2026-12-29",
+      "taskId": "writing-01-indie-devlog",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 9,
+      "delta": 1,
+      "reason": "12k+ Star 热门仓实测：双臂均 0 状语 0 AI 套话；实验组严守事实底线（避开对照组凭空增加的“打开就能用”承诺，无副作用 +0.5）且结尾真人交流感更自然（痛点 +0.5）；但 2026 裸模型短中文社区帖基线已达 8.0，净差 +1.0 未达 +1.5 主库强门槛",
+      "reportPath": "benchmarks/reports/2026-12-29-writing-antislop-copywriting-rules.md",
+      "shortSummary": "严守事实防脑补，但短帖基线已8.0"
     }
   ]
 }

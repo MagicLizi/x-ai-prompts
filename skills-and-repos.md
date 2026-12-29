@@ -184,22 +184,26 @@
 - **仓库地址**：https://github.com/ProfesseurHaipeng/godot-indie-game-skill
 - **核心价值**：面向独立游戏端到端制作的 Agent Skill（`build-godot-games`）与脚手架工具，核心强约束「先立垂直切片契约 → 规则层与表现层硬解耦 → 占位视觉验证碰撞/镜头/闭环 → 无头与渲染帧验收」，提炼的纯逻辑解耦约束在本库 2D 像素跳跃盲测中拿下满分 `+4.0`。
 
+### 43. `patch-gg/pixelfx`（14.4k+ Star，MIT，经本库 Benchmark PASS `+2.5` 验证）
+- **仓库地址**：https://github.com/patch-gg/pixelfx
+- **核心价值**：244 种纯代码像素风 VFX 特效库（火焰、爆炸、斩击、受击、拾取、状态与天气）及专属 Claude Code Skill（`skills/pixelfx/SKILL.md`），核心工艺包含颜色/发光双缓冲硬色阶、1-2 帧纯白爆发核心、`easeOutQuart/outExpo` 节奏、延迟次级粒子、零 `Math.random` 确定性随机与前摇/顿帧/震屏同常量绑定，提炼约束在本库 2D 像素跳跃盲测中 7/7 手感探针全满并净提 `+2.5`。
+
 ---
 
 ## 去 AI 味写作与角色人设
 
-### 43. `Eas00000n/persona-loop`（90+ Star）
+### 44. `Eas00000n/persona-loop`（90+ Star）
 - **仓库地址**：https://github.com/Eas00000n/persona-loop
 - **核心价值**：源自 X 实战角色账号 `@dafeifish` 二十余轮调优的 Agent Skill，用真正上线的模型批量生成上百条回复，交由看不到人设的独立评审 Agent 盲审，定位并删改诱发客服味、油腻腔与乱编事实的设定句，并用封存新场景做泛化验收。
 
-### 44. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
+### 45. `zenstory-ai/oh-story-claudecode`（9,600+ Star，经本库 Benchmark PASS `+3.0` 验证）
 - **仓库地址**：https://github.com/zenstory-ai/oh-story-claudecode
 - **核心价值**：面向中文长短篇与网文连载的开源写作 Agent 技能包（适配 Claude Code / Codex），涵盖扫榜、拆文、大纲细纲、伏笔追踪与收尾去 AI 味；其核心 `story-deslop` 表达/用笔/局部因果三层去味法则（清辩证评述腔、砍三层同义复述、禁鸡汤尾与电报体）经本库中文冲突叙事实测净提 `+3.0`。
 
-### 45. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
+### 46. `blader/humanizer`（8.3 万+ Star，经本库 Benchmark PASS `+2.0` 验证）
 - **仓库地址**：https://github.com/blader/humanizer
 - **核心价值**：基于维基百科 *Signs of AI writing* 沉淀的 v5 去 AI 味写作 Skill（MIT），将「直接引语与事实口径最高优先级保护」「作者风格样本只借语气不借经历」与「26 类高频 AI 句式与装饰性加粗清单清扫」结合，本库带样本中文改写实测净提 `+2.0`。
 
-### 46. `weijt606/anti-vibe-writing`（143+ Star，经本库 Benchmark PASS `+3.5` 验证）
+### 47. `weijt606/anti-vibe-writing`（143+ Star，经本库 Benchmark PASS `+3.5` 验证）
 - **仓库地址**：https://github.com/weijt606/anti-vibe-writing
 - **核心价值**：中英双语分开建模的去 AI 味编辑 Skill（MIT，含专门的中文 AI 味清单与前后基准），精准拔除中文高频对比骨架（“不是 X 而是 Y / 不是……就是……”）、三连排比、营销口号与模板收尾，把推广通稿压回真人社区口吻，本库盲测净提 `+3.5`。

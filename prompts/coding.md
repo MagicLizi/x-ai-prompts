@@ -306,3 +306,20 @@
 - **为什么管用**：它不是让 AI 泛泛写一份 PR 描述，而是直接把人类的 Review 注意力绑定到「回滚不可逆成本」和「隐含拍板问责」两个最高杠杆维度上，逼迫模型先交底最危险的改动、标红未运行项，并把保留旧怪癖或一步删列这类暗坑端到台面上。
 - **出处与参考**：Addy Osmani（`@addyosmani`，X 爆款长文 *How to hand Claude Code bigger work* 第 12 条，4,077 赞 / 10,842 收藏 / 82.2 万浏览：https://x.com/addyosmani/status/2136723307953262903 ）。
 - **Benchmark 实测（2026-12-28 PASS）**：盲评 `7.5 → 9.5`（**Δ = +2.0**），客套废话 `0 → 0`；开篇即按不可逆程度将 4 项改动严格分级（删列与历史账单重算 > 实时计费冲正窗口 > 只读报表 > UI 文案），未执行项显式标「未运行」，并单列 4 项擅自拍板的隐含决策供人工复核。详见 [实测报告](../benchmarks/reports/2026-12-28-coding-addyosmani-prereview-brief.md)。
+
+
+---
+
+## 13. 老仓库「历史故障复盘 → 静态 CI 护栏」迭代加固提示词（`@bcherny`）
+
+**适用场景**：刚把编程 Agent 放进多年历史老仓库（Brownfield Codebase）或接手故障频发的遗留服务时，别急着让它先写新功能——先让它复盘历史 Bug 与回归事故，把防线全部下沉为低脆性的类型系统、静态 Lint 与 CI 门禁。
+
+**直接复制（中文）**
+
+```text
+先复盘历史上的每一类 Bug 与回归事故，再补上原本就能拦住它们的 CI 护栏。优先选用类型约束和静态 Lint 规则这类简单、低脆性的防线，而不是脆弱的堆砌单测；确保每条规则稳健、不会随代码演进很快失效，持续迭代收紧护栏，直到能静态拦住 90% 以上的历史故障。
+```
+
+- **为什么管用**：它强迫模型把重心从「事后补脆弱 mock 单测」转向「编译期类型隔离 + 类型感知静态 Lint + 堵死 `as any` / 无理由 `eslint-disable` 逃生门」，不仅能直接消灭元/分混用、漏枚举、`forEach(async)` 等同类整批事故，还天然推动输出老仓库分步渐进落地方案与 CI 零警告门禁。
+- **出处与参考**：Boris Cherny（`@bcherny`，Claude Code 作者，X 原帖 1,916 赞 / 2,772 收藏：https://x.com/bcherny/status/2136982002243101156 ）。
+- **Benchmark 实测（2026-12-29 PASS）**：盲评 `6.5 → 8.5`（**Δ = +2.0**），客套废话 `0 → 0`；实验组输出「历史事故 → 根因 → 静态防线 → 静态拦截率」映射表，同时对 `Yuan` 与 `Cents` 建立 Branded Types（彻底堵住对照组 `Cents` 误入 `yuanToCents` 与拒负金额误杀退款的漏洞），显式封死 `no-explicit-any` / `@ts-ignore` / 无理由 `eslint-disable` 并补齐 GitHub Actions `tsc + eslint --max-warnings=0 + gitleaks` 门禁与目录 overrides。详见 [实测报告](../benchmarks/reports/2026-12-29-coding-bcherny-past-bugs-ci-guardrails.md)。

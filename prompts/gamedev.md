@@ -381,3 +381,23 @@
 - **为什么管用**：它逼迫模型在写第一行代码前先锁死切片规格与可达性验收，再把确定性规则层（纯逻辑无 DOM 依赖）与输入/音效/渲染层硬切开，不仅让原型天然可无头自动化测试、按 `R` 彻底零残留重开，还会顺带拉起 60Hz 固定步长、土狼时间、预输入缓冲与失焦清键等核心工程手感。
 - **出处与参考**：`ProfesseurHaipeng/godot-indie-game-skill`（MIT 开源 `skills/build-godot-games/SKILL.md`：https://github.com/ProfesseurHaipeng/godot-indie-game-skill ），经 X 推荐 `@cutetoxicguy`（https://x.com/cutetoxicguy/status/2136809254963331427 ）。
 - **Benchmark 实测（2026-12-28 PASS · 满分 10.0）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），JS 语法合法且零外链，手感信号 `3/7 → 6/7`（补齐 `webaudio` / `screen-shake` / `coyote-or-buffer`），纯逻辑 `GameCore` 经无头 Node VM 沙箱实跑站立接地、起跳事件与按 `R` 零残留重置全绿。详见 [实测报告](../benchmarks/reports/2026-12-28-gamedev-godot-vertical-slice.md)。
+
+
+---
+
+## 18. 纯代码像素风 VFX 与同拍打击感工艺约束（`patch-gg/pixelfx`）
+
+**适用场景**：做像素风 2D 动作/平台/肉鸽网页游戏或纯代码像素粒子特效时使用，专治「像素画里混入模糊抗锯齿与平滑渐变、粒子硬切消失、打击特效沦为孤立贴纸与音画错拍」的廉价质感。
+
+**直接复制（中文）**
+
+```text
+用纯代码做像素风游戏特效与打击反馈时，严格遵守像素 VFX 工艺约束：
+1. 锁死低分辨率像素缓冲与硬色阶（禁止平滑渐变或矢量模糊感），只把纯白留给最热核心 1～2 帧爆发闪白，主色用明暗分明的有限色板（高光左上、暗边右下），单次特效收尾必须自然缩小或抖动淡出，严禁硬切消失。
+2. 节奏用“快进慢出（easeOutQuart/outExpo）”，叠加次级粒子（火星、烟尘、碎屑）并给每颗粒子差异化尺寸、速度与延迟；严禁裸用 Math.random()，统一走可复现的确定性随机种子。
+3. 特效不能像孤立贴纸：命中动作必须配齐前摇（wind-up）、命中瞬间全员顿帧（hit-stop 冻结）、目标受击形变/闪白、衰减震屏与后摇恢复，所有命中时间点绑定同一常量，防止音画错拍。
+```
+
+- **为什么管用**：它把专业像素 VFX 动画师的隐性工艺拆成三条硬工程指标——硬色阶+1～2 帧纯白爆发+Bayer 抖动/缩粒收尾、快进慢出+延迟次级粒子+确定性随机种子、以及前摇/顿帧/闪白/震屏/音效同常量同拍绑定——直接把原本静音干瘪的方块粒子原型拉升到街机级像素质感。
+- **出处与参考**：`patch-gg/pixelfx`（14.4k+ Star，MIT，`skills/pixelfx/SKILL.md`：https://github.com/patch-gg/pixelfx ），经 X 推荐 `@bitmeowAI`（153 赞 / 297 收藏：https://x.com/bitmeowAI/status/2136802382898217418 ）。
+- **Benchmark 实测（2026-12-29 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法全通且零外链；手感硬探针由 `4/7` 拉满至 **`7/7` 全命中**（补齐 Web Audio、Hit-Stop 顿帧与衰减震屏），`Math.random()` 由 `4 → 0`（全面切换 Mulberry32 `SeededRNG`），落齐 320×180 离屏双缓冲、4×5 像素位图字、统一 `TIMING` 常量同拍音效与 2×2 Bayer 有序抖动粒子自然消散。详见 [实测报告](../benchmarks/reports/2026-12-29-gamedev-pixelfx-procedural-vfx-craft.md)。

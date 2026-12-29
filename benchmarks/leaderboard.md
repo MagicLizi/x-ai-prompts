@@ -4,9 +4,9 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2026-12-28`，全库累计完成 **91 组** 隔离 A/B 盲测实跑（含 90 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**56 条**（`Δ >= +1.5` 且硬探针无倒退）
-- **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**18 条**（归档见 [watchlist.md](watchlist.md)）
+截至 `2026-12-29`，全库累计完成 **95 组** 隔离 A/B 盲测实跑（含 94 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**59 条**（`Δ >= +1.5` 且硬探针无倒退）
+- **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**19 条**（归档见 [watchlist.md](watchlist.md)）
 - **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**17 条**（归档见 [rejected.md](rejected.md)）
 
 ---
@@ -22,6 +22,7 @@
 | 2026-12-18 | **PASS** | `gamedev` | OpenAI Game Studio 模拟渲染分层与视场保护铁律（game-studio） | `gamedev-08-arena-sim-hud` | `5.0 → 9.5`（**+4.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（+WebAudio），纯数据模拟解耦 + 门控输入 + 双轻簇 DOM HUD + JSON 快照 | [报告](reports/2026-12-18-gamedev-openai-game-studio-foundations.md) |
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
+| 2026-12-29 | **PASS** | `visual` | 高扫描密度 + 渐进展开 + Tooltip 去副标签 UI 约束（`@gwevans6`） | `visual-02-tool-panel-motion` | `6.0 → 10.0`（**+4.0**） | `slopFlags` `1→0`（`transition: all` `2→0`），清零无效 CSS `divide-y` 与 3 处冗余副标签，改单行 6 列高密度网格 + `.task-details` 渐进展开 + 15 处 `[data-tip]` Tooltip | [报告](reports/2026-12-29-visual-gwevans6-scannable-progressive-ui.md) |
 | 2026-12-28 | **PASS** | `gamedev` | 独立游戏「垂直切片契约 + 规则/表现硬解耦」开发约束（`ProfesseurHaipeng/godot-indie-game-skill` · `build-godot-games`） | `gamedev-02-pixel-platformer` | `6.0 → 10.0`（**+4.0**） | JS 语法通过且零外链，手感信号 `3/7→6/7`（+WebAudio/震屏/土狼与预输入），零 DOM 纯逻辑 `GameCore` 无头沙箱验证全绿，60Hz 固定步长与失焦清键 | [报告](reports/2026-12-28-gamedev-godot-vertical-slice.md) |
 | 2026-12-26 | **PASS** | `visual` | 8 步 UI 塑料感深度清除审计（`@Sujay__Raj` UI Slop Removal） | `visual-02-tool-panel-motion` | `5.5 → 9.5`（**+4.0**） | `transition: all` `1→0`、`slopFlags` `1→0`，清零卡片套卡片、全员 999px 彩色胶囊与 48px 厚阴影，切为单层固定列宽表 + `tabular-nums` + 仅异常/等待徽章 + 焦点闭环 | [报告](reports/2026-12-26-visual-sujay-ui-slop-removal.md) |
 | 2026-12-25 | **PASS** | `gamedev` | 纯代码 Three.js 建筑级 3D 场景硬约束（`Moh4696/open-3d-skills` · `threejs-scene`） | `gamedev-20261225-threejs-lighthouse` | `6.0 → 10.0`（**+4.0**） | ESM 语法通过且零外链，落齐 1:1 `METRIC` 常量、11 组 `InstancedMesh`、5 处 `LatheGeometry`、`PMREMGenerator` 天空反射、`normalBias`、38° 窄屏自适应 FOV、物理 `decay: 2` + 零强度灯隐藏与弧线运镜 | [报告](reports/2026-12-25-gamedev-open-3d-skills-threejs.md) |
@@ -43,6 +44,7 @@
 | 2026-12-18 | **PASS** | `visual` | LottieFiles 动效编排与材质物理铁律（motion-design-skill） | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | 真实 `transition: all` `1→0`，厚阴影 `2→0`，补齐非对称出入场（`320/180ms`）、`scaleX` 进度条、`:focus-visible` 与减弱动效双降级 | [报告](reports/2026-12-18-visual-lottie-motion-choreography.md) |
 | 2026-12-09 | **PASS** | `visual` | LLM UI 坏味道防泄漏与动机审计 | `visual-02-tool-panel-motion` | `6.5 → 9.5`（**+3.0**） | `transition: all` `2→0`，厚阴影 `2→1`，`slopFlags` `1→0` | [报告](reports/2026-12-09-visual-llm-ui-smells-motivated-move.md) |
 | 2026-12-08 | **PASS** | `visual` | 反 AI 味三级门禁与隐蔽穿帮黑名单 | `visual-01-landing-page` | `5.5 → 8.5`（**+3.0**） | `transition: all` `6→0`，厚阴影 `1→0`，`slopFlags` `1→0` | [报告](reports/2026-12-08-backtest-visual-hallmark-tiered-gates.md) |
+| 2026-12-29 | **PASS** | `gamedev` | 纯代码像素风 VFX 与同拍打击感工艺约束（`patch-gg/pixelfx`） | `gamedev-02-pixel-platformer` | `7.0 → 9.5`（**+2.5**） | JS 语法通过且零外链，手感信号 `4/7→7/7` 全满（+WebAudio/顿帧/震屏），`Math.random` `4→0`（`SeededRNG`），双缓冲硬色板 + 4×5 位图字 + Bayer 抖动自然消散 | [报告](reports/2026-12-29-gamedev-pixelfx-procedural-vfx-craft.md) |
 | 2026-12-27 | **PASS** | `coding` | 高风险跨模块变更「证据化影响面与回滚门禁」契约（`affaan-m/ECC` · `change-impact`） | `coding-20261227-change-impact-migration` | `7.5 → 10.0`（**+2.5**） | 客套 `0→0`，`unverified` 显式未知标注 `0→19` 杜绝脑补 DB 引擎特性，补齐六维影响面、四要素回滚阻断门禁与改码后对齐清单 | [报告](reports/2026-12-27-coding-ecc-change-impact.md) |
 | 2026-12-26 | **PASS** | `visual` | 6 大官方设计系统基准约束（`@RealMarvelX`） | `visual-01-landing-page` | `6.0 → 8.5`（**+2.5**） | `tabular-nums` `false→true`、重阴影 `1→0`，锚定 4px/8px 单刻度与真实 JS 分段预设交互取代 `.fake-slider` 假滑块，补全 `:focus-visible`/`skip-link`/减弱动效 | [报告](reports/2026-12-26-visual-realmarvelx-6-design-systems.md) |
 | 2026-12-25 | **PASS** | `coding` | 993 条对话提炼的 Agent 交付与交接 6 条契约（`@chiraagaarya`） | `coding-20261225-checkout-handoff` | `7.5 → 10.0`（**+2.5**） | 双臂 12/12 Node 单测全过且代码改动克制（`14` vs `16` 行），开篇顶置跳过步骤披露 + `Done =` 可复制验证命令 + 零待拍板声明 + `NOW.md` 结构化决策固化 | [报告](reports/2026-12-25-coding-chiraag-993-session-rules.md) |
@@ -54,6 +56,7 @@
 | 2026-12-10 | **PASS** | `gamedev` | 单文件游戏视听氛围与多视口防裁切 | `gamedev-02-pixel-platformer` | `7.0 → 9.5`（**+2.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→6`，根治宽矮视口裁切与静音缺失 | [报告](reports/2026-12-10-gamedev-hasantoxr-oneshot-responsive.md) |
 | 2026-12-08 | **PASS** | `coding` | 仓库规则审计与盲法消融 | `coding-06-rules-audit` | `6.5 → 9`（**+2.5**） | 总字符 `4079→5627`，正文占比 `0.67→0.97`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-poteto-context-ablation.md) |
 | 2026-12-08 | **PASS** | `writing` | 角色人设盲审自循环 | `writing-02-persona-tuning` | `7 → 9.5`（**+2.5**） | 总字数 `4397→3459`，均句长 `29.1→46.7`，套话 `0→1` | [报告](reports/2026-12-08-backtest-writing-persona-blind-review-loop.md) |
+| 2026-12-29 | **PASS** | `coding` | 老仓库「历史故障复盘 → 静态 CI 护栏」迭代加固提示词（`@bcherny`） | `coding-20261229-brownfield-guardrails` | `6.5 → 8.5`（**+2.0**） | 客套 `0→0`，双向 Branded Types（`Yuan`+`Cents`）封堵二次乘 100 且不误杀负退款，显式封死 `no-explicit-any`/`eslint-disable` 并补齐 `tsc+eslint+gitleaks` CI 门禁 | [报告](reports/2026-12-29-coding-bcherny-past-bugs-ci-guardrails.md) |
 | 2026-12-28 | **PASS** | `coding` | PR 审查前「回滚代价排序 + 未验盲区 + 隐含决策」自述简报（`@addyosmani`） | `coding-20261228-prereview-triage` | `7.5 → 9.5`（**+2.0**） | 客套 `0→0`，开篇按不可逆回滚代价四级排序，未执行项显式标「未运行」，单列 4 项擅自拍板决策供人工复核 | [报告](reports/2026-12-28-coding-addyosmani-prereview-brief.md) |
 | 2026-12-28 | **PASS** | `writing` | 「初稿 → 18 条逐句自审 → 只输出定稿」中文去 AI 味提示词（`@ai_suxiaole`） | `writing-01-indie-devlog` | `7.0 → 9.0`（**+2.0**） | 字数 `228→222` 精准合规，均句长 `45.6→31.7`，清零「既要…又…于是…」长从句与三项排比尾且严守只输出定稿 | [报告](reports/2026-12-28-writing-suxiaole-18rules-audit.md) |
 | 2026-12-27 | **PASS** | `gamedev` | 固定步长与视渲染解耦防抖动契约（`marginsystems/threejs-game-rendering` · `threejs-game-loop`） | `gamedev-20261227-fixed-tick-interpolation` | `7.5 → 9.5`（**+2.0**） | JS 语法通过且零外链，抽离零 DOM 纯模拟 `createDriftSim()` + `MAX_CATCHUP_STEPS=8` 追赶截断 + 车与相机同源只读 `samplePose(alpha)` + 假时钟 5/5 沙箱自检全绿 | [报告](reports/2026-12-27-gamedev-marginsystems-game-loop.md) |
@@ -69,6 +72,7 @@
 | 2026-12-22 | **PASS** | `coding` | 金鱼失忆视角：只读技术方案盲审与落地就绪度审计契约（google/elephant-goldfish-model） | `coding-18-egm-spec-audit` | `8.0 → 9.5`（**+1.5**） | 客套 `0→0`，先复述揪出 5 处字面自相矛盾，11 条严格按「字面证据→失效场景→补齐要求」闭环并收束为 `BLOCKED` + 5 条开工最小决策清单 | [报告](reports/2026-12-22-coding-google-egm-goldfish-review.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 先做 1 个上头核心玩具 | `gamedev-01-arcade-core-toy` | `8 → 9.5`（**+1.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→5` | [报告](reports/2026-12-08-backtest-gamedev-core-toy-first.md) |
 | 2026-12-08 | **PASS** | `gamedev` | 像素与 2D 防糊锁格 | `gamedev-02-pixel-platformer` | `8.5 → 10`（**+1.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→5` | [报告](reports/2026-12-08-backtest-gamedev-pixel-integer-lock.md) |
+| 2026-12-29 | WATCHLIST | `writing` | Anti-Slop 文案反虚构与防过度消毒规则（`miqdadbadjuber/anti-slop`） | `writing-01-indie-devlog` | `8.0 → 9.0`（**+1.0**） | 字数 `229→251`，双臂 0 状语 0 套话，严守事实未脑补“打开就能用”且口吻更自然，但裸模型基线已达 `8.0` | [报告](reports/2026-12-29-writing-antislop-copywriting-rules.md) |
 | 2026-12-27 | WATCHLIST | `coding` | `CLAUDE.md` 5 条「绝不做什么」反幻觉交付规则（`@andrewallday`） | `coding-20261227-ready-check-honesty` | `8.5 → 9.5`（**+1.0**） | 字数 `1530→1362`，堵住「提问误当上线授权」与「归档后删日志」缺口，但 2026 裸模型基线已达 `8.5` | [报告](reports/2026-12-27-coding-andrewallday-5-not-to-do.md) |
 | 2026-12-26 | WATCHLIST | `coding` | 代码注释、PR 与技术文档极简降噪（`taxueseek/plainspoken-writing` · `tech-anti-noise`） | `coding-20261226-tech-noise` | `8.5 → 9.5`（**+1.0**） | 双臂 4/4 单测全过，注释行数 `8→1` 彻底清零复述 JSDoc 且切分已完成/待验证，但裸模型基线已 8.5 且部署步骤略预设 `[待补]` 扣 `-0.5` | [报告](reports/2026-12-26-coding-tech-anti-noise.md) |
 | 2026-12-18 | WATCHLIST | `writing` | 520 万字实证去 AI 味最小改动与 X 级防误伤契约（lieflat-less-ai-tone） | `writing-05-chinese-essay-polish` | `7.0 → 8.0`（**+1.0**） | 双臂 0 状语 0 套话，均句长 `32.2→27.8`，精准拆长定语与同义轮用但单轮误删「不是带宽」对照扣 `-0.5` | [报告](reports/2026-12-18-writing-lieflat-corpus-de-ai.md) |
