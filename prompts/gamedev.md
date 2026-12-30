@@ -401,3 +401,24 @@
 - **为什么管用**：它把专业像素 VFX 动画师的隐性工艺拆成三条硬工程指标——硬色阶+1～2 帧纯白爆发+Bayer 抖动/缩粒收尾、快进慢出+延迟次级粒子+确定性随机种子、以及前摇/顿帧/闪白/震屏/音效同常量同拍绑定——直接把原本静音干瘪的方块粒子原型拉升到街机级像素质感。
 - **出处与参考**：`patch-gg/pixelfx`（14.4k+ Star，MIT，`skills/pixelfx/SKILL.md`：https://github.com/patch-gg/pixelfx ），经 X 推荐 `@bitmeowAI`（153 赞 / 297 收藏：https://x.com/bitmeowAI/status/2136802382898217418 ）。
 - **Benchmark 实测（2026-12-29 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），JS 语法全通且零外链；手感硬探针由 `4/7` 拉满至 **`7/7` 全命中**（补齐 Web Audio、Hit-Stop 顿帧与衰减震屏），`Math.random()` 由 `4 → 0`（全面切换 Mulberry32 `SeededRNG`），落齐 320×180 离屏双缓冲、4×5 像素位图字、统一 `TIMING` 常量同拍音效与 2×2 Bayer 有序抖动粒子自然消散。详见 [实测报告](../benchmarks/reports/2026-12-29-gamedev-pixelfx-procedural-vfx-craft.md)。
+
+
+---
+
+## 19. 玩法闭环优先 + 单事件音画同步 + 干净重试约束（`@renproton`）
+
+**适用场景**：用 AI 打造 2D Canvas 或 3D Three.js 独立浏览器游戏原型时使用，一次性根治「只有开局和死掉没有明确胜利态、音画特效各写各的、按重试后残留旧计时器或卡死方向键、切窗口缩放后碰撞错位」的常见工程翻车。
+
+**直接复制（中文）**
+
+```text
+开发这个游戏原型时，严格遵循以下工程与手感约束：
+1. 玩法闭环优先于装饰：先用简洁几何把完整状态机（待开局 click-to-start 解锁音频 → 游玩 → 胜/负明确视觉区分 → 一键干净重试）与核心手感度跑通，再补层次感与粒子，严禁先堆花哨装饰。
+2. 单事件源同步驱动多通道反馈：击碎砖块/受击/通关等关键节点由单一事件触发，同时驱动粒子、镜头反馈与程序化音频；重击或高潮前短暂压低背景音做听觉反差，避免音画各跑各的。
+3. 干净重试与防残留：重试（Retry）必须彻底清零所有计时器、粒子、状态标志、连击与关卡对象，严防重复触发事件、卡死按键或旧计时器串扰；窗口 resize 后画面与碰撞仍稳定。
+4. 确定性步长与无障碍降级：使用固定物理仿真步长（fixed timestep）与可复现随机种子（seeded RNG），且检测 `prefers-reduced-motion` 自动关闭剧烈震屏；玩家卡壳或发呆时给出简短提示。
+```
+
+- **为什么管用**：它把独立游戏从“能动的小 Demo”拉升到“可交付可玩原型”的四根支柱写成了硬约束——四态明确闭环与点击解锁音频、单事件总线同步驱动粒子/镜头/背景音频压低（Ducking）、彻底清零的干净重试与失焦防卡键、以及固定物理步长 + 确定性种子 + `prefers-reduced-motion` 降级。
+- **出处与参考**：`@renproton`（X 原帖 359 赞 / 438 收藏：https://x.com/renproton/status/2137218262504972557 与 `BACKTRACK` 六步 Master Prompt 回复：https://x.com/renproton/status/2137218266959581484 ）。
+- **Benchmark 实测（2026-12-30 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），双臂 JS 语法合法且零外链；实验组补齐 `READY / PLAYING / WIN / LOSE` 四态清晰卡片与零残留 `resetGame`，通过 `emitGameEvent` 单事件总线同步调度粒子、衰减震屏、微缩放脉冲与 Web Audio 背景压低（Ducking），并完整落齐 `120Hz` 固定步长累加器、Mulberry32 确定性种子、`resize` 映射、失焦清键防卡死、卡关柔和提示与 `prefers-reduced-motion` 降级。详见 [实测报告](../benchmarks/reports/2026-12-30-gamedev-renproton-loop-sync-retry.md)。

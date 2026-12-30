@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-29T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-29T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-30T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-30T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -75,7 +75,13 @@
     "2136982002243101156",
     "2137586906267357289",
     "2136802382898217418",
-    "2137541873451643010"
+    "2137541873451643010",
+    "2137950900497072557",
+    "2138002615732490294",
+    "2137218262504972557",
+    "2137218266959581484",
+    "2136923689232855137",
+    "2137371707623231783"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -217,7 +223,15 @@
     "https://x.com/bitmeowAI/status/2136802382898217418",
     "https://github.com/patch-gg/pixelfx",
     "https://x.com/TiagerBao/status/2137541873451643010",
-    "https://github.com/miqdadbadjuber/anti-slop"
+    "https://github.com/miqdadbadjuber/anti-slop",
+    "https://x.com/Sujay__Raj/status/2137950900497072557",
+    "https://x.com/beautysheep1/status/2138002615732490294",
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "https://github.com/mblode/agent-skills",
+    "https://x.com/renproton/status/2137218262504972557",
+    "https://x.com/renproton/status/2137218266959581484",
+    "https://x.com/trq212/status/2136923689232855137",
+    "https://x.com/guanmo_ai/status/2137371707623231783"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -362,7 +376,13 @@
     "visual-gwevans6-scannable-progressive-ui",
     "gamedev-pixelfx-procedural-vfx-craft",
     "writing-antislop-copywriting-rules",
-    "repo-patch-gg-pixelfx"
+    "repo-patch-gg-pixelfx",
+    "visual-ui-ux-pro-max-priority-rules",
+    "coding-mblode-test-audit-pruning",
+    "gamedev-renproton-loop-sync-retry",
+    "visual-trq212-taste-decision-log",
+    "repo-ui-ux-pro-max-skill",
+    "repo-mblode-agent-skills"
   ],
   "entries": [
     {
@@ -2233,6 +2253,86 @@
         "delta": 1,
         "reportPath": "benchmarks/reports/2026-12-29-writing-antislop-copywriting-rules.md",
         "shortSummary": "严守事实防脑补，但短帖基线已8.0"
+      }
+    },
+    {
+      "slug": "visual-ui-ux-pro-max-priority-rules",
+      "category": "visual",
+      "title": "10 维优先级 UI/UX 硬约束（ui-ux-pro-max）",
+      "author": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-30",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9.5,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-30-visual-ui-ux-pro-max-priority-rules.md",
+        "shortSummary": "焦点环与44px触控全落地，零布局动画"
+      }
+    },
+    {
+      "slug": "coding-mblode-test-audit-pruning",
+      "category": "coding",
+      "title": "AI 冗余测试审计与契约保留门槛（test-audit）",
+      "author": "mblode/agent-skills",
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://github.com/mblode/agent-skills",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-30",
+        "taskId": "coding-20261230-test-audit-pruning",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 10,
+        "delta": 3,
+        "reportPath": "benchmarks/reports/2026-12-30-coding-mblode-test-audit-pruning.md",
+        "shortSummary": "修掉skip真Bug，迁移错位测试不误删"
+      }
+    },
+    {
+      "slug": "gamedev-renproton-loop-sync-retry",
+      "category": "gamedev",
+      "title": "玩法闭环+单事件音画同步+干净重试（@renproton）",
+      "author": "@renproton",
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://x.com/renproton/status/2137218262504972557",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-30",
+        "taskId": "gamedev-01-arcade-core-toy",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2026-12-30-gamedev-renproton-loop-sync-retry.md",
+        "shortSummary": "四态闭环+单事件音画同步+固定步长重开"
+      }
+    },
+    {
+      "slug": "visual-trq212-taste-decision-log",
+      "category": "visual",
+      "title": "隐含审美决策追踪反 Slop（@trq212）",
+      "author": "Thariq (@trq212)",
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://x.com/trq212/status/2136923689232855137",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-30",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 6,
+        "treatmentScore": 7.5,
+        "delta": 1.5,
+        "reportPath": "benchmarks/reports/2026-12-30-visual-trq212-taste-decision-log.md",
+        "shortSummary": "追问隐含审美决策跳出模板，附备选取舍"
       }
     }
   ],

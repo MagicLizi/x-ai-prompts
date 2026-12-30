@@ -323,3 +323,27 @@
 - **为什么管用**：它强迫模型把重心从「事后补脆弱 mock 单测」转向「编译期类型隔离 + 类型感知静态 Lint + 堵死 `as any` / 无理由 `eslint-disable` 逃生门」，不仅能直接消灭元/分混用、漏枚举、`forEach(async)` 等同类整批事故，还天然推动输出老仓库分步渐进落地方案与 CI 零警告门禁。
 - **出处与参考**：Boris Cherny（`@bcherny`，Claude Code 作者，X 原帖 1,916 赞 / 2,772 收藏：https://x.com/bcherny/status/2136982002243101156 ）。
 - **Benchmark 实测（2026-12-29 PASS）**：盲评 `6.5 → 8.5`（**Δ = +2.0**），客套废话 `0 → 0`；实验组输出「历史事故 → 根因 → 静态防线 → 静态拦截率」映射表，同时对 `Yuan` 与 `Cents` 建立 Branded Types（彻底堵住对照组 `Cents` 误入 `yuanToCents` 与拒负金额误杀退款的漏洞），显式封死 `no-explicit-any` / `@ts-ignore` / 无理由 `eslint-disable` 并补齐 GitHub Actions `tsc + eslint --max-warnings=0 + gitleaks` 门禁与目录 overrides。详见 [实测报告](../benchmarks/reports/2026-12-29-coding-bcherny-past-bugs-ci-guardrails.md)。
+
+
+---
+
+## 14. AI 冗余测试审计与契约保留门槛（`mblode/agent-skills` · `test-audit`）
+
+**适用场景**：AI 编程 Agent 长期写代码后，测试套件膨胀出一堆「重算源码公式、grep 变量名、自导自演 Mock、只为托住测试专用导出」的垃圾用例时使用。专治普通清理提示词「见 `test.skip` 就删失败断言掩盖真 Bug、见错位测试就删导致契约裸奔」的两大高危暗坑。
+
+**直接复制（中文）**
+
+```text
+审计并精简测试套件时，严格遵循以下「测试价值与契约保留门槛」：
+1. 按类识别低价值测试：删除重算源码公式的同义反复测试、靠源码字符串/正则 grep 绑死变量名的脆弱测试、Mock 自己实现被测逻辑的自导自演测试、重复覆盖同一边界的冗余用例，以及只为托住测试专用导出/内部封装的测试。
+2. 联动清理生产口子：删除只测内部细节的用例时，同步移除生产代码中「除了测试外零调用方」的 `_internal` 测试专用导出或封装。
+3. 区分「错位测试」与「跳过测试（skip）」——绝不随手删：
+   - 错位测试（放错归属文件但本身覆盖独立契约）应标明归属迁移，不算删除指标；
+   - 被 `skip` 的测试严禁见了就删：必须先取消跳过并核查它在当前源码下是否会失败——若失败则视为真实产品 Bug，先修生产代码再保留该回归测试。
+4. 契约保留门槛：凡独立守护公开 API 边界、默认值契约、安全/精度不变量或真实回归路径的测试必须保留。
+5. 每条删除/保留/迁移/修复决策都要给出证据清单：测试名、它实际能拦什么故障（或为何拦不住）、是否有更强保留测试已覆盖、以及解锁清理的生产死代码。
+```
+
+- **为什么管用**：它把“删废测试”拆成可执行的工程底线——不仅清掉自证公式、源码正则 grep 与 `_internal` 测试口子，还强制「先放开 `skip` 验真假 Bug 再决定去留」与「错位测试迁移而非删除」，彻底避免清理测试反把线上漏洞扫进地毯下面。
+- **出处与参考**：`mblode/agent-skills`（279+ Star，MIT，`skills/test-audit/SKILL.md`：https://github.com/mblode/agent-skills ），经 X 推荐 `@beautysheep1`（https://x.com/beautysheep1/status/2138002615732490294 ）。
+- **Benchmark 实测（2026-12-30 PASS · 满分 10.0）**：盲评 `7.0 → 10.0`（**Δ = +3.0**），双臂清理后均通过 `node --test`（`3/3`）并移除 `_internalNormalizeCents` 测试口子；实测真实负百分比优惠券（`-20%`）时，对照组因删掉 `T6` 失败断言导致线上仍算出 `discount: -10, total: 60`（变相涨价）且误删错位测试 `T8` 令 `formatSlug` 裸奔；实验组揪出并修复下限钳位 Bug（`discount: 0, total: 50`）、保留完整回归测试并迁出 `slug.test.mjs`，附逐条证据台账拿下满分。详见 [实测报告](../benchmarks/reports/2026-12-30-coding-mblode-test-audit-pruning.md)。

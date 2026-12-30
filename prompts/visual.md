@@ -455,3 +455,41 @@
 - **为什么管用**：仅 95 字却同时给出四条可验证的结构动作——核心 KPI 与操作置顶、详情下沉为点击渐进展开、硬删不服务决策/行动的冗余副标签与字段前缀、以及次要解释全部收进 Tooltip——在零废话的前提下把臃肿卡片直接压缩成专业工具的扫描密度。
 - **出处与参考**：Grant（`@gwevans6`，X 原帖 162 赞 / 286 收藏：https://x.com/gwevans6/status/2137586906267357289 ）。
 - **Benchmark 实测（2026-12-29 PASS · 满分 10.0）**：盲评 `6.0 → 10.0`（**Δ = +4.0**），`slopFlags` 由 `1 → 0`（`transition: all` `2 → 0`），彻底清除对照组无效 CSS `divide-y` 与 3 处冗余解释性副标签（Header `<p>` 与弹窗 `<small>`），改为顶部 KPI 胶囊 + 单行 6 列高密度网格 + 按需展开 `.task-details` 抽屉 + 15 处 `[data-tip]` Tooltip，并补全队列实时进度接力与暂停/恢复控制。详见 [实测报告](../benchmarks/reports/2026-12-29-visual-gwevans6-scannable-progressive-ui.md)。
+
+
+---
+
+## 22. 10 维优先级 UI/UX 硬约束（`nextlevelbuilder/ui-ux-pro-max-skill`）
+
+**适用场景**：构建或评审生产级工具面板、表单弹窗、跨端 Web 界面时，一次性堵住 AI 裸写前端最常见的 4 类工程通病：用 `outline: none` 吞掉键盘焦点、按钮小于 44px、用 `transition: all` 与 `width` 布局动画拖垮渲染、以及把全部高级设置摊在一屏表单里。
+
+**直接复制（中文）**
+
+```text
+在实现界面时，严格按以下优先级落实 UI/UX 硬约束：
+1. 无障碍（最高优先级）：正文对比度 >= 4.5:1；所有可交互元素必须保留清晰可见的 2–4px 键盘焦点环（禁止 `outline: none` 吞掉焦点）；纯图标按钮必带 `aria-label`；禁止仅靠颜色传递状态（必须配文字或图标）；弹窗必须提供明确关闭按钮与 Esc 键退出路径；严格支持 `@media (prefers-reduced-motion: reduce)` 降级动画。
+2. 触控与交互：关键可点击目标不小于 44×44px、间距 >= 8px；禁止仅依赖 hover 才暴露核心操作；状态切换不做 0ms 生硬瞬变，但严禁使用 `transition: all`。
+3. 排版、色彩与图标：用语义化 CSS 变量而非组件内散落裸 hex；正文基准 >= 16px、行高 1.5；数字列使用 `tabular-nums`；禁止用 Emoji 充当 UI 图标（统一用简洁内联 SVG，装饰性 SVG 加 `aria-hidden="true"`）；拒绝灰底灰字和固定死宽导致的横向滚动。
+4. 动效与表单反馈：按交互语境区分时长（仅动画 `transform`/`opacity`，禁止动画 `width`/`height`）；弹窗与表单控件使用显式 `<label for>` 而非仅靠 placeholder，采用渐进披露避免一次堆砌全部选项。
+```
+
+- **为什么管用**：它不是泛泛给 AI 讲美学理念，而是把最影响真实可用性的四级优先级（无障碍焦点环/对比度/减弱动效 → 44px 触控与非 hover 交互 → 语义变量与内联 SVG → 合成层 `transform` 动效与表单渐进披露）压缩为可直接核验的硬检查清单。
+- **出处与参考**：`nextlevelbuilder/ui-ux-pro-max-skill`（175.8k+ Star，MIT，`.claude/skills/ui-ux-pro-max/SKILL.md` 与 `references/quick-reference.md`：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ），经 X 推荐 `@Sujay__Raj`（https://x.com/Sujay__Raj/status/2137950900497072557 ）与 `@beautysheep1`（https://x.com/beautysheep1/status/2138002615732490294 ）。
+- **Benchmark 实测（2026-12-30 PASS）**：盲评 `5.5 → 9.5`（**Δ = +4.0**），清零对照组真实 `transition: all`（`1→0`）、`outline: none`、非法 CSS `divide-y` 与 `width` 布局动画，全面落地 `3px :focus-visible` 焦点环、`>= 44×44px` 触控热区、8 枚内联 SVG、合成层 `transform: scaleX()` 进度条、弹窗动态 Tab 焦点陷阱、`prefers-reduced-motion` 降级与有损/无损比特率渐进披露。详见 [实测报告](../benchmarks/reports/2026-12-30-visual-ui-ux-pro-max-priority-rules.md)。
+
+
+---
+
+## 23. 隐含审美决策追踪反 Slop 提示词（`@trq212`）
+
+**适用场景**：当你不想写几百字硬编码 UI 黑名单、但又想让 AI 跳出默认暗黑/紫蓝 SaaS 模板，并把所有“它替你偷偷做的设计选择”摆到台面上方便下一轮快速纠偏时，直接把这两句话粘到需求末尾（尤其适合多轮设计迭代）。
+
+**直接复制（中文）**
+
+```text
+在实现这个需求时，请持续记录你遇到的、我的提示词里没有明确指定的审美和设计决策。最后把这些决策清单输出给我，并附上你为每一项考虑过的其他备选方案及取舍理由。
+```
+
+- **为什么管用**：它用「必须向人类交代为何放弃备选方案」的元认知压力倒逼模型在生成代码前就主动审视默认套路——无需罗列禁用色板，就能把默认暗黑居中 SaaS 模板拉回贴合产品意象的原创视觉方向，同时在文末留下可直接定向改稿的决策目录（注：若需纯代码零正文流水线，建议放在交互式首轮设计阶段使用）。
+- **出处与参考**：Thariq（`@trq212`，前 Anthropic / 现 OpenAI 工程师，X 爆款原帖 23,582 赞 / 33,605 收藏：https://x.com/trq212/status/2136923689232855137 ），中文圈转述 `@guanmo_ai`（https://x.com/guanmo_ai/status/2137371707623231783 ）。
+- **Benchmark 实测（2026-12-30 PASS）**：盲评 `6.0 → 7.5`（**Δ = +1.5**），重阴影由 `1 → 0`、`usesTabularNums` 由 `false → true`、`transition: all` 由 `2 → 1`；即便纯代码单轮评审因文末 8 条决策清单扣掉 `0.5` 克制度，痛点改善仍净提 `+1.5`——主动放弃对照组暗黑居中双按钮 SaaS 模板，转向暖石纸色精密量具美学、顶部时间标尺与 45° 斜线静音裁切区。详见 [实测报告](../benchmarks/reports/2026-12-30-visual-trq212-taste-decision-log.md)。
