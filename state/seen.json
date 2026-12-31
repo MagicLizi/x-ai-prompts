@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-30T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-30T10:15:00+08:00",
+  "lastCheckedAt": "2026-12-31T10:15:00+08:00",
+  "lastUpdatedAt": "2026-12-31T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -81,7 +81,11 @@
     "2137218262504972557",
     "2137218266959581484",
     "2136923689232855137",
-    "2137371707623231783"
+    "2137371707623231783",
+    "2138221838258037065",
+    "2138373309263647096",
+    "2138359839491580193",
+    "2138280188718829928"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -231,7 +235,14 @@
     "https://x.com/renproton/status/2137218262504972557",
     "https://x.com/renproton/status/2137218266959581484",
     "https://x.com/trq212/status/2136923689232855137",
-    "https://x.com/guanmo_ai/status/2137371707623231783"
+    "https://x.com/guanmo_ai/status/2137371707623231783",
+    "https://x.com/Devanshhh_21/status/2138221838258037065",
+    "https://github.com/flohoeller/affectui",
+    "https://x.com/techiee0suw/status/2138373309263647096",
+    "https://github.com/DeadInternetStudios/wet-pixels",
+    "https://x.com/TokenGremlin/status/2138359839491580193",
+    "https://x.com/LycorisX666/status/2138280188718829928",
+    "https://github.com/frankchu91/elemental-agent-skills"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -382,7 +393,13 @@
     "gamedev-renproton-loop-sync-retry",
     "visual-trq212-taste-decision-log",
     "repo-ui-ux-pro-max-skill",
-    "repo-mblode-agent-skills"
+    "repo-mblode-agent-skills",
+    "visual-affectui-quiet-agent-ui",
+    "gamedev-wet-pixels-lighting-discipline",
+    "gamedev-tokengremlin-3d-polish-stack",
+    "coding-elemental-empirical-falsify",
+    "repo-flohoeller-affectui",
+    "repo-wet-pixels"
   ],
   "entries": [
     {
@@ -2334,6 +2351,86 @@
         "reportPath": "benchmarks/reports/2026-12-30-visual-trq212-taste-decision-log.md",
         "shortSummary": "追问隐含审美决策跳出模板，附备选取舍"
       }
+    },
+    {
+      "slug": "visual-affectui-quiet-agent-ui",
+      "category": "visual",
+      "title": "AI 产品与工具面板克制规范（flohoeller/affectui）",
+      "author": "flohoeller/affectui / @Devanshhh_21",
+      "addedAt": "2026-12-31",
+      "sourceUrl": "https://github.com/flohoeller/affectui",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-31",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9.5,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2026-12-31-visual-affectui-quiet-agent-ui.md",
+        "shortSummary": "清零脉冲与跳动，静音灰阶配原位决策留痕"
+      }
+    },
+    {
+      "slug": "gamedev-wet-pixels-lighting-discipline",
+      "category": "gamedev",
+      "title": "像素风 2D 精灵与动态光照锁格纪律（wet-pixels）",
+      "author": "DeadInternetStudios/wet-pixels / @techiee0suw",
+      "addedAt": "2026-12-31",
+      "sourceUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-31",
+        "taskId": "gamedev-02-pixel-platformer",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 10,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2026-12-31-gamedev-wet-pixels-lighting-discipline.md",
+        "shortSummary": "整数缩放+点阵字+贴地影与抖动光晕拿满分"
+      }
+    },
+    {
+      "slug": "gamedev-tokengremlin-3d-polish-stack",
+      "category": "gamedev",
+      "title": "3D 浏览器游戏高质感渲染与打磨约束（@TokenGremlin）",
+      "author": "@TokenGremlin",
+      "addedAt": "2026-12-31",
+      "sourceUrl": "https://x.com/TokenGremlin/status/2138359839491580193",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2026-12-31",
+        "taskId": "gamedev-20261231-threejs-3d-arena",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2026-12-31-gamedev-tokengremlin-3d-polish-stack.md",
+        "shortSummary": "多通道PBR+环境反射+合批与3D空间音效"
+      }
+    },
+    {
+      "slug": "coding-elemental-empirical-falsify",
+      "category": "coding",
+      "title": "三步实证证伪闭环（elemental-agent-skills）",
+      "author": "frankchu91 / @LycorisX666",
+      "addedAt": "2026-12-31",
+      "sourceUrl": "https://github.com/frankchu91/elemental-agent-skills",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2026-12-31",
+        "taskId": "coding-20261231-feature-proposal-eval",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 8.5,
+        "delta": 1,
+        "reportPath": "benchmarks/reports/2026-12-31-coding-elemental-empirical-falsify.md",
+        "shortSummary": "量化门槛闭环强，但裸模型基线已达7.5"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -2869,6 +2966,21 @@
       "reason": "12k+ Star 热门仓实测：双臂均 0 状语 0 AI 套话；实验组严守事实底线（避开对照组凭空增加的“打开就能用”承诺，无副作用 +0.5）且结尾真人交流感更自然（痛点 +0.5）；但 2026 裸模型短中文社区帖基线已达 8.0，净差 +1.0 未达 +1.5 主库强门槛",
       "reportPath": "benchmarks/reports/2026-12-29-writing-antislop-copywriting-rules.md",
       "shortSummary": "严守事实防脑补，但短帖基线已8.0"
+    },
+    {
+      "slug": "coding-elemental-empirical-falsify",
+      "category": "coding",
+      "title": "三步实证证伪闭环（elemental-agent-skills）",
+      "author": "frankchu91 / @LycorisX666",
+      "testedAt": "2026-12-31",
+      "taskId": "coding-20261231-feature-proposal-eval",
+      "mode": "direct",
+      "baselineScore": 7.5,
+      "treatmentScore": 8.5,
+      "delta": 1,
+      "reason": "痛点维度拉出 +1.5（补齐 4 类缺失基线/护栏、设计 ≤0.5 人日证伪实验并写死四选一量化裁决表），但 2026 裸模型基线已达 7.5 且常规调优与沟通话术更饱满，原则排斥段落略显重复扣 -0.5，净差 +1.0 归入观望",
+      "reportPath": "benchmarks/reports/2026-12-31-coding-elemental-empirical-falsify.md",
+      "shortSummary": "量化门槛闭环强，但裸模型基线已达7.5"
     }
   ]
 }

@@ -422,3 +422,44 @@
 - **为什么管用**：它把独立游戏从“能动的小 Demo”拉升到“可交付可玩原型”的四根支柱写成了硬约束——四态明确闭环与点击解锁音频、单事件总线同步驱动粒子/镜头/背景音频压低（Ducking）、彻底清零的干净重试与失焦防卡键、以及固定物理步长 + 确定性种子 + `prefers-reduced-motion` 降级。
 - **出处与参考**：`@renproton`（X 原帖 359 赞 / 438 收藏：https://x.com/renproton/status/2137218262504972557 与 `BACKTRACK` 六步 Master Prompt 回复：https://x.com/renproton/status/2137218266959581484 ）。
 - **Benchmark 实测（2026-12-30 PASS）**：盲评 `7.0 → 9.5`（**Δ = +2.5**），双臂 JS 语法合法且零外链；实验组补齐 `READY / PLAYING / WIN / LOSE` 四态清晰卡片与零残留 `resetGame`，通过 `emitGameEvent` 单事件总线同步调度粒子、衰减震屏、微缩放脉冲与 Web Audio 背景压低（Ducking），并完整落齐 `120Hz` 固定步长累加器、Mulberry32 确定性种子、`resize` 映射、失焦清键防卡死、卡关柔和提示与 `prefers-reduced-motion` 降级。详见 [实测报告](../benchmarks/reports/2026-12-30-gamedev-renproton-loop-sync-retry.md)。
+
+
+---
+
+## 20. 像素风 2D 精灵与动态光照锁格纪律（`DeadInternetStudios/wet-pixels`）
+
+**适用场景**：用 HTML5 Canvas / Godot / Phaser 制作 2D 像素风平台跳跃、动作或俯视角像素游戏时，根治「像素画布被小数 CSS 拉伸畸变、HUD 字体用 `fillText` 发糊、角色浮空没贴地感、以及用大坨半透明径向渐变圆斑冒充火把光照」四大像素穿帮。
+
+**直接复制（中文）**
+
+```text
+制作 2D 像素游戏画面、动画与光影时，严格遵守以下工程纪律：
+1. 原生像素网格与脚底基准锁死：明确锁定低分辨率逻辑像素画布、角色占格高度、统一脚底接触线（pivot / floor line），所有放大仅用整数倍缩放且关闭线性插值模糊（imageSmoothingEnabled = false 与 CSS image-rendering: pixelated）；特效、拖尾或装饰绝不偏移角色脚底碰撞基线。
+2. 阶梯明暗与接触影可读性优先：先做好有限调色板明暗阶梯（palette ramps）与实心剪影对比，再碰发光效果；为角色与金币绘制贴地接触阴影（ground contact shadow）与受光面/背光面像素色阶，避免用大面积糊状半透明径向渐变圆斑冒充光照，确保在暗部与亮部背景下角色剪影始终一眼可读。
+3. 整格像素位移与清晰手感：角色移动、浮动金币、草木/火光等环境微动渲染时全部对齐到整数像素坐标，绝不做亚像素模糊抖动；同时补齐土狼时间（Coyote Time）、跳跃预输入（Jump Buffer）与顶部可调手感常量，按 R 零延迟重开。
+```
+
+- **为什么管用**：它把资深像素美术与引擎工程的暗规则（严格整数倍缩放、统一脚底接触线防动画漂移、1px 实心轮廓 + 有限色板明暗阶梯、贴地接触影与棋盘有序抖动光晕取代模糊圆斑）写成可直接验收的硬条款，直接倒逼出连 HUD 字体都自研点阵字库的满分像素成品。
+- **出处与参考**：`DeadInternetStudios/wet-pixels`（2,103★，MIT，`skills/pixel/SKILL.md`：https://github.com/DeadInternetStudios/wet-pixels ），经 X 推荐 `@techiee0suw`（https://x.com/techiee0suw/status/2138373309263647096 ）。
+- **Benchmark 实测（2026-12-31 PASS · 满分 10.0）**：盲评 `6.5 → 10.0`（**Δ = +3.5**），JS 语法全通且零外链；以 `Math.floor` 严格整数倍缩放取代小数 CSS 拉伸，内置 `3×5` 纯点阵字库彻底清零 `ctx.fillText` 糊字，脚底基准锁死并实时投射角色/金币贴地接触影，配 1px 轮廓描边、阶梯明暗、棋盘有序抖动火把光晕、60Hz 固定步长与失焦清键。详见 [实测报告](../benchmarks/reports/2026-12-31-gamedev-wet-pixels-lighting-discipline.md)。
+
+
+---
+
+## 21. 3D 浏览器游戏高质感渲染与打磨约束（`@TokenGremlin`）
+
+**适用场景**：用 Three.js / Babylon.js / WebGPU 制作单文件或原型级 3D 浏览器游戏时，一次性告别「纯色塑料方块 + 裸平行光无环境反射 + 击中直接隐藏扣分 + 平面无空间感音效」的廉价手游感。
+
+**直接复制（中文）**
+
+```text
+构建 3D 网页游戏原型时，禁止交付“纯色塑料方块 + 裸平行光 + 静音扣分”的廉价半成品，必须落实以下硬约束：
+1. 程序化 PBR 材质与磨损细节：用 Canvas 动态生成带噪点、边缘磨损、污渍与粗糙度变化的 albedo/roughness/bump 纹理，让石材、金属与能量体呈现明显质感差异，绝不让所有表面像纯色塑料。
+2. 电影级光照与色彩管理：开启物理灯光、阴影映射（接触阴影）、环境光遮蔽/半球补光、场景雾效（FogExp2）与 ACESFilmicToneMapping 色调映射，让第一帧就具备明确景深与氛围层次。
+3. 真实物理碎裂与打击反馈：击中目标不能只是把方块隐藏扣分，必须按物理支撑与初速度把柱体拆分为多块带重力与反弹的碎片飞散，配合短促顿帧或屏幕微震反馈。
+4. 性能与空间音效：重复几何体优先使用 InstancedMesh 或共享几何体/材质以稳住 60 FPS；内置 Web Audio API 实时合成带随机音高变化和距离衰减的空间音效（发射、击碎、重开）。
+```
+
+- **为什么管用**：它精准点破 AI 做 3D 网页游戏最容易偷懒的四个维度——单通道颜色贴图无粗糙/凹凸/环境反射、无合批与对象复用、击碎敷衍、以及无空间化与随机变调音频——实战中可直接拉出多通道程序化 PBR + `PMREMGenerator` 环境反射 + `InstancedMesh` + HRTF 3D 空间音效的完整架构（提示：若兼顾低端机首帧速度，可附一句“程序化纹理分辨率控制在 256×256 以内”）。
+- **出处与参考**：`@TokenGremlin`（X 爆款原帖 631 赞 / 1,109 收藏 / 39,014 浏览：https://x.com/TokenGremlin/status/2138359839491580193 ）。
+- **Benchmark 实测（2026-12-31 PASS）**：盲评 `7.0 → 9.0`（**Δ = +2.0**），ESM 语法经 `node --check` 零报错且零外链，手感信号 `1→4`（+hitstop/震屏/常量）；落齐 5 套可平铺 fBm 多通道 PBR（albedo+roughness+bump+emissive）、`PMREMGenerator` 环境反射、3 组 `InstancedMesh` 合批、三类材质 16 块物理碎片跨 6 岛弹跳与 HRTF 3D 空间音效。详见 [实测报告](../benchmarks/reports/2026-12-31-gamedev-tokengremlin-3d-polish-stack.md)。
