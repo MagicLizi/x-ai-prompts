@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2026-12-31T10:15:00+08:00",
-  "lastUpdatedAt": "2026-12-31T10:15:00+08:00",
+  "lastCheckedAt": "2027-01-01T10:15:00+08:00",
+  "lastUpdatedAt": "2027-01-01T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -85,7 +85,11 @@
     "2138221838258037065",
     "2138373309263647096",
     "2138359839491580193",
-    "2138280188718829928"
+    "2138280188718829928",
+    "2137970784836497725",
+    "2137911043787468819",
+    "2138717784775225413",
+    "2137948576051339771"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -242,7 +246,14 @@
     "https://github.com/DeadInternetStudios/wet-pixels",
     "https://x.com/TokenGremlin/status/2138359839491580193",
     "https://x.com/LycorisX666/status/2138280188718829928",
-    "https://github.com/frankchu91/elemental-agent-skills"
+    "https://github.com/frankchu91/elemental-agent-skills",
+    "https://x.com/janm_uiux/status/2137970784836497725",
+    "https://x.com/jasteinerman/status/2137911043787468819",
+    "https://x.com/Thom_Wolf/status/2138717784775225413",
+    "https://github.com/huggingface/open-defense",
+    "https://x.com/EdgeFillAI/status/2137948576051339771",
+    "https://github.com/anthropics/knowledge-work-plugins",
+    "https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/code-review/SKILL.md"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -399,7 +410,12 @@
     "gamedev-tokengremlin-3d-polish-stack",
     "coding-elemental-empirical-falsify",
     "repo-flohoeller-affectui",
-    "repo-wet-pixels"
+    "repo-wet-pixels",
+    "visual-janm-6step-unslop-ui",
+    "gamedev-jasteinerman-nested-loops",
+    "coding-hf-open-defense-audit",
+    "coding-anthropic-kwp-code-review",
+    "repo-huggingface-open-defense"
   ],
   "entries": [
     {
@@ -2431,6 +2447,86 @@
         "reportPath": "benchmarks/reports/2026-12-31-coding-elemental-empirical-falsify.md",
         "shortSummary": "量化门槛闭环强，但裸模型基线已达7.5"
       }
+    },
+    {
+      "slug": "visual-janm-6step-unslop-ui",
+      "category": "visual",
+      "title": "UI 反 AI 味 6 步重构法则（@janm_uiux）",
+      "author": "@janm_uiux",
+      "addedAt": "2027-01-01",
+      "sourceUrl": "https://x.com/janm_uiux/status/2137970784836497725",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-01",
+        "taskId": "visual-02-tool-panel-motion",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 10,
+        "delta": 3.5,
+        "reportPath": "benchmarks/reports/2027-01-01-visual-janm-6step-unslop-ui.md",
+        "shortSummary": "6步清零厚阴影与误过渡，网格触控全达标"
+      }
+    },
+    {
+      "slug": "coding-hf-open-defense-audit",
+      "category": "coding",
+      "title": "只读两阶段防注入零明文安全审计（open-defense）",
+      "author": "@Thom_Wolf / huggingface/open-defense",
+      "addedAt": "2027-01-01",
+      "sourceUrl": "https://github.com/huggingface/open-defense",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-01",
+        "taskId": "coding-20270101-readonly-security-audit",
+        "mode": "direct",
+        "baselineScore": 6.5,
+        "treatmentScore": 9.5,
+        "delta": 3,
+        "reportPath": "benchmarks/reports/2027-01-01-coding-hf-open-defense-audit.md",
+        "shortSummary": "禁回显明文密钥，空输出标未检+两段确认"
+      }
+    },
+    {
+      "slug": "gamedev-jasteinerman-nested-loops",
+      "category": "gamedev",
+      "title": "三层嵌套游戏循环设计约束（@jasteinerman）",
+      "author": "@jasteinerman",
+      "addedAt": "2027-01-01",
+      "sourceUrl": "https://x.com/jasteinerman/status/2137911043787468819",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-01",
+        "taskId": "gamedev-20270101-nested-loop-redesign",
+        "mode": "direct",
+        "baselineScore": 7,
+        "treatmentScore": 9.5,
+        "delta": 2.5,
+        "reportPath": "benchmarks/reports/2027-01-01-gamedev-jasteinerman-nested-loops.md",
+        "shortSummary": "强制三层循环与经济回收，治死一次性Demo"
+      }
+    },
+    {
+      "slug": "coding-anthropic-kwp-code-review",
+      "category": "coding",
+      "title": "Anthropic 官方开源 Code Review Skill（code-review）",
+      "author": "Anthropic / @EdgeFillAI",
+      "addedAt": "2027-01-01",
+      "sourceUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/code-review/SKILL.md",
+      "status": "watchlist",
+      "benchmark": {
+        "verdict": "watchlist",
+        "testedAt": "2027-01-01",
+        "taskId": "coding-20270101-pr-review-orders",
+        "mode": "direct",
+        "baselineScore": 8,
+        "treatmentScore": 8.5,
+        "delta": 0.5,
+        "reportPath": "benchmarks/reports/2027-01-01-coding-anthropic-kwp-code-review.md",
+        "shortSummary": "裸模型已抓全缺陷，表格略提效但虚构表名"
+      }
     }
   ],
   "benchmarkEnabledSince": "2026-12-08",
@@ -2981,6 +3077,21 @@
       "reason": "痛点维度拉出 +1.5（补齐 4 类缺失基线/护栏、设计 ≤0.5 人日证伪实验并写死四选一量化裁决表），但 2026 裸模型基线已达 7.5 且常规调优与沟通话术更饱满，原则排斥段落略显重复扣 -0.5，净差 +1.0 归入观望",
       "reportPath": "benchmarks/reports/2026-12-31-coding-elemental-empirical-falsify.md",
       "shortSummary": "量化门槛闭环强，但裸模型基线已达7.5"
+    },
+    {
+      "slug": "coding-anthropic-kwp-code-review",
+      "category": "coding",
+      "title": "Anthropic 官方开源 Code Review Skill（code-review）",
+      "author": "Anthropic / @EdgeFillAI",
+      "testedAt": "2027-01-01",
+      "taskId": "coding-20270101-pr-review-orders",
+      "mode": "direct",
+      "baselineScore": 8,
+      "treatmentScore": 8.5,
+      "delta": 0.5,
+      "reason": "38.8k★ 官方仓实测：双臂均 100% 抓全 7 类核心漏洞与缺陷（裸模型基线已达 8.0），实验组凭借双表格结构、精确行号与 What Looks Good 略提效，但修复示例擅自虚构 team_members 表与 ALLOWED_STATUSES 枚举并改函数签名扣 -1.0，净差仅 +0.5 归入观望",
+      "reportPath": "benchmarks/reports/2027-01-01-coding-anthropic-kwp-code-review.md",
+      "shortSummary": "裸模型已抓全缺陷，表格略提效但虚构表名"
     }
   ]
 }
