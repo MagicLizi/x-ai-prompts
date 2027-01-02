@@ -4,8 +4,8 @@
   <img src="assets/benchmark-leaderboard.png" alt="Benchmark 实测总榜海报" width="760" />
 </p>
 
-截至 `2027-01-01`，全库累计完成 **107 组** 隔离 A/B 盲测实跑（含 106 条候选提示词 + 1 条 2024 角色扮演校准反例）：
-- **PASS（通过收录，保留在 `prompts/` 主库）**：**69 条**（`Δ >= +1.5` 且硬探针无倒退）
+截至 `2027-01-02`，全库累计完成 **111 组** 隔离 A/B 盲测实跑（含 110 条候选提示词 + 1 条 2024 角色扮演校准反例）：
+- **PASS（通过收录，保留在 `prompts/` 主库）**：**73 条**（`Δ >= +1.5` 且硬探针无倒退）
 - **WATCHLIST（边际有效 / 多轮适配 / 外部视频生图模型受限）**：**21 条**（归档见 [watchlist.md](watchlist.md)）
 - **REJECTED（打假 / 淘汰：天花板饱和、无显著收益或过度工程倒退）**：**17 条**（归档见 [rejected.md](rejected.md)）
 
@@ -13,7 +13,9 @@
 
 | 日期 | 裁决 | 分类 | 提示词标题 | 测试题 | 基准分 → 实测分（Δ） | 硬探针摘要 | 报告 |
 | :--- | :---: | :--- | :--- | :--- | :---: | :--- | :---: |
+| 2027-01-02 | **PASS** | `visual` | UI 发布短片制片十律（`noemuch/skills` · `showcase-ui`） | `visual-20270102-ui-launch-film-storyboard` | `4.0 → 9.5`（**+5.5**） | 套话 `0→0`，锁定 Playwright 直驱真实 DOM、Shot 1～4 纯中性灰阶（仅成功 Toast 保留 `#22C55E`）、统一正交硬切、零 BGM 4 干声 11 毫秒 Cue 表与 15 张 4K 静帧预检门禁 | [报告](reports/2027-01-02-visual-noemuch-showcase-ui.md) |
 | 2026-12-08 | **PASS** | `coding` | 设计树追问拷打 | `coding-07-ambiguous-spec` | `4 → 9.5`（**+5.5**） | 总字符 `8694→3927`，正文占比 `0.64→1`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-grilling-decision-tree.md) |
+| 2027-01-02 | **PASS** | `visual` | Anthropic 官方新版 Frontend Design 反 AI 默认套路校准（`anthropics/skills` · `frontend-design`） | `visual-01-landing-page` | `4.5 → 9.5`（**+5.0**） | `usesTabularNums` `false→true`、重阴影 `1→0`，彻底避开对照组暖米白 `#f5f3ee` + 橘红 `#d94e28`/中点眉标/`STEP 01-03` 卡片，直出可运行 Canvas 标尺与本地 Web Audio WAV 导出 | [报告](reports/2027-01-02-visual-anthropic-frontend-design.md) |
 | 2026-12-23 | **PASS** | `visual` | 产品主图 UI 五大翻车禁区与裁切框景法则（stageshow） | `visual-01-landing-page` | `5.0 → 10.0`（**+5.0**） | `transition: all` `3→0`，`slopFlags` `1→0`，`tabular-nums` 全启用，非对称出血裁切工作台 + 唯一深色跨边缘卫星卡清零 SaaS 模板堆砌 | [报告](reports/2026-12-23-visual-stageshow-faux-ui-craft.md) |
 | 2026-12-20 | **PASS** | `visual` | 固定 16:9 舞台与零溢出 HTML 演示文稿工程铁律（frontend-slides） | `visual-06-html-pitch-deck` | `5.0 → 10.0`（**+5.0**） | JS 语法通过，固定 `1920×1080` 等比舞台、零重排断点、零蓝紫渐变、重阴影 `1→0`、`tabular-nums` 与 `prefers-reduced-motion` 全绿 | [报告](reports/2026-12-20-visual-frontend-slides-stage-contract.md) |
 | 2026-12-19 | **PASS** | `visual` | Google Gemini 前端设计硬约束（gemini-frontend-design） | `visual-01-landing-page` | `4.5 → 9.5`（**+5.0**） | `transition: all` `2→0`，重阴影 `2→0`，`<13px` 微字 `13→0`，清零眉标/假定价并交付 Canvas 波形工作台 | [报告](reports/2026-12-19-visual-gemini-frontend-design.md) |
@@ -22,6 +24,7 @@
 | 2026-12-18 | **PASS** | `gamedev` | OpenAI Game Studio 模拟渲染分层与视场保护铁律（game-studio） | `gamedev-08-arena-sim-hud` | `5.0 → 9.5`（**+4.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `3→4`（+WebAudio），纯数据模拟解耦 + 门控输入 + 双轻簇 DOM HUD + JSON 快照 | [报告](reports/2026-12-18-gamedev-openai-game-studio-foundations.md) |
 | 2026-12-17 | **PASS** | `writing` | Vercel 技术文档去 AI 腔六大结构铁律（writing-guidelines） | `writing-04-tech-doc-de-ai` | `5.0 → 9.5`（**+4.5**） | 保留全部 7 项事实，含糊量词/说明书腔/拟人化/加粗模板全部清零，三段自然散文 | [报告](reports/2026-12-17-writing-vercel-anti-ai-tells.md) |
 | 2026-12-11 | **PASS** | `visual` | UI 文案与装饰件去 AI 腔硬删铁律（unslop-ui） | `visual-05-ops-dashboard-unslop` | `5.5 → 10.0`（**+4.5**） | `transition: all` `3→0`，厚阴影 `1→0`，`slopFlags` `1→0`，脉冲点/边条/假指标全清零且代码减半 | [报告](reports/2026-12-11-visual-unslop-ui-copy-chrome.md) |
+| 2027-01-02 | **PASS** | `gamedev` | 游戏手感异常「先只审不改 + 同输入帧级复现」诊断法则（`@lzhgus` · Shiokaze Town） | `gamedev-20270102-reversal-foot-bug` | `5.5 → 9.5`（**+4.0**） | 客套 `0→0`，严守只读审查与 `dt=0.02s` 1～17 帧静态追踪，严格拆开已证实事实与待验证假设、强调查 Max/P99 单帧峰值，并将改动锁为单变量一阶段实验防混改 | [报告](reports/2027-01-02-gamedev-lzhgus-review-first-replay.md) |
 | 2026-12-31 | **PASS** | `visual` | AI 产品与工具面板克制规范（`flohoeller/affectui` · `INSTRUCTIONS`） | `visual-02-tool-panel-motion` | `5.5 → 9.5`（**+4.0**） | `slopFlags` `1→0`（`transition: all` `2→0`）、清零非法 `divide-y`/`width` 动画/脉冲点与毛玻璃，切静音灰阶 + 1px 描边 + `scaleX` 进度 + `244px` 零跳动网格 + 底部原位留痕 | [报告](reports/2026-12-31-visual-affectui-quiet-agent-ui.md) |
 | 2026-12-30 | **PASS** | `visual` | 10 维优先级 UI/UX 硬约束（`nextlevelbuilder/ui-ux-pro-max-skill`） | `visual-02-tool-panel-motion` | `5.5 → 9.5`（**+4.0**） | 真实 `transition: all` `1→0`、清零 `outline: none` 与非法 `divide-y`，补齐 `3px :focus-visible`、`>=44px` 触控、8 枚 SVG、`scaleX` 进度条、弹窗 Tab 陷阱、减弱动效与比特率渐进披露 | [报告](reports/2026-12-30-visual-ui-ux-pro-max-priority-rules.md) |
 | 2026-12-29 | **PASS** | `visual` | 高扫描密度 + 渐进展开 + Tooltip 去副标签 UI 约束（`@gwevans6`） | `visual-02-tool-panel-motion` | `6.0 → 10.0`（**+4.0**） | `slopFlags` `1→0`（`transition: all` `2→0`），清零无效 CSS `divide-y` 与 3 处冗余副标签，改单行 6 列高密度网格 + `.task-details` 渐进展开 + 15 处 `[data-tip]` Tooltip | [报告](reports/2026-12-29-visual-gwevans6-scannable-progressive-ui.md) |
@@ -64,6 +67,7 @@
 | 2026-12-10 | **PASS** | `gamedev` | 单文件游戏视听氛围与多视口防裁切 | `gamedev-02-pixel-platformer` | `7.0 → 9.5`（**+2.5**） | JS 语法 `True→True`，外链 `0→0`，手感信号 `6→6`，根治宽矮视口裁切与静音缺失 | [报告](reports/2026-12-10-gamedev-hasantoxr-oneshot-responsive.md) |
 | 2026-12-08 | **PASS** | `coding` | 仓库规则审计与盲法消融 | `coding-06-rules-audit` | `6.5 → 9`（**+2.5**） | 总字符 `4079→5627`，正文占比 `0.67→0.97`，客套 `0→0` | [报告](reports/2026-12-08-backtest-coding-poteto-context-ablation.md) |
 | 2026-12-08 | **PASS** | `writing` | 角色人设盲审自循环 | `writing-02-persona-tuning` | `7 → 9.5`（**+2.5**） | 总字数 `4397→3459`，均句长 `29.1→46.7`，套话 `0→1` | [报告](reports/2026-12-08-backtest-writing-persona-blind-review-loop.md) |
+| 2027-01-02 | **PASS** | `coding` | Claude Code 团队「硬规则下沉四分流」审计提示词（Lydia Hallie / `@monokern`） | `coding-20270102-hard-rules-triage` | `7.5 → 9.5`（**+2.0**） | 客套 `0→0`，将 `npm test` 沉入 Stop Hook、清理过时噪音、专节警示 `release/SKILL.md` 与 `db-helper.md` 全局 Deny 误伤风险并保留云端/自动模式 4 句平实兜底预览 | [报告](reports/2027-01-02-coding-lydia-hard-rules-triage.md) |
 | 2026-12-31 | **PASS** | `gamedev` | 3D 浏览器游戏高质感渲染与打磨约束（`@TokenGremlin`） | `gamedev-20261231-threejs-3d-arena` | `7.0 → 9.0`（**+2.0**） | ESM 语法通过且零外链，手感信号 `1→4`（+hitstop/震屏/常量），落齐 5 套 fBm 多通道 PBR、`PMREMGenerator` 环境反射、3 组 `InstancedMesh` 合批、16 块三材质物理碎片与 HRTF 空间音效 | [报告](reports/2026-12-31-gamedev-tokengremlin-3d-polish-stack.md) |
 | 2026-12-29 | **PASS** | `coding` | 老仓库「历史故障复盘 → 静态 CI 护栏」迭代加固提示词（`@bcherny`） | `coding-20261229-brownfield-guardrails` | `6.5 → 8.5`（**+2.0**） | 客套 `0→0`，双向 Branded Types（`Yuan`+`Cents`）封堵二次乘 100 且不误杀负退款，显式封死 `no-explicit-any`/`eslint-disable` 并补齐 `tsc+eslint+gitleaks` CI 门禁 | [报告](reports/2026-12-29-coding-bcherny-past-bugs-ci-guardrails.md) |
 | 2026-12-28 | **PASS** | `coding` | PR 审查前「回滚代价排序 + 未验盲区 + 隐含决策」自述简报（`@addyosmani`） | `coding-20261228-prereview-triage` | `7.5 → 9.5`（**+2.0**） | 客套 `0→0`，开篇按不可逆回滚代价四级排序，未执行项显式标「未运行」，单列 4 项擅自拍板决策供人工复核 | [报告](reports/2026-12-28-coding-addyosmani-prereview-brief.md) |

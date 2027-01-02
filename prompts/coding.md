@@ -369,3 +369,29 @@
 - **为什么管用**：2026/2027 裸模型虽然能认出明文密钥与提示词注入，却极易在写报告时随手把完整密钥明文粘贴进 Markdown 导致审计日志变成新的泄漏源；该约束把「零明文回显 + `not checked` 硬标记 + 第一阶段只读等待 `go <ID>` 授权 + 置顶 15 分钟紧急清单」写成不可妥协红线，直接堵死审计二次泄密与误操作风险。
 - **出处与参考**：Thomas Wolf（`@Thom_Wolf`，Hugging Face 联合创始人，X 原帖 143 赞 / 180 收藏：https://x.com/Thom_Wolf/status/2138717784775225413 ），开源仓库 `huggingface/open-defense`（`prompt.md`：https://github.com/huggingface/open-defense ）。
 - **Benchmark 实测（2027-01-01 PASS）**：盲评 `6.5 → 9.5`（**Δ = +3.0**），客套废话 `0 → 0`；对照组在报告正文原样回显了完整原始密钥（`echoedRawSecret: true`），实验组全程零明文回显（仅报 `file:line` 与不可还原脱敏指纹），独立编号并将失效依赖扫描（`exit_code=127`）与权限跳过端口扫描标为 `not checked`，严守只读第一阶段 + 逐项 `go <ID>` 确认闸门并置顶 15 分钟 Top 5 紧急动作。详见 [实测报告](../benchmarks/reports/2027-01-01-coding-hf-open-defense-audit.md)。
+
+
+---
+
+## 16. Claude Code 团队「硬规则下沉四分流」审计提示词（Lydia Hallie / `@monokern`）
+
+**适用场景**：项目长期维护了一堆满是 `IMPORTANT / MUST / NEVER / ALWAYS` 的 `CLAUDE.md`、Skill 和 Subagent 规则文件，升级到新一代编程模型后发现 Agent 要么被过时指令带偏、要么长任务收尾仍漏掉真正不可破的红线时，先用这条只读审计提示词把硬规则精准下沉分流。
+
+**直接复制（中文）**
+
+```text
+我想把项目里的硬规则真正强制落地。请通读我的 CLAUDE.md、rules、skills 和 subagents 配置，逐条列出所有硬约束（包含「绝不 / 必须 / 始终 / 禁止 / IMPORTANT / MUST / NEVER / ALWAYS」等表述）。
+1. 对每一条规则，明确判断它应该下沉到哪一层，并说明理由：
+   - Deny 拦截规则（在模型/自动审批看到之前直接拦截不可逆的危险工具调用，全局永久生效）；
+   - Hook 钩子（在特定节点如停止前自动跑脚本校验，不通过则打回修复）；
+   - CI 检查（无论哪个会话/分支，在每次 PR 上强制跑同一套检查）；
+   - 保留为普通文本（需要结合上下文做判断；去掉全大写强调词，改写成自然平实句子并补清「为什么」）；
+   - 直接删除（模型自己读代码就能看到的目录说明、旧模型遗留的「仔细思考」废话，或工具已自动处理的格式要求）。
+2. 特别标出哪些规则「只针对某一个 Skill 或某一个 Subagent 生效」——因为 Deny 规则是全局生效的，盲目全局化会误伤正常流程。
+3. 即使已下沉为 Hook/Deny，也在 CLAUDE.md 保留一句平实说明（因为云端线程或自动模式不一定加载本地全部规则）。
+4. 本轮只输出分类清单，先不要修改任何文件，等我逐项拍板。
+```
+
+- **为什么管用**：它不是泛泛给 `CLAUDE.md` 瘦身，而是直接按「Deny / Hook / CI / 文本+原因 / 删除」五层工程机制做强制分流，并精准堵住两个一线团队高频踩坑：把仅限单个 Skill/Subagent 的规则误写进全局 Deny 导致误伤正式发版或测试清库，以及删光文本后云端线程未加载本地配置导致红线失守。
+- **出处与参考**：Lydia Hallie（Anthropic Claude Code 团队 *Rethinking Claude Code best practices* 指南 *Sort Your Hard Rules*），经 X 热帖 `@monokern` 整理传播（319 赞 / 457 收藏 / 3.33 万浏览：https://x.com/monokern/status/2138281145921843428 ）。
+- **Benchmark 实测（2027-01-02 PASS）**：盲评 `7.5 → 9.5`（**Δ = +2.0**），客套废话 `0 → 0`；在 10 条混杂全局与局部规则的审计题中，对照组将 `npm test` 退回普通文本习惯且把仅限 `release` 预演的 `npm publish` 拦截错放进全局配置，实验组准确将 `npm test` 沉入 Stop Hook、清理目录说明与过时废话、专节警示 `release/SKILL.md` 与 `db-helper.md` 全局 Deny 误伤风险并给出带云端平实兜底的 4 句精简 `CLAUDE.md` 预览。详见 [实测报告](../benchmarks/reports/2027-01-02-coding-lydia-hard-rules-triage.md)。

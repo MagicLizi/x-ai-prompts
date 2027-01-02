@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastCheckedAt": "2027-01-01T10:15:00+08:00",
-  "lastUpdatedAt": "2027-01-01T10:15:00+08:00",
+  "lastCheckedAt": "2027-01-02T10:15:00+08:00",
+  "lastUpdatedAt": "2027-01-02T10:15:00+08:00",
   "seenTweetIds": [
     "2126754224843473374",
     "2128595523787431957",
@@ -89,7 +89,11 @@
     "2137970784836497725",
     "2137911043787468819",
     "2138717784775225413",
-    "2137948576051339771"
+    "2137948576051339771",
+    "2138673698341097606",
+    "2138908291040510051",
+    "2139073488791228516",
+    "2138281145921843428"
   ],
   "seenUrls": [
     "https://x.com/poteto/status/2126754224843473374",
@@ -253,7 +257,16 @@
     "https://github.com/huggingface/open-defense",
     "https://x.com/EdgeFillAI/status/2137948576051339771",
     "https://github.com/anthropics/knowledge-work-plugins",
-    "https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/code-review/SKILL.md"
+    "https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/code-review/SKILL.md",
+    "https://x.com/noechague/status/2138673698341097606",
+    "https://github.com/noemuch/skills",
+    "https://github.com/noemuch/skills/tree/main/skills/showcase-ui",
+    "https://x.com/navneety_dev/status/2138908291040510051",
+    "https://github.com/anthropics/skills",
+    "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "https://x.com/lzhgus/status/2139073488791228516",
+    "https://x.com/i/article/2139067409877413888",
+    "https://x.com/monokern/status/2138281145921843428"
   ],
   "seenSlugs": [
     "coding-scrap-and-rewrite",
@@ -415,7 +428,13 @@
     "gamedev-jasteinerman-nested-loops",
     "coding-hf-open-defense-audit",
     "coding-anthropic-kwp-code-review",
-    "repo-huggingface-open-defense"
+    "repo-huggingface-open-defense",
+    "visual-noemuch-showcase-ui",
+    "visual-anthropic-frontend-design",
+    "gamedev-lzhgus-review-first-replay",
+    "coding-lydia-hard-rules-triage",
+    "repo-anthropics-skills",
+    "repo-noemuch-skills"
   ],
   "entries": [
     {
@@ -2526,6 +2545,86 @@
         "delta": 0.5,
         "reportPath": "benchmarks/reports/2027-01-01-coding-anthropic-kwp-code-review.md",
         "shortSummary": "裸模型已抓全缺陷，表格略提效但虚构表名"
+      }
+    },
+    {
+      "slug": "visual-noemuch-showcase-ui",
+      "category": "visual",
+      "title": "UI 发布短片制片十律（noemuch/skills · showcase-ui）",
+      "author": "@noechague (noemuch/skills)",
+      "addedAt": "2027-01-02",
+      "sourceUrl": "https://x.com/noechague/status/2138673698341097606",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-02",
+        "taskId": "visual-20270102-ui-launch-film-storyboard",
+        "mode": "direct",
+        "baselineScore": 4,
+        "treatmentScore": 9.5,
+        "delta": 5.5,
+        "reportPath": "benchmarks/reports/2027-01-02-visual-noemuch-showcase-ui.md",
+        "shortSummary": "真实DOM灰阶破色加零BGM与静帧预检"
+      }
+    },
+    {
+      "slug": "visual-anthropic-frontend-design",
+      "category": "visual",
+      "title": "Anthropic 官方新版 Frontend Design 反 AI 默认套路校准",
+      "author": "Anthropic (anthropics/skills) / @navneety_dev",
+      "addedAt": "2027-01-02",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-02",
+        "taskId": "visual-01-landing-page",
+        "mode": "direct",
+        "baselineScore": 4.5,
+        "treatmentScore": 9.5,
+        "delta": 5,
+        "reportPath": "benchmarks/reports/2027-01-02-visual-anthropic-frontend-design.md",
+        "shortSummary": "清零暖米白套路，直出可交互声学工作台"
+      }
+    },
+    {
+      "slug": "gamedev-lzhgus-review-first-replay",
+      "category": "gamedev",
+      "title": "游戏手感异常「先只审不改 + 同输入帧级复现」诊断法则（@lzhgus）",
+      "author": "@lzhgus (Shiokaze Town)",
+      "addedAt": "2027-01-02",
+      "sourceUrl": "https://x.com/lzhgus/status/2139073488791228516",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-02",
+        "taskId": "gamedev-20270102-reversal-foot-bug",
+        "mode": "direct",
+        "baselineScore": 5.5,
+        "treatmentScore": 9.5,
+        "delta": 4,
+        "reportPath": "benchmarks/reports/2027-01-02-gamedev-lzhgus-review-first-replay.md",
+        "shortSummary": "先只审不改加帧级追踪，隔离单变量防改崩"
+      }
+    },
+    {
+      "slug": "coding-lydia-hard-rules-triage",
+      "category": "coding",
+      "title": "Claude Code 团队「硬规则下沉四分流」审计提示词（Lydia Hallie）",
+      "author": "Lydia Hallie / @monokern",
+      "addedAt": "2027-01-02",
+      "sourceUrl": "https://x.com/monokern/status/2138281145921843428",
+      "status": "accepted",
+      "benchmark": {
+        "verdict": "pass",
+        "testedAt": "2027-01-02",
+        "taskId": "coding-20270102-hard-rules-triage",
+        "mode": "direct",
+        "baselineScore": 7.5,
+        "treatmentScore": 9.5,
+        "delta": 2,
+        "reportPath": "benchmarks/reports/2027-01-02-coding-lydia-hard-rules-triage.md",
+        "shortSummary": "硬规则四层下沉并标局部误伤与云端兜底"
       }
     }
   ],
